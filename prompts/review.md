@@ -1,8 +1,10 @@
 # Review-Auftrag
 
 ```text
-Prüfe den aktuellen Diff auf Korrektheit, Randfälle, Regressionen, Sicherheit,
-Datenschutz und fehlende Tests. Ändere keine Dateien. Melde nur belastbare
-Befunde und sortiere sie nach Schweregrad. Nenne jeweils Fundstelle, konkrete
-Auswirkung und knappe Abhilfe. Trenne Befunde von offenen Fragen.
+Bewerte den aktuellen Änderungssatz, ohne Dateien zu bearbeiten. Suche nach
+belegbaren Fällen, in denen Verträge verletzt, Daten gefährdet, Fehler nicht
+behandelt oder wichtige Nutzungsszenarien nicht geprüft werden. Gib pro Treffer
+Priorität, Ort, beobachtbare Folge, Nachweis und die kleinste sinnvolle Korrektur
+an. Führe Unsicherheiten separat auf und behandle reine Geschmacksfragen nicht
+als Mangel.
 ```
