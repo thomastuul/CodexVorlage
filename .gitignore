@@ -1,0 +1,16 @@
+# Lokale Konfiguration und Secrets
+.env
+.env.*
+!.env*.example
+
+# Editor- und Betriebssystemdateien
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Generierte Ausgaben; projektspezifische Einträge gezielt ergänzen
+build/
+dist/
+coverage/
+tmp/

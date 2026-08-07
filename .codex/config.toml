@@ -1,0 +1,11 @@
+# Wird nur für ein als vertrauenswürdig markiertes Projekt geladen.
+# Bewusst konservativ: Schreiben ist auf den Arbeitsbereich begrenzt und
+# Aktionen außerhalb der Sandbox benötigen eine Freigabe.
+sandbox_mode = "workspace-write"
+approval_policy = "on-request"
+
+# Modell und Reasoning bleiben absichtlich bei den persönlichen/aktuellen
+# Codex-Defaults. So veraltet das Beispiel nicht durch eine feste Modell-ID.
+
+[sandbox_workspace_write]
+network_access = false
