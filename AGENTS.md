@@ -39,8 +39,23 @@ vor zusätzlichen Funktionen.
 - Dokumentation muss durch vorhandenen Code oder einen realen Aufruf belegbar
   sein.
 - Keine Secrets, Tokens, echten Kundendaten oder `.env`-Dateien einchecken.
-- Keine Netzwerkzugriffe oder destruktiven Befehle ohne ausdrücklichen Auftrag.
+- Netzwerkzugriffe über `gh` auf GitHub sind gemäß Abschnitt
+  „GitHub-Zugriff“ erlaubt. Andere Netzwerkzugriffe und destruktive Befehle
+  benötigen einen ausdrücklichen Auftrag.
 - Automatisierte Abläufe erhalten zunächst einen Modus ohne externe Änderungen.
+
+## GitHub-Zugriff
+
+- Netzwerkzugriffe auf `github.com` und `api.github.com` über die GitHub CLI
+  (`gh`) sind für Aufgaben in diesem Repository grundsätzlich erlaubt.
+- Leseoperationen wie `gh auth status`, `gh repo view`, `gh pr view`,
+  `gh pr diff`, `gh pr checks`, `gh run view` und `gh api` dürfen ohne
+  zusätzliche Rückfrage ausgeführt werden.
+- Schreiboperationen wie Pushes, PR-Erstellung, Kommentare, Reviews,
+  Releases sowie Änderungen an Issues oder Repository-Einstellungen benötigen
+  weiterhin einen ausdrücklichen Auftrag.
+- Vorhandene, für `gh` konfigurierte Zugangsdaten dürfen ausschließlich für
+  dieses Repository und den jeweiligen Auftrag verwendet werden.
 
 ## Verifikation
 
