@@ -1,13 +1,13 @@
 # Refactoring-Auftrag
 
 ```text
-Ziel der Strukturverbesserung: […]
-Zu erhaltendes öffentliches Verhalten: […]
-Betroffene Dateien: […]
-Nicht-Ziele: keine neuen Funktionen und keine API-Änderung
+Gewünschte Wartungsverbesserung: […]
+Unveränderliche Nutzerverträge: […]
+Änderungsbereich: […]
+Ausgeschlossener Umfang: neue Funktionen und Schnittstellenänderungen
 
-Prüfe zuerst, ob das bestehende Verhalten ausreichend getestet ist. Ergänze bei
-Bedarf Charakterisierungstests. Refaktoriere in kleinen Schritten und führe nach
-jedem Schritt die relevanten Tests aus. Zeige, wie der Testnachweis belegt, dass
-das Verhalten erhalten blieb.
+Sichere die relevanten Verträge zunächst durch beobachtbare Beispiele ab. Nimm
+danach jeweils nur eine überschaubare Strukturänderung vor und prüfe die
+betroffenen Beispiele erneut. Weise abschließend anhand der Ergebnisse nach,
+dass sich der ausgeschlossene Umfang nicht verändert hat.
 ```

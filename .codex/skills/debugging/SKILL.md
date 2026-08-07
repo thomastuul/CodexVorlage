@@ -1,29 +1,33 @@
 ---
 name: debugging
-description: Reproduziert einen gemeldeten Fehler, prüft Hypothesen und sichert einen minimalen Fix mit einem Regressionstest ab.
+description: Untersucht reproduzierbare Fehlfunktionen, grenzt Ursachen mit Gegenproben ein und belegt eine kleine Korrektur durch einen zuvor scheiternden Verhaltenstest. Verwenden, wenn ein konkretes Istproblem diagnostiziert und behoben werden soll.
 ---
 
 # Debugging
 
-## Benötigter Kontext
+## Eingangslage
 
-- Soll- und Istverhalten
-- vollständige Fehlermeldung oder Stacktrace
-- reproduzierbarer Aufruf und Eingabedaten
-- relevante letzte Änderungen, sofern bekannt
+- beobachtbare Fehlfunktion und erwarteter Nutzervertrag
+- kleinster bekannter Auslöser samt Umgebung
+- verfügbare Logs, Ausgaben und Eingaben
+- betroffener Änderungsbereich, soweit bekannt
 
-Fehlt nicht-kritischer Kontext, markiere Annahmen. Frage nur nach Informationen,
-ohne die keine sichere Reproduktion möglich ist.
+Fehlende Zusatzangaben als Unsicherheit festhalten. Nur dann nachfragen, wenn
+ohne die Antwort keine sichere oder realistische Untersuchung möglich ist.
 
-## Ablauf
+## Untersuchung
 
-1. Lies `AGENTS.md` und die betroffenen Dateien.
-2. Reproduziere den Fehler mit dem kleinsten realistischen Beispiel.
-3. Halte bestätigte Befunde getrennt von Hypothesen fest.
-4. Prüfe Hypothesen einzeln; ändere noch keinen Code.
-5. Schreibe einen fehlschlagenden Regressionstest.
-6. Implementiere den kleinsten ursächlichen Fix.
-7. Führe zuerst den Regressionstest, dann `./scripts/check.sh` aus.
-8. Berichte Ursache, Diff, Testnachweis und verbleibende Unsicherheit.
+1. Projektregeln, betroffene Verträge und vorhandene Prüfungen erfassen.
+2. Einen kleinen Fall herstellen, der die Fehlfunktion zuverlässig zeigt.
+3. Beobachtung, mögliche Erklärung und Gegenbeleg in getrennten Notizen führen.
+4. Jede Erklärung mit genau einer geeigneten Gegenprobe eingrenzen.
+5. Den reproduzierbaren Fall als scheiternde Verhaltensprüfung festhalten.
+6. Ausschließlich die belegte Ursache mit dem kleinsten zusammenhängenden Diff
+   korrigieren.
+7. Die neue Prüfung, angrenzende Tests und anschließend `./scripts/check.sh`
+   ausführen.
+8. Auslöser, Ursache, Korrektur, Prüfergebnisse und Restunsicherheit berichten.
 
-Ändere niemals einen Test nur, damit eine unbegründete Implementierung besteht.
+Eine Erwartung nur ändern, wenn der öffentliche Vertrag nachweislich falsch
+beschrieben war; eine Implementierung darf nicht durch passend gemachte Tests
+legitimiert werden.

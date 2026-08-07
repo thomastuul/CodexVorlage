@@ -1,35 +1,40 @@
-# Projektplan
+# Projektentscheidung
 
-## Problem und Nutzwert
+## Gewünschte Wirkung
 
-[…]
+- Welche beobachtbare Veränderung soll das Projekt bewirken? […]
+- Für wen ist diese Veränderung relevant? […]
 
-## Nutzer und wichtigster Ablauf
+## Ausgangslage und Grenzen
 
-[…]
+- Wie wird die Aufgabe heute erledigt? […]
+- Was bleibt bewusst außerhalb dieses Vorhabens? […]
+- Welche Regeln oder Verträge dürfen sich nicht ändern? […]
 
-## Kleinste nützliche Version
+## Nachweis des Erfolgs
 
-- […]
+- [ ] Ein realer Ablauf zeigt das gewünschte Ergebnis: […]
+- [ ] Ein Grenz- oder Fehlerszenario endet kontrolliert: […]
+- [ ] Die vorgesehenen Prüfkommandos sind erfolgreich: […]
 
-## Nicht-Ziele
+## Erster Lieferabschnitt
 
-- […]
+- enthaltene Nutzerhandlung: […]
+- dafür notwendige Änderung: […]
+- bewusst auf später verschoben: […]
 
-## Akzeptanzkriterien
+## Technischer Rahmen
 
-- [ ] öffentlich beobachtbares Ergebnis: […]
-- [ ] Normal-, Rand- und Fehlerfälle sind geprüft.
+- vorhandene Laufzeit und Werkzeuge: […]
+- berührte Schnittstellen und Daten: […]
+- vorgesehene Prüfungen: […]
+- unterstützte Betriebsumgebungen: […]
+
+## Offene Entscheidungen
+
+- Frage, mögliche Folgen und verantwortliche Person: […]
+
+## Abschlussbedingung
+
+- [ ] Ergebnisse, Grenzen und verbleibende Unsicherheit sind dokumentiert.
 - [ ] `./scripts/check.sh` ist erfolgreich.
-- [ ] Dokumentation beschreibt ausschließlich vorhandenes Verhalten.
-
-## Technische Festlegungen
-
-- Sprache und Laufzeit: […]
-- Build- und Paketwerkzeug: […]
-- Test-, Lint- und Formatbefehle: […]
-- unterstützte Plattformen: […]
-
-## Risiken und offene Fragen
-
-- […]

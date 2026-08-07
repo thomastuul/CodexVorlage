@@ -1,24 +1,26 @@
 ---
 name: code-review
-description: Prüft einen lokalen Diff auf Korrektheit, Regressionen, Sicherheit, Datenschutz, Tests und Wartbarkeit.
+description: Bewertet lokale Änderungen auf nachweisbare Vertragsverletzungen, Datenrisiken, unbehandelte Fehler und fehlende Verhaltensprüfungen. Verwenden für Reviews von Arbeitsbaum oder lokalem Diff ohne Dateiänderungen.
 ---
 
 # Code Review
 
-1. Lies `AGENTS.md`, dann `git status --short` und den relevanten Diff.
-2. Ermittle beabsichtigtes Verhalten und betroffene Verträge.
-3. Prüfe in dieser Reihenfolge:
-   - Korrektheit und Randfälle
-   - Sicherheits- und Datenschutzrisiken
-   - fehlende oder irreführende Tests
-   - Fehlerbehandlung und Rückwärtskompatibilität
-   - Wartbarkeit
-4. Verifiziere jeden gemeldeten Befund am Code oder mit einem gezielten Test.
-5. Führe `./scripts/check.sh` aus, wenn dies keine Daten verändert.
+1. Projektregeln, Arbeitsbaumstatus und den tatsächlich zu prüfenden
+   Änderungssatz erfassen.
+2. Für jede betroffene Schnittstelle den bisherigen und den beabsichtigten
+   Nutzervertrag bestimmen.
+3. Konkrete Gegenbeispiele für falsche Ergebnisse, Grenzwerte, Ausfälle und
+   Kompatibilitätsbrüche suchen.
+4. Danach Berechtigungen, sensible Informationen und externe Datenwege prüfen.
+5. Vorhandene Tests den geänderten Verträgen zuordnen und relevante Lücken
+   benennen.
+6. Jeden Kandidaten am Quelltext, mit einem kleinen Aufruf oder einem gezielten
+   Test bestätigen; unbestätigte Punkte als offene Frage behandeln.
+7. `./scripts/check.sh` ausführen, sofern der Aufruf keine Daten verändert.
 
 ## Ausgabe
 
-Sortiere Befunde nach Schweregrad. Jeder Befund nennt Fundstelle, konkrete
-Auswirkung und knappe Abhilfe. Wenn keine belastbaren Befunde existieren, sage
-das ausdrücklich und nenne verbleibende Testlücken. Ändere im Review-Modus keine
-Dateien.
+Zuerst Probleme mit der größten Nutzer- oder Sicherheitsfolge nennen. Jeder
+Eintrag enthält Priorität, Ort, beobachtbare Folge, Nachweis und eine begrenzte
+Korrekturmöglichkeit. Ohne bestätigten Treffer ausdrücklich ein leeres Ergebnis
+melden und verbleibende Prüflücken nennen. Im Review keine Dateien bearbeiten.

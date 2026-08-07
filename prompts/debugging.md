@@ -1,14 +1,17 @@
-# Debugging-Auftrag
+# Auftrag zur Fehleranalyse
 
 ```text
-Sollverhalten: […]
-Istverhalten: […]
-Fehlermeldung/Stacktrace: […]
-Reproduktionsschritte: […]
-Relevanter Code: […]
-Letzte Änderungen: […]
+Beobachtetes Problem: […]
+Erwarteter Nutzerablauf: […]
+Kleinster bekannter Auslöser: […]
+Ausgabe, Logs oder Fehlermeldung: […]
+Laufzeit und Umgebung: […]
+Betroffener Bereich: […]
+Bereits geprüfte Erklärungen: […]
 
-Reproduziere zuerst minimal. Trenne bestätigte Befunde von Hypothesen. Schreibe
-vor dem Fix einen Regressionstest, implementiere den kleinsten ursächlichen Fix
-und führe anschließend ./scripts/check.sh aus.
+Stelle das Problem mit einem möglichst kleinen realistischen Fall nach. Halte
+Beobachtungen, offene Erklärungen und widerlegte Erklärungen getrennt fest.
+Formuliere anschließend einen Test, der den Fehler sichtbar macht, korrigiere nur
+die nachgewiesene Ursache und führe erst diesen Test und danach
+./scripts/check.sh aus.
 ```

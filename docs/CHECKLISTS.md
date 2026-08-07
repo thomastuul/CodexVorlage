@@ -12,25 +12,26 @@
 
 ## Vor der Implementierung
 
-- Ziel, Nutzer und Nicht-Ziele festgehalten
-- Akzeptanzkriterien überprüfbar formuliert
-- Abhängigkeiten und Risiken benannt
-- betroffene Dateien und Verträge identifiziert
-- kleinste sinnvolle Version gewählt
+- beobachtbaren Nutzen und betroffene Personen beschrieben
+- ausgeschlossenen Umfang ausdrücklich notiert
+- Erfolg anhand sichtbarer Ergebnisse entscheidbar gemacht
+- berührte Verträge, Dateien und Abhängigkeiten erfasst
+- kleinsten vollständig nutzbaren Umfang festgelegt
 
 ## Vor dem Review
 
-- Diff klein und thematisch zusammenhängend
-- funktionale und strukturelle Änderungen getrennt
-- Normal-, Rand-, Fehler- und Regressionstests berücksichtigt
-- Fehlermeldungen und Datenschutz geprüft
-- Dokumentation aktualisiert
+- Änderungssatz auf ein begründbares Thema begrenzt
+- Strukturpflege ohne fachliche Nebenwirkung gehalten
+- wichtige Nutzerabläufe, Grenzübergänge und Fehlbedienungen geprüft
+- erneutes Auftreten behobener Defekte erkennbar gemacht
+- Ausfälle, sensible Informationen und Datenwege untersucht
+- Dokumentation mit dem vorhandenen Verhalten abgeglichen
 
 ## Vor einem Deployment
 
-- reproduzierbarer Build und vollständiger Testnachweis
-- Secrets, Berechtigungen und externe Datenflüsse geprüft
-- Konfiguration und Migrationen dokumentiert
-- Rollback-Weg getestet
-- Logs, Monitoring und Verantwortlichkeit geklärt
-- menschliche Freigabe erfolgt
+- Artefakt reproduzierbar erstellt und Prüfergebnisse archiviert
+- Zugriffsrechte, geheime Werte und ausgehende Datenwege kontrolliert
+- Betriebsparameter und Zustandsänderungen nachvollziehbar beschrieben
+- Rückkehr zum letzten stabilen Stand praktisch erprobt
+- Signale für Fehler sowie zuständige Personen festgelegt
+- Veröffentlichung ausdrücklich freigegeben

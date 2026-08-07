@@ -20,8 +20,9 @@ vor zusätzlichen Funktionen.
 1. Ziel, betroffene Dateien, Nicht-Ziele und Akzeptanzkriterien klären.
 2. Vor Änderungen vorhandenen Code, Konfiguration und Tests lesen.
 3. Bei mehr als einer kleinen Änderung einen kurzen Plan erstellen.
-4. Den kleinstmöglichen zusammenhängenden Diff implementieren.
-5. Öffentliches Verhalten testen, nicht private Implementierungsdetails.
+4. Den kleinsten zusammenhängenden Änderungssatz implementieren, der das Ziel
+   vollständig erfüllt.
+5. Tests an sichtbaren Ergebnissen und stabilen Verträgen ausrichten.
 6. Zuerst gezielte Tests, danach `./scripts/check.sh` ausführen.
 7. Ergebnis mit Änderungen, Testnachweis und Restrisiken zusammenfassen.
 
@@ -31,13 +32,15 @@ vor zusätzlichen Funktionen.
 - Öffentliche Schnittstellen erhalten die im Ökosystem üblichen Typ- und
   Dokumentationsangaben.
 - Zusätzliche Abhängigkeiten nur mit erkennbarem Nutzen einführen.
-- Funktionale Änderungen und Refactorings nicht im selben Schritt mischen.
-- Fehlerursachen nicht raten: Befund, Hypothese und Nachweis trennen.
-- Jeden Bugfix mit einem Regressionstest absichern.
-- Dokumentation nur für tatsächlich vorhandenes Verhalten schreiben.
+- Strukturpflege darf keinen fachlichen Nebeneffekt enthalten.
+- Eine Fehlererklärung benötigt Beobachtung und Gegenprobe; Vermutungen bleiben
+  ausdrücklich als solche markiert.
+- Für einen behobenen Defekt muss eine Prüfung sein erneutes Auftreten erkennen.
+- Dokumentation muss durch vorhandenen Code oder einen realen Aufruf belegbar
+  sein.
 - Keine Secrets, Tokens, echten Kundendaten oder `.env`-Dateien einchecken.
 - Keine Netzwerkzugriffe oder destruktiven Befehle ohne ausdrücklichen Auftrag.
-- Automatisierungen zuerst im Vorschau- oder Nur-Lese-Modus entwerfen.
+- Automatisierte Abläufe erhalten zunächst einen Modus ohne externe Änderungen.
 
 ## Verifikation
 
@@ -59,6 +62,6 @@ dokumentierten Beispielverzeichnis.
 
 ## Review-Ausgabe
 
-Melde echte Defekte und Risiken zuerst. Nenne Datei, Wirkung und einen
-konkreten Nachweis. Kennzeichne Vermutungen als solche. Stilpräferenzen sind
-keine Defekte.
+Ordne bestätigte Probleme nach ihrer möglichen Folge. Nenne Ort, sichtbare
+Auswirkung und Beleg. Führe ungeklärte Punkte getrennt auf; persönliche
+Geschmacksurteile gelten nicht als Fehler.

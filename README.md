@@ -4,6 +4,9 @@ Diese Vorlage ist ein kleiner, sprachneutraler Ausgangspunkt für kontrollierte
 Codex-Workflows. Sie legt Arbeitsregeln, Planung, Tests, Review und CI fest,
 ohne eine Programmiersprache, ein Buildsystem oder ein Framework vorzugeben.
 
+Informationen zur Entstehung der Vorlage stehen unter
+[`AUTHOR.md`](AUTHOR.md).
+
 ## Vorlage verwenden
 
 1. Repository kopieren und projektspezifischen Namen sowie Zweck eintragen.
@@ -64,13 +67,61 @@ your-format-check-command
 
 ## Mit Codex arbeiten
 
-1. [`AGENTS.md`](AGENTS.md) lesen; Codex berücksichtigt die Regeln automatisch.
-2. Für wiederkehrende Aufgaben einen Skill unter `.codex/skills/` verwenden.
-3. Einen Auftrag aus `prompts/` kopieren und die Platzhalter ersetzen.
-4. Nach Änderungen den passenden Prüfmodus ausführen und den Diff prüfen:
-   `./scripts/check.sh --template` bei der Pflege dieser Vorlage,
-   `./scripts/check.sh` im initialisierten Projekt oder
-   `./scripts/check.sh --structure-only` bei reinen Dokumentationsänderungen.
+Codex erhält Informationen aus mehreren Quellen, die unterschiedliche Aufgaben
+haben:
+
+- [`AGENTS.md`](AGENTS.md) enthält die dauerhaften Arbeitsregeln des Projekts.
+  Codex liest diese Datei automatisch, bevor es mit einer Aufgabe beginnt.
+- `docs/` enthält tatsächliches Projektwissen wie Architektur, Planung und
+  Entscheidungen. Diese Dateien werden bei Bedarf als fachlicher Kontext
+  gelesen.
+- `.codex/skills/` enthält wiederverwendbare Arbeitsabläufe, beispielsweise für
+  Debugging, Testplanung oder Reviews. Ein Skill ergänzt den konkreten Auftrag,
+  ersetzt ihn aber nicht.
+- `prompts/` enthält manuelle Auftragsschablonen. Codex liest diese Dateien nicht
+  automatisch. Du wählst eine passende Vorlage aus, füllst sie aus und sendest
+  den ausgefüllten Text als deine Anfrage an Codex.
+
+### Einen Auftrag vorbereiten
+
+1. Wähle die Vorlage, die am besten zu deiner Aufgabe passt:
+   - `prompts/feature.md` für eine neue Funktion,
+   - `prompts/debugging.md` für einen reproduzierbaren Fehler,
+   - `prompts/refactoring.md` für eine Strukturverbesserung ohne neues Verhalten,
+   - `prompts/review.md` für eine Prüfung ohne Dateiänderungen.
+2. Öffne die Datei und kopiere den Inhalt des Textblocks in deine Anfrage an
+   Codex.
+3. Ersetze jeden Platzhalter `[…]` durch konkrete Angaben. Unbekannte Angaben
+   dürfen als „noch offen“ markiert werden; wichtige Fehlermeldungen und
+   Reproduktionsschritte sollten vollständig sein.
+4. Entferne Punkte, die nachweislich nicht zur Aufgabe gehören, oder führe sie
+   ausdrücklich als Nicht-Ziele auf. So bleibt der Auftrag klein und eindeutig.
+5. Sende den ausgefüllten Auftrag. Codex kombiniert ihn mit den Regeln aus
+   `AGENTS.md`, dem vorhandenen Code, den Tests und gegebenenfalls einem
+   passenden Skill.
+
+Ein kurzer ausgefüllter Feature-Auftrag kann so aussehen:
+
+```text
+Gewünschte Veränderung im Nutzerablauf: CSV-Berichte lassen sich als UTF-8 laden
+Heutiger Zustand: Umlaute werden in einigen Tabellenprogrammen beschädigt
+Betroffene Rollen: Mitarbeitende im Controlling
+Beobachtbarer Erfolgsnachweis: Der Export enthält „München“ unverändert
+Unveränderliche Leitplanken: Der PDF-Export bleibt unverändert
+Bekannter technischer Kontext: src/export/ und tests/export/
+Prüfweg: ./scripts/check.sh
+```
+
+Die Platzhalter in `prompts/` bleiben bei der Initialisierung dieser Vorlage
+absichtlich erhalten, damit die Dateien für jeden neuen Auftrag wiederverwendet
+werden können. Dauerhafte Regeln gehören stattdessen in `AGENTS.md` und
+projektspezifisches Wissen in `docs/`.
+
+Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Diff:
+
+- `./scripts/check.sh --template` bei der Pflege dieser Vorlage,
+- `./scripts/check.sh` im initialisierten Projekt,
+- `./scripts/check.sh --structure-only` bei reinen Dokumentationsänderungen.
 
 ## Struktur
 
@@ -98,3 +149,11 @@ festgelegt werden.
 „Sprachneutral“ bedeutet hier nicht „plattformneutral“: Der einheitliche
 Prüfpunkt ist ein Bash-Skript und setzt eine Unix-artige Umgebung oder unter
 Windows beispielsweise WSL beziehungsweise Git Bash voraus.
+
+## Lizenz
+
+Diese Vorlage steht unter der [Apache License 2.0](LICENSE).
+
+Die Nutzung der Vorlage legt die Lizenz eines daraus entstehenden Projekts
+nicht fest. Übernommene Bestandteile der Vorlage unterliegen weiterhin der
+Apache License 2.0 und den darin genannten Hinweispflichten.

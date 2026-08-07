@@ -1,16 +1,17 @@
 # Feature-Auftrag
 
 ```text
-Ziel/Nutzwert: […]
-Betroffene Nutzer: […]
-Muss-Kriterien: […]
-Nicht-Ziele: […]
-Akzeptanzkriterien: […]
-Relevante Dateien: […]
-Prüfkommando: ./scripts/check.sh
+Gewünschte Veränderung im Nutzerablauf: […]
+Heutiger Zustand: […]
+Betroffene Rollen: […]
+Beobachtbarer Erfolgsnachweis: […]
+Unveränderliche Leitplanken: […]
+Bekannter technischer Kontext: […]
+Prüfweg: ./scripts/check.sh
 
-Analysiere zuerst den Bestand und nenne Annahmen sowie Risiken. Ändere noch
-nichts. Erstelle einen kleinen Implementierungsplan mit überprüfbaren
-Zwischenständen. Implementiere nach Freigabe nur den beschriebenen Umfang.
-Fasse danach Diff, Testnachweis und Restrisiken getrennt zusammen.
+Untersuche zuerst den bestehenden Ablauf und schlage den kleinsten eigenständig
+nutzbaren Lieferabschnitt vor. Ordne jeder geplanten Änderung einen sichtbaren
+Nachweis zu. Wenn eine offene Annahme Umfang oder Vertrag wesentlich verändert,
+halte vor der Umsetzung an; andernfalls bearbeite nur den festgelegten Abschnitt.
+Berichte abschließend geänderte Verträge, Prüfergebnisse und offene Folgen.
 ```
