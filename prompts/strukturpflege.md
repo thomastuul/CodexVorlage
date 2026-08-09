@@ -1,4 +1,4 @@
-# Refactoring-Auftrag
+# Strukturpflegeauftrag
 
 ```text
 Gewünschte Wartungsverbesserung: […]

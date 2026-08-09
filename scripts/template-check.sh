@@ -8,14 +8,22 @@ cd "$project_dir"
 
 template_paths=(
   .codex/config.toml
-  .codex/skills/code-review/SKILL.md
-  .codex/skills/debugging/SKILL.md
+  .codex/skills/aenderungspruefung/SKILL.md
+  .codex/skills/fehleranalyse/SKILL.md
   .codex/skills/testplanung/SKILL.md
   .github/ISSUE_TEMPLATE/issue.md
   .github/pull_request_template.md
   .github/workflows/ci.yml
   .template-state
+  AUTOR.md
+  docs/decisions/README.md
+  ERWEITERUNGEN.md
   examples
+  prompts/fehleranalyse.md
+  prompts/funktionsauftrag.md
+  prompts/pruefung.md
+  prompts/strukturpflege.md
+  scripts/project-check.sh.example
   src
   tests
 )
@@ -35,8 +43,21 @@ for script in scripts/check.sh scripts/template-check.sh; do
   bash -n "$script"
 done
 
+bash -n scripts/project-check.sh.example
+
 if [[ -e docs/templates/ISSUE.md || -e docs/templates/PULL_REQUEST.md ]]; then
   echo "GitHub-Vorlagen liegen noch im nicht automatisch erkannten docs/templates-Verzeichnis." >&2
+  exit 1
+fi
+
+if [[ -e .codex/skills/code-review || -e .codex/skills/debugging ]]; then
+  echo "Codex-Arbeitsabläufe verwenden noch englische Verzeichnisnamen." >&2
+  exit 1
+fi
+
+if [[ -e prompts/feature.md || -e prompts/debugging.md \
+  || -e prompts/refactoring.md || -e prompts/review.md ]]; then
+  echo "Auftragsschablonen verwenden noch englische Dateinamen." >&2
   exit 1
 fi
 

@@ -18,7 +18,7 @@
 - berührte Verträge, Dateien und Abhängigkeiten erfasst
 - kleinsten vollständig nutzbaren Umfang festgelegt
 
-## Vor dem Review
+## Vor der Prüfung
 
 - Änderungssatz auf ein begründbares Thema begrenzt
 - Strukturpflege ohne fachliche Nebenwirkung gehalten

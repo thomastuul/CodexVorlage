@@ -28,6 +28,11 @@ case "${1:-}" in
     exec ./scripts/template-check.sh
     ;;
   --structure-only)
+    for script in scripts/check.sh scripts/template-check.sh; do
+      if [[ -f "$script" ]]; then
+        bash -n "$script"
+      fi
+    done
     exit 0
     ;;
   "")
