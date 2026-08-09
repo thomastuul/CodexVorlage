@@ -15,7 +15,9 @@ template_paths=(
   .github/pull_request_template.md
   .github/workflows/ci.yml
   .template-state
+  docs/decisions/README.md
   examples
+  scripts/project-check.sh.example
   src
   tests
 )
@@ -34,6 +36,8 @@ for script in scripts/check.sh scripts/template-check.sh; do
   fi
   bash -n "$script"
 done
+
+bash -n scripts/project-check.sh.example
 
 if [[ -e docs/templates/ISSUE.md || -e docs/templates/PULL_REQUEST.md ]]; then
   echo "GitHub-Vorlagen liegen noch im nicht automatisch erkannten docs/templates-Verzeichnis." >&2

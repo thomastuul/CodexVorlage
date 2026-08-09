@@ -16,6 +16,8 @@ Informationen zur Entstehung der Vorlage stehen unter
    gewählten Sprache übliche Verzeichnisse sind möglich und werden dann in
    `AGENTS.md` dokumentiert.
 4. Die projektspezifischen Prüfungen in `scripts/project-check.sh` anlegen.
+   `scripts/project-check.sh.example` zeigt einen sicheren Ausgangspunkt, der
+   ohne projektspezifische Befehle absichtlich fehlschlägt.
 5. Laufzeit und Werkzeuge in `.github/workflows/ci.yml` ergänzen und dort
    `./scripts/check.sh --template` durch `./scripts/check.sh` ersetzen.
 6. Architektur, Akzeptanzkriterien und Risiken unter `docs/` konkretisieren und
@@ -46,7 +48,7 @@ Dokumentationsänderungen stehen eingeschränkte Prüfmodi bereit:
 
 ```bash
 ./scripts/check.sh --template       # vollständige Prüfung der Vorlage
-./scripts/check.sh --structure-only # Struktur- und Diff-Prüfung, etwa für Doku
+./scripts/check.sh --structure-only # Struktur-, Diff- und Skript-Syntaxprüfung
 ```
 
 Der Vorlagenmodus wird durch die mitgelieferte CI verwendet. Nach der
@@ -131,10 +133,11 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 ├── .github/                    # CI sowie automatisch erkannte GitHub-Vorlagen
 ├── .template-state             # Marker der noch nicht initialisierten Vorlage
 ├── AGENTS.md                   # dauerhafte Projektregeln
-├── docs/                       # Architektur, Planung und Checklisten
+├── docs/                       # Architektur, Planung, Entscheidungen, Checklisten
 ├── examples/                   # Beispiele oder projekttypische Alternative
 ├── prompts/                    # Auftragsschablonen
 ├── scripts/check.sh            # einheitlicher Prüfpunkt
+├── scripts/project-check.sh.example # Vorlage für projektspezifische Prüfungen
 ├── src/                        # Anwendungscode oder projekttypische Alternative
 └── tests/                      # Verhaltenstests oder projekttypische Alternative
 ```

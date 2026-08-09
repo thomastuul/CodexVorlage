@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cat >&2 <<'MESSAGE'
+Keine projektspezifische Prüfung konfiguriert.
+
+Kopiere diese Datei nach scripts/project-check.sh, ersetze diese Meldung durch
+Build-, Test-, Lint- und Formatprüfungen des gewählten Ökosystems und mache die
+Datei ausführbar:
+
+  cp scripts/project-check.sh.example scripts/project-check.sh
+  chmod +x scripts/project-check.sh
+
+Beispiele für echte Befehle:
+  your-build-command
+  your-test-command
+  your-lint-command
+  your-format-check-command
+MESSAGE
+
+exit 2

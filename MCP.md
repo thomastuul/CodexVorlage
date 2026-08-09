@@ -12,8 +12,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 - **Hilft bei:** Der Untersuchung von Änderungen, dem Einordnen von
   Review-Rückmeldungen, der Diagnose fehlgeschlagener CI-Prüfungen und der
   Verknüpfung von Quellcode mit Issues.
-- **Für C++ relevant:** Besonders bei C++-Projekten, deren Quellcode, Reviews
-  und CI-Abläufe auf GitHub verwaltet werden.
+- **Relevant, wenn:** Quellcode, Reviews, Issues oder CI-Abläufe auf GitHub
+  verwaltet werden.
 
 ## Context7
 
@@ -22,8 +22,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 - **Hilft bei:** Der Prüfung aktueller APIs, der Vermeidung veralteter
   Funktionsaufrufe und der Suche nach zur eingesetzten Version passenden
   Beispielen.
-- **Für C++ relevant:** Nützlich für Bibliotheken und Werkzeuge wie Boost, Qt,
-  Catch2, GoogleTest oder CMake, sofern deren Dokumentation verfügbar ist.
+- **Relevant, wenn:** Das Projekt Bibliotheken, Frameworks oder Werkzeuge nutzt,
+  deren aktuelle Dokumentation während der Implementierung geprüft werden muss.
 
 ## Playwright MCP
 
@@ -32,9 +32,9 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 - **Hilft bei:** End-to-End-Tests, der Prüfung von Weboberflächen, der
   Reproduktion von Browserfehlern und der Untersuchung interaktiver
   Nutzerabläufe.
-- **Für C++ relevant:** Vor allem für C++-Dienste mit Weboberfläche, HTTP-API
-  oder eingebautem Administrationsfrontend; für reine Kommandozeilenprogramme
-  meist nicht erforderlich.
+- **Relevant, wenn:** Das Projekt eine Weboberfläche, browsergestützte
+  Nutzerabläufe, HTTP-APIs mit UI-Bezug oder ein Administrationsfrontend hat;
+  für reine Kommandozeilenprogramme meist nicht erforderlich.
 
 ## Filesystem MCP
 
@@ -60,8 +60,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
   PostgreSQL oder SQLite.
 - **Hilft bei:** Der Untersuchung von Schemas, Abfragen und Testdaten sowie bei
   der Diagnose datenbezogener Fehler.
-- **Für C++ relevant:** Sinnvoll für C++-Dienste mit Datenbankanbindung. Schreib-
-  und Produktionszugriffe sollten besonders eng begrenzt werden.
+- **Relevant, wenn:** Das Projekt eine Datenbankanbindung hat. Schreib- und
+  Produktionszugriffe sollten besonders eng begrenzt werden.
 
 ## Docker- und Kubernetes-MCPs
 
@@ -70,8 +70,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 - **Hilft bei:** Der Untersuchung von Logs, Containerzuständen,
   Deploymentfehlern und Unterschieden zwischen Entwicklungs- und
   Laufzeitumgebungen.
-- **Für C++ relevant:** Nützlich, wenn C++-Anwendungen in Containern gebaut,
-  getestet oder betrieben werden.
+- **Relevant, wenn:** Anwendungen in Containern gebaut, getestet oder betrieben
+  werden oder ihre Laufzeitumgebung über Kubernetes verwaltet wird.
 
 ## Sentry- und Monitoring-MCPs
 
@@ -79,9 +79,9 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
   Monitoring-Plattformen ein.
 - **Hilft bei:** Der Zuordnung von Produktionsfehlern zu Quellcode, Releases
   und auffälligen Laufzeitereignissen.
-- **Für C++ relevant:** Besonders hilfreich bei nativen Abstürzen und
-  Laufzeitfehlern, sofern Symbole, Releases und Ereignisdaten korrekt erfasst
-  werden.
+- **Relevant, wenn:** Produktionsfehler, Laufzeitereignisse oder Releases mit dem
+  Quellcode abgeglichen werden sollen. Bei nativen Programmen sind Symbole und
+  Release-Zuordnung besonders wichtig.
 
 ## Jira- und Linear-MCPs
 
@@ -89,8 +89,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
   dem Entwicklungsablauf.
 - **Hilft bei:** Der Ermittlung von Akzeptanzkriterien, dem Nachvollziehen von
   Entscheidungen und der Zuordnung von Änderungen zu Tickets.
-- **Für C++ relevant:** Sprachunabhängig und vor allem in Team- oder
-  Unternehmensprojekten nützlich.
+- **Relevant, wenn:** Anforderungen, Akzeptanzkriterien oder Fehlerberichte in
+  Ticketsystemen gepflegt werden.
 
 ## Security-MCPs
 
@@ -98,23 +98,23 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
   Änderungssätzen sowie die Analyse möglicher Schwachstellen.
 - **Hilft bei:** Security-Scans, Threat Models, der Validierung von Findings und
   der Untersuchung von Angriffspfaden.
-- **Für C++ relevant:** Besonders wertvoll bei systemnaher Software, direktem
-  Speicherzugriff, privilegierten Prozessen oder der Verarbeitung nicht
-  vertrauenswürdiger Eingaben.
+- **Relevant, wenn:** sicherheitsrelevante Verträge geprüft werden müssen,
+  insbesondere bei privilegierten Prozessen, sensiblen Daten oder der
+  Verarbeitung nicht vertrauenswürdiger Eingaben.
 
-## C++-Werkzeuge ohne MCP
+## Projektwerkzeuge ohne MCP
 
-Die zentrale C++-Werkzeugkette wird häufig direkt ausgeführt und benötigt nicht
-zwingend einen MCP-Server:
+Die zentrale Werkzeugkette eines Projekts wird häufig direkt ausgeführt und
+benötigt nicht zwingend einen MCP-Server. Typische Beispiele sind:
 
-- `clangd` für Codeverständnis und Navigation,
-- `clang-tidy` und `cppcheck` für statische Analyse,
-- `cmake`, `ninja` oder `make` für Builds,
-- `ctest` für Tests,
-- `gdb` oder `lldb` für Debugging,
-- AddressSanitizer, UndefinedBehaviorSanitizer und ThreadSanitizer für
-  Laufzeitprüfungen sowie
-- `valgrind` für Speicherdiagnosen.
+- Sprachserver wie `clangd`, `pyright`, `typescript-language-server` oder
+  `rust-analyzer` für Codeverständnis und Navigation,
+- Build- und Paketwerkzeuge wie `cmake`, `make`, `npm`, `uv`, `cargo` oder
+  `go`,
+- Test- und Qualitätswerkzeuge wie `ctest`, `pytest`, `vitest`, `cargo test`,
+  `go test`, `ruff`, `eslint`, `clang-tidy` oder `cppcheck`,
+- Debugger und Laufzeitprüfungen wie `gdb`, `lldb`, `debugpy`, AddressSanitizer,
+  UndefinedBehaviorSanitizer, ThreadSanitizer oder `valgrind`.
 
 Direkte, im Repository dokumentierte Befehle sind für diese Werkzeuge häufig
 einfacher, transparenter und reproduzierbarer als zusätzliche MCP-Schichten.
