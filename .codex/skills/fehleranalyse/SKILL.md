@@ -1,9 +1,9 @@
 ---
-name: debugging
+name: fehleranalyse
 description: Untersucht reproduzierbare Fehlfunktionen, grenzt Ursachen mit Gegenproben ein und belegt eine kleine Korrektur durch einen zuvor scheiternden Verhaltenstest. Verwenden, wenn ein konkretes Istproblem diagnostiziert und behoben werden soll.
 ---
 
-# Debugging
+# Fehleranalyse
 
 ## Eingangslage
 

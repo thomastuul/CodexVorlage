@@ -3,8 +3,8 @@
 ## Ziel
 
 Pflege dieses Repository als kleines, verständliches Projekt mit kontrollierten
-Codex-Workflows. Korrektheit, Nachvollziehbarkeit und kleine Diffs haben Vorrang
-vor zusätzlichen Funktionen.
+Codex-Arbeitsabläufen. Korrektheit, Nachvollziehbarkeit und kleine Diffs haben
+Vorrang vor zusätzlichen Funktionen.
 
 ## Orientierung
 
@@ -12,7 +12,7 @@ vor zusätzlichen Funktionen.
 - Verhaltenstests: `tests/` oder die dokumentierte, sprachübliche Alternative
 - ausführbare Beispiele: `examples/` oder die dokumentierte, sprachübliche Alternative
 - Architektur und Entscheidungen: `docs/`
-- wiederverwendbare Codex-Workflows: `.codex/skills/`
+- wiederverwendbare Codex-Arbeitsabläufe: `.codex/skills/`
 - manuelle Auftragsschablonen: `prompts/`
 
 ## Arbeitsweise
@@ -51,7 +51,7 @@ vor zusätzlichen Funktionen.
 - Leseoperationen wie `gh auth status`, `gh repo view`, `gh pr view`,
   `gh pr diff`, `gh pr checks`, `gh run view` und `gh api` dürfen ohne
   zusätzliche Rückfrage ausgeführt werden.
-- Schreiboperationen wie Pushes, PR-Erstellung, Kommentare, Reviews,
+- Schreiboperationen wie Pushes, PR-Erstellung, Kommentare, Prüfungen,
   Releases sowie Änderungen an Issues oder Repository-Einstellungen benötigen
   weiterhin einen ausdrücklichen Auftrag.
 - Vorhandene, für `gh` konfigurierte Zugangsdaten dürfen ausschließlich für
@@ -67,15 +67,15 @@ Pflicht vor Abschluss:
 
 Solange `.template-state` existiert, wird stattdessen die Vorlage selbst mit
 `./scripts/check.sh --template` geprüft. Für reine Dokumentationsänderungen ohne
-Auswirkung auf ausführbares Verhalten genügt `./scripts/check.sh
---structure-only`.
+Auswirkung auf ausführbares Verhalten genügt `./scripts/check.sh --structure-only`;
+Änderungen an Skripten oder CI benötigen mindestens den Vorlagenmodus.
 
 Die projektspezifischen Build-, Test-, Lint- und Formatprüfungen werden in
 `scripts/project-check.sh` gebündelt. Änderungen an öffentlichem Verhalten
 benötigen zusätzlich mindestens einen gezielten Test oder realen Aufruf im
 dokumentierten Beispielverzeichnis.
 
-## Review-Ausgabe
+## Prüfungsausgabe
 
 Ordne bestätigte Probleme nach ihrer möglichen Folge. Nenne Ort, sichtbare
 Auswirkung und Beleg. Führe ungeklärte Punkte getrennt auf; persönliche

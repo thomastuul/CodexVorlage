@@ -7,12 +7,12 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 
 ## GitHub MCP
 
-- **Zweck:** Verbindet den Entwicklungsassistenten mit Repositorys, Pull
-  Requests, Issues, Reviews und GitHub Actions.
+- **Zweck:** Verbindet den Entwicklungsassistenten mit Repositorys,
+  Pull Requests, Issues, Prüfungen und GitHub Actions.
 - **Hilft bei:** Der Untersuchung von Änderungen, dem Einordnen von
-  Review-Rückmeldungen, der Diagnose fehlgeschlagener CI-Prüfungen und der
+  Prüfrückmeldungen, der Diagnose fehlgeschlagener CI-Prüfungen und der
   Verknüpfung von Quellcode mit Issues.
-- **Relevant, wenn:** Quellcode, Reviews, Issues oder CI-Abläufe auf GitHub
+- **Relevant, wenn:** Quellcode, Prüfungen, Issues oder CI-Abläufe auf GitHub
   verwaltet werden.
 
 ## Context7

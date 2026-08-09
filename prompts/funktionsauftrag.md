@@ -1,4 +1,4 @@
-# Feature-Auftrag
+# Funktionsauftrag
 
 ```text
 Gewünschte Veränderung im Nutzerablauf: […]

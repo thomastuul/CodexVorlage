@@ -1,9 +1,9 @@
 ---
-name: code-review
-description: Bewertet lokale Änderungen auf nachweisbare Vertragsverletzungen, Datenrisiken, unbehandelte Fehler und fehlende Verhaltensprüfungen. Verwenden für Reviews von Arbeitsbaum oder lokalem Diff ohne Dateiänderungen.
+name: aenderungspruefung
+description: Bewertet lokale Änderungen auf nachweisbare Vertragsverletzungen, Datenrisiken, unbehandelte Fehler und fehlende Verhaltensprüfungen. Verwenden für Prüfungen von Arbeitsbaum oder lokalem Diff ohne Dateiänderungen.
 ---
 
-# Code Review
+# Änderungsprüfung
 
 1. Projektregeln, Arbeitsbaumstatus und den tatsächlich zu prüfenden
    Änderungssatz erfassen.
@@ -23,4 +23,4 @@ description: Bewertet lokale Änderungen auf nachweisbare Vertragsverletzungen, 
 Zuerst Probleme mit der größten Nutzer- oder Sicherheitsfolge nennen. Jeder
 Eintrag enthält Priorität, Ort, beobachtbare Folge, Nachweis und eine begrenzte
 Korrekturmöglichkeit. Ohne bestätigten Treffer ausdrücklich ein leeres Ergebnis
-melden und verbleibende Prüflücken nennen. Im Review keine Dateien bearbeiten.
+melden und verbleibende Prüflücken nennen. Bei der Prüfung keine Dateien bearbeiten.

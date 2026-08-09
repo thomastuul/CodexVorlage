@@ -1,11 +1,12 @@
 # Codex-Projektvorlage
 
 Diese Vorlage ist ein kleiner, sprachneutraler Ausgangspunkt für kontrollierte
-Codex-Workflows. Sie legt Arbeitsregeln, Planung, Tests, Review und CI fest,
-ohne eine Programmiersprache, ein Buildsystem oder ein Framework vorzugeben.
+Codex-Arbeitsabläufe. Sie legt Arbeitsregeln, Planung, Tests, Prüfung und CI
+fest, ohne eine Programmiersprache, ein Buildsystem oder ein Framework
+vorzugeben.
 
 Informationen zur Entstehung der Vorlage stehen unter
-[`AUTHOR.md`](AUTHOR.md).
+[`AUTOR.md`](AUTOR.md).
 
 ## Vorlage verwenden
 
@@ -43,6 +44,17 @@ dieser Voraussetzungen fehlt, endet die Prüfung mit einer verständlichen
 Fehlermeldung. So kann eine noch nicht konfigurierte Vorlage nicht versehentlich
 als fachlich geprüft gelten.
 
+Die Initialisierung gilt erst dann als abgeschlossen, wenn alle folgenden
+Bedingungen erfüllt sind:
+
+- `.template-state` wurde entfernt.
+- In `docs/ARCHITECTURE.md` und `docs/PROJECT_PLAN.md` steht kein Platzhalter
+  `[…]` mehr.
+- `.github/workflows/ci.yml` ruft `./scripts/check.sh` statt
+  `./scripts/check.sh --template` auf.
+- `scripts/project-check.sh` existiert, ist ausführbar und enthält die echten
+  Build-, Test-, Lint- und Formatprüfungen des Projekts.
+
 Für die Pflege der noch nicht initialisierten Vorlage und für reine
 Dokumentationsänderungen stehen eingeschränkte Prüfmodi bereit:
 
@@ -53,6 +65,12 @@ Dokumentationsänderungen stehen eingeschränkte Prüfmodi bereit:
 
 Der Vorlagenmodus wird durch die mitgelieferte CI verwendet. Nach der
 Initialisierung muss die CI auf den normalen Projektcheck umgestellt werden.
+
+Die lokale Codex-Konfiguration startet bewusst ohne Netzwerkzugriff. Aktiviere
+Netzwerk nur projekt- oder auftragsbezogen, wenn Paketmanager, Dokumentation,
+GitHub-Zugriffe oder andere externe Dienste wirklich benötigt werden.
+Lesezugriffe auf GitHub über `gh` sind in `AGENTS.md` geregelt; schreibende
+externe Aktionen brauchen weiterhin einen ausdrücklichen Auftrag.
 
 Ein möglicher Hook sieht beispielsweise so aus:
 
@@ -78,8 +96,8 @@ haben:
   Entscheidungen. Diese Dateien werden bei Bedarf als fachlicher Kontext
   gelesen.
 - `.codex/skills/` enthält wiederverwendbare Arbeitsabläufe, beispielsweise für
-  Debugging, Testplanung oder Reviews. Ein Skill ergänzt den konkreten Auftrag,
-  ersetzt ihn aber nicht.
+  Fehleranalyse, Testplanung oder Änderungsprüfung. Ein Arbeitsablauf ergänzt
+  den konkreten Auftrag, ersetzt ihn aber nicht.
 - `prompts/` enthält manuelle Auftragsschablonen. Codex liest diese Dateien nicht
   automatisch. Du wählst eine passende Vorlage aus, füllst sie aus und sendest
   den ausgefüllten Text als deine Anfrage an Codex.
@@ -87,10 +105,11 @@ haben:
 ### Einen Auftrag vorbereiten
 
 1. Wähle die Vorlage, die am besten zu deiner Aufgabe passt:
-   - `prompts/feature.md` für eine neue Funktion,
-   - `prompts/debugging.md` für einen reproduzierbaren Fehler,
-   - `prompts/refactoring.md` für eine Strukturverbesserung ohne neues Verhalten,
-   - `prompts/review.md` für eine Prüfung ohne Dateiänderungen.
+   - `prompts/funktionsauftrag.md` für eine neue Funktion,
+   - `prompts/fehleranalyse.md` für einen reproduzierbaren Fehler,
+   - `prompts/strukturpflege.md` für eine Strukturverbesserung ohne neues
+     Verhalten,
+   - `prompts/pruefung.md` für eine Prüfung ohne Dateiänderungen.
 2. Öffne die Datei und kopiere den Inhalt des Textblocks in deine Anfrage an
    Codex.
 3. Ersetze jeden Platzhalter `[…]` durch konkrete Angaben. Unbekannte Angaben
@@ -100,9 +119,9 @@ haben:
    ausdrücklich als Nicht-Ziele auf. So bleibt der Auftrag klein und eindeutig.
 5. Sende den ausgefüllten Auftrag. Codex kombiniert ihn mit den Regeln aus
    `AGENTS.md`, dem vorhandenen Code, den Tests und gegebenenfalls einem
-   passenden Skill.
+   passenden Arbeitsablauf.
 
-Ein kurzer ausgefüllter Feature-Auftrag kann so aussehen:
+Ein kurzer ausgefüllter Funktionsauftrag kann so aussehen:
 
 ```text
 Gewünschte Veränderung im Nutzerablauf: CSV-Berichte lassen sich als UTF-8 laden
@@ -129,15 +148,17 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 
 ```text
 .
-├── .codex/                     # lokale Codex-Konfiguration und Skills
+├── .codex/                     # lokale Codex-Konfiguration und Arbeitsabläufe
 ├── .github/                    # CI sowie automatisch erkannte GitHub-Vorlagen
 ├── .template-state             # Marker der noch nicht initialisierten Vorlage
 ├── AGENTS.md                   # dauerhafte Projektregeln
+├── AUTOR.md                    # Herkunft und Autorenschaft der Vorlage
 ├── docs/                       # Architektur, Planung, Entscheidungen, Checklisten
+├── ERWEITERUNGEN.md            # empfohlene Codex-Erweiterungen
 ├── examples/                   # Beispiele oder projekttypische Alternative
 ├── prompts/                    # Auftragsschablonen
 ├── scripts/check.sh            # einheitlicher Prüfpunkt
-├── scripts/project-check.sh.example # Vorlage für projektspezifische Prüfungen
+├── scripts/project-check.sh.example # Beispiel für projektspezifische Prüfungen
 ├── src/                        # Anwendungscode oder projekttypische Alternative
 └── tests/                      # Verhaltenstests oder projekttypische Alternative
 ```
