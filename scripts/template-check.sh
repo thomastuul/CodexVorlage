@@ -17,12 +17,14 @@ template_paths=(
   .template-state
   AUTOR.md
   docs/decisions/README.md
+  docs/examples/PROJECT_PLAN.example.md
   ERWEITERUNGEN.md
   examples
   prompts/fehleranalyse.md
   prompts/funktionsauftrag.md
   prompts/pruefung.md
   prompts/strukturpflege.md
+  scripts/doctor.sh
   scripts/project-check.sh.example
   src
   tests
@@ -35,7 +37,7 @@ for path in "${template_paths[@]}"; do
   fi
 done
 
-for script in scripts/check.sh scripts/template-check.sh; do
+for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh; do
   if [[ ! -x "$script" ]]; then
     echo "$script ist nicht ausführbar." >&2
     exit 1
