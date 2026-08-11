@@ -7,6 +7,7 @@
 - `scripts/project-check.sh` angelegt und ausführbar gemacht
 - CI vom Vorlagenmodus auf `./scripts/check.sh` umgestellt
 - Platzhalter in Architektur und Projektplan ersetzt
+- optional `./scripts/doctor.sh` ausgeführt und offene Punkte abgearbeitet
 - `.template-state` als letzten Schritt entfernt
 - `./scripts/check.sh` erfolgreich ausgeführt
 

@@ -8,6 +8,23 @@ vorzugeben.
 Informationen zur Entstehung der Vorlage stehen unter
 [`AUTOR.md`](AUTOR.md).
 
+## Für wen diese Vorlage gedacht ist
+
+Geeignet ist die Vorlage für kleine bis mittlere Softwareprojekte, bei denen
+Codex kontrolliert im Repository arbeiten soll: mit klaren Regeln,
+nachvollziehbaren Aufträgen, echten Prüfungen und kleinen Änderungssätzen. Sie
+passt besonders gut, wenn Laufzeit, Framework und Buildsystem noch bewusst vom
+konkreten Projekt abhängen sollen.
+
+Nicht geeignet ist sie als fertiger Framework-Starter. Sie enthält absichtlich
+keine Beispielanwendung, keine Paketmanager-Konfiguration und keine
+vorgetäuschten Standardtests. Wer sofort eine lauffähige Webapp, CLI oder
+Bibliothek erwartet, sollte diese Vorlage zuerst initialisieren oder einen
+sprachspezifischen Starter verwenden.
+
+Die Vorlage ist bewusst deutschsprachig. Für internationale Teams kann eine
+englische Kurzfassung oder eine übersetzte Kopie der Projektregeln sinnvoll sein.
+
 ## Vorlage verwenden
 
 1. Repository kopieren und projektspezifischen Namen sowie Zweck eintragen.
@@ -27,6 +44,37 @@ Informationen zur Entstehung der Vorlage stehen unter
 7. Die Datei `.template-state` als letzten Initialisierungsschritt entfernen.
 8. `./scripts/check.sh` ausführen und erst bei erfolgreichem Ergebnis mit der
    Implementierung beginnen.
+
+### Schnellstart für die Initialisierung
+
+Die folgenden Befehle zeigen den typischen technischen Ablauf. Sie ersetzen
+nicht das Ausfüllen der fachlichen Inhalte in `docs/` und die echten
+Prüfkommandos im Projektcheck.
+
+```bash
+# 1. Projektspezifischen Prüfpunkt vorbereiten.
+cp scripts/project-check.sh.example scripts/project-check.sh
+chmod +x scripts/project-check.sh
+
+# 2. In scripts/project-check.sh die Beispielmeldung durch echte Build-, Test-,
+#    Lint- und Formatprüfungen des gewählten Ökosystems ersetzen.
+
+# 3. docs/ARCHITECTURE.md und docs/PROJECT_PLAN.md ausfüllen.
+#    Ein mögliches ausgefülltes Muster steht in docs/examples/PROJECT_PLAN.example.md.
+
+# 4. .github/workflows/ci.yml vom Vorlagenmodus auf den Projektmodus umstellen:
+#    ./scripts/check.sh --template  ->  ./scripts/check.sh
+
+# 5. Optional prüfen, welche Initialisierungsschritte noch offen sind.
+./scripts/doctor.sh
+
+# 6. Erst als letzten Schritt den Vorlagenmarker entfernen und vollständig prüfen.
+rm .template-state
+./scripts/check.sh
+```
+
+`scripts/doctor.sh` ist nicht-destruktiv: Das Skript ändert keine Dateien,
+sondern meldet nur offene Initialisierungsschritte.
 
 ## Einheitlicher Prüfpunkt
 
@@ -61,6 +109,7 @@ Dokumentationsänderungen stehen eingeschränkte Prüfmodi bereit:
 ```bash
 ./scripts/check.sh --template       # vollständige Prüfung der Vorlage
 ./scripts/check.sh --structure-only # Struktur-, Diff- und Skript-Syntaxprüfung
+./scripts/doctor.sh                 # offene Initialisierungsschritte anzeigen
 ```
 
 Der Vorlagenmodus wird durch die mitgelieferte CI verwendet. Nach der
@@ -154,6 +203,7 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 ├── AGENTS.md                   # dauerhafte Projektregeln
 ├── AUTOR.md                    # Herkunft und Autorenschaft der Vorlage
 ├── docs/                       # Architektur, Planung, Entscheidungen, Checklisten
+├── docs/examples/              # ausgefüllte, nicht verbindliche Dokumentationsmuster
 ├── ERWEITERUNGEN.md            # empfohlene Codex-Erweiterungen
 ├── examples/                   # Beispiele oder projekttypische Alternative
 ├── prompts/                    # Auftragsschablonen
@@ -181,3 +231,20 @@ Diese Vorlage steht unter der [Apache License 2.0](LICENSE).
 Die Nutzung der Vorlage legt die Lizenz eines daraus entstehenden Projekts
 nicht fest. Übernommene Bestandteile der Vorlage unterliegen weiterhin der
 Apache License 2.0 und den darin genannten Hinweispflichten.
+
+Ein abgeleitetes Projekt kann eine eigene Lizenz wählen. In diesem Fall sollte
+die Projektlizenz klar von den übernommenen Vorlagenbestandteilen getrennt
+werden, zum Beispiel durch einen zusätzlichen Hinweis in der eigenen README oder
+in einer separaten `NOTICE`-Datei. Herkunftshinweise in `AUTOR.md` dürfen ergänzt
+werden; die Herkunft der übernommenen Vorlage sollte dabei nachvollziehbar
+bleiben.
+
+## English short summary
+
+This repository is a German, language-neutral Codex project template. It provides
+project rules, documentation placeholders, prompt templates, reusable Codex
+workflows, CI guardrails and a single verification entry point. It intentionally
+does not include an example application or fake default build commands. Before
+using it as a real project, replace the placeholders, add a real
+`scripts/project-check.sh`, switch CI from template mode to project mode, remove
+`.template-state`, and run `./scripts/check.sh`.

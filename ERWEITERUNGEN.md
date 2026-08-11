@@ -13,6 +13,12 @@ Integrationen für typische Entwicklungsaufgaben.
   bereit. Sie hilft dabei, sicherheitsrelevante Probleme nachvollziehbar zu
   entdecken, ihre tatsächliche Auswirkung zu prüfen und geeignete Korrekturen
   oder Härtungsmaßnahmen vorzubereiten.
+- **Nicht nötig, wenn:** Das Projekt keine sicherheitsrelevanten Daten,
+  Berechtigungen, externen Eingaben oder Veröffentlichungswege berührt und nur
+  lokal experimentiert wird.
+- **Beispielauftrag:** „Prüfe den aktuellen Diff auf konkrete
+  Sicherheitsrisiken. Bestätige jeden Treffer am Code oder durch einen kleinen
+  Aufruf und trenne offene Vermutungen von belegten Problemen.“
 
 ## GitHub
 
@@ -23,6 +29,11 @@ Integrationen für typische Entwicklungsaufgaben.
   bündelt die benötigten Informationen für Prüfungen und Fehleranalysen und kann
   bei ausdrücklichem Auftrag auch beim kontrollierten Veröffentlichen lokaler
   Änderungen helfen.
+- **Nicht nötig, wenn:** Das Projekt nur lokal geführt wird oder Issues, Pull
+  Requests und CI-Ergebnisse nicht auf GitHub liegen.
+- **Beispielauftrag:** „Untersuche die fehlgeschlagene GitHub-Actions-Prüfung
+  dieses Pull Requests, nenne die wahrscheinliche Ursache mit Logbeleg und
+  schlage die kleinste Korrektur vor.“
 
 ## Standardvorlagen (`openai-templates`)
 
@@ -31,6 +42,23 @@ Integrationen für typische Entwicklungsaufgaben.
 - **Zweck:** Die Erweiterung liefert wiederverwendbare Standardvorlagen für
   Produktivitätsdateien. Dadurch kann Codex Ergebnisse schneller in einer
   konsistenten, direkt weiterverwendbaren Form erzeugen.
+- **Nicht nötig, wenn:** Das Projekt ausschließlich Quellcode, Markdown oder
+  einfache Textartefakte erzeugt.
+- **Beispielauftrag:** „Erzeuge aus docs/PROJECT_PLAN.md eine kurze
+  Projektübersicht für Stakeholder und nutze eine passende, einheitliche
+  Dokumentvorlage.“
+
+## Auswahlhilfe
+
+| Situation | Sinnvolle Erweiterung | Warum |
+| --- | --- | --- |
+| Diff mit sensiblen Datenwegen, Authentifizierung oder externen Eingaben | Codex-Sicherheit | Sicherheitsfolgen strukturiert und belegbar prüfen |
+| Pull Requests, Issues oder CI auf GitHub | GitHub | Repository-Kontext, Checks und Diskussionen direkt einbeziehen |
+| Wiederverwendbare Dokumente, Tabellen oder Präsentationen | `openai-templates` | Einheitliches Ausgabeformat ohne jedes Mal neue Gestaltung |
+
+Beginne ohne zusätzliche Erweiterung, wenn die Standardwerkzeuge des Projekts
+reichen. Ergänze eine Erweiterung erst, wenn sie eine konkrete Informations- oder
+Arbeitslücke schließt.
 
 ## Empfehlung zur Verwendung
 
