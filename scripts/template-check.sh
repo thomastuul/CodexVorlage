@@ -22,6 +22,7 @@ template_paths=(
   examples
   prompts/fehleranalyse.md
   prompts/funktionsauftrag.md
+  prompts/initialisierung.md
   prompts/pruefung.md
   prompts/strukturpflege.md
   scripts/doctor.sh
