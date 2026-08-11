@@ -154,6 +154,8 @@ haben:
 ### Einen Auftrag vorbereiten
 
 1. Wähle die Vorlage, die am besten zu deiner Aufgabe passt:
+   - `prompts/initialisierung.md` für die kontrollierte Anpassung dieser Vorlage
+     an ein konkretes Projekt,
    - `prompts/funktionsauftrag.md` für eine neue Funktion,
    - `prompts/fehleranalyse.md` für einen reproduzierbaren Fehler,
    - `prompts/strukturpflege.md` für eine Strukturverbesserung ohne neues
@@ -182,6 +184,12 @@ Bekannter technischer Kontext: src/export/ und tests/export/
 Prüfweg: ./scripts/check.sh
 ```
 
+Für die erste Anpassung eines frisch kopierten Repositorys ist meist
+`prompts/initialisierung.md` der beste Startpunkt. Die Datei enthält mehrere
+Varianten: vollständige Initialisierung, nur Projektcheck einrichten,
+Architektur und Projektplan ausfüllen, bestehende Initialisierung prüfen oder
+bei noch unklarer Werkzeugwahl zunächst nur Entscheidungen sammeln.
+
 Die Platzhalter in `prompts/` bleiben bei der Initialisierung dieser Vorlage
 absichtlich erhalten, damit die Dateien für jeden neuen Auftrag wiederverwendet
 werden können. Dauerhafte Regeln gehören stattdessen in `AGENTS.md` und
@@ -206,7 +214,7 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 ├── docs/examples/              # ausgefüllte, nicht verbindliche Dokumentationsmuster
 ├── ERWEITERUNGEN.md            # empfohlene Codex-Erweiterungen
 ├── examples/                   # Beispiele oder projekttypische Alternative
-├── prompts/                    # Auftragsschablonen
+├── prompts/                    # Auftragsschablonen, inklusive Initialisierung
 ├── scripts/check.sh            # einheitlicher Prüfpunkt
 ├── scripts/project-check.sh.example # Beispiel für projektspezifische Prüfungen
 ├── src/                        # Anwendungscode oder projekttypische Alternative
