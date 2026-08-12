@@ -1,6 +1,9 @@
 # Codex-Projektvorlage
 
 [![CI](https://github.com/thomastuul/CodexVorlage/actions/workflows/ci.yml/badge.svg)](https://github.com/thomastuul/CodexVorlage/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/thomastuul/CodexVorlage)](LICENSE)
+![Template](https://img.shields.io/badge/type-project%20template-blue)
+![Docs](https://img.shields.io/badge/docs-deutsch-orange)
 
 Diese Vorlage ist ein kleiner, sprachneutraler Ausgangspunkt für kontrollierte
 Codex-Arbeitsabläufe. Sie legt Arbeitsregeln, Planung, Tests, Prüfung und CI
