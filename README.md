@@ -1,9 +1,21 @@
 # Codex-Projektvorlage
 
+[![CI](https://github.com/thomastuul/CodexVorlage/actions/workflows/ci.yml/badge.svg)](https://github.com/thomastuul/CodexVorlage/actions/workflows/ci.yml)
+
 Diese Vorlage ist ein kleiner, sprachneutraler Ausgangspunkt für kontrollierte
 Codex-Arbeitsabläufe. Sie legt Arbeitsregeln, Planung, Tests, Prüfung und CI
 fest, ohne eine Programmiersprache, ein Buildsystem oder ein Framework
 vorzugeben.
+
+Sie enthält:
+
+- `AGENTS.md` mit dauerhaften Arbeitsregeln für Codex,
+- `prompts/` mit wiederverwendbaren Auftragsschablonen,
+- `.codex/skills/` mit Arbeitsabläufen für Fehleranalyse, Testplanung und
+  Änderungsprüfung,
+- `scripts/check.sh` als einheitlichen lokalen und CI-Prüfpunkt,
+- eine GitHub-Actions-CI im Vorlagenmodus,
+- `docs/` für Architektur, Projektplanung, Entscheidungen und Checklisten.
 
 Informationen zur Entstehung der Vorlage stehen unter
 [`AUTOR.md`](AUTOR.md).
@@ -16,14 +28,16 @@ nachvollziehbaren Aufträgen, echten Prüfungen und kleinen Änderungssätzen. S
 passt besonders gut, wenn Laufzeit, Framework und Buildsystem noch bewusst vom
 konkreten Projekt abhängen sollen.
 
+Die Vorlage ist bewusst deutschsprachig. Für internationale Teams kann eine
+englische Kurzfassung oder eine übersetzte Kopie der Projektregeln sinnvoll sein.
+
+## Grenzen
+
 Nicht geeignet ist sie als fertiger Framework-Starter. Sie enthält absichtlich
 keine Beispielanwendung, keine Paketmanager-Konfiguration und keine
 vorgetäuschten Standardtests. Wer sofort eine lauffähige Webapp, CLI oder
 Bibliothek erwartet, sollte diese Vorlage zuerst initialisieren oder einen
 sprachspezifischen Starter verwenden.
-
-Die Vorlage ist bewusst deutschsprachig. Für internationale Teams kann eine
-englische Kurzfassung oder eine übersetzte Kopie der Projektregeln sinnvoll sein.
 
 ## Vorlage verwenden
 
@@ -136,6 +150,18 @@ your-format-check-command
 
 ## Mit Codex arbeiten
 
+### Kurzes Auftragsbeispiel
+
+```text
+Gewünschte Veränderung im Nutzerablauf: CSV-Berichte lassen sich als UTF-8 laden
+Heutiger Zustand: Umlaute werden in einigen Tabellenprogrammen beschädigt
+Betroffene Rollen: Mitarbeitende im Controlling
+Beobachtbarer Erfolgsnachweis: Der Export enthält „München“ unverändert
+Unveränderliche Leitplanken: Der PDF-Export bleibt unverändert
+Bekannter technischer Kontext: src/export/ und tests/export/
+Prüfweg: ./scripts/check.sh
+```
+
 Codex erhält Informationen aus mehreren Quellen, die unterschiedliche Aufgaben
 haben:
 
@@ -171,18 +197,6 @@ haben:
 5. Sende den ausgefüllten Auftrag. Codex kombiniert ihn mit den Regeln aus
    `AGENTS.md`, dem vorhandenen Code, den Tests und gegebenenfalls einem
    passenden Arbeitsablauf.
-
-Ein kurzer ausgefüllter Funktionsauftrag kann so aussehen:
-
-```text
-Gewünschte Veränderung im Nutzerablauf: CSV-Berichte lassen sich als UTF-8 laden
-Heutiger Zustand: Umlaute werden in einigen Tabellenprogrammen beschädigt
-Betroffene Rollen: Mitarbeitende im Controlling
-Beobachtbarer Erfolgsnachweis: Der Export enthält „München“ unverändert
-Unveränderliche Leitplanken: Der PDF-Export bleibt unverändert
-Bekannter technischer Kontext: src/export/ und tests/export/
-Prüfweg: ./scripts/check.sh
-```
 
 Für die erste Anpassung eines frisch kopierten Repositorys ist meist
 `prompts/initialisierung.md` der beste Startpunkt. Die Datei enthält mehrere
