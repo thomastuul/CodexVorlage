@@ -23,6 +23,24 @@ Sie enthält:
 Informationen zur Entstehung der Vorlage stehen unter
 [`AUTOR.md`](AUTOR.md).
 
+Ausgefüllte Startaufträge für typische Projektarten stehen in
+[`SCHNELLSTART.md`](SCHNELLSTART.md), zum Beispiel für C++, Java,
+Webentwicklung und Videoprojekte.
+
+## Kurzfassung
+
+1. Diese Vorlage zuerst an ein konkretes Projekt anpassen.
+2. Echte Build-, Test-, Lint- und Formatprüfungen in
+   `scripts/project-check.sh` hinterlegen.
+3. Platzhalter in `docs/ARCHITECTURE.md` und `docs/PROJECT_PLAN.md` ersetzen.
+4. CI vom Vorlagenmodus auf den Projektmodus umstellen.
+5. `.template-state` erst danach entfernen und `./scripts/check.sh` ausführen.
+
+Im frisch kopierten Zustand ist die Vorlage absichtlich noch kein grünes
+Projekt. Für die Pflege der unveränderten Vorlage dient
+`./scripts/check.sh --template`; für ein fertig initialisiertes Projekt dient
+`./scripts/check.sh`.
+
 ## Für wen diese Vorlage gedacht ist
 
 Geeignet ist die Vorlage für kleine bis mittlere Softwareprojekte, bei denen
@@ -43,6 +61,19 @@ Bibliothek erwartet, sollte diese Vorlage zuerst initialisieren oder einen
 sprachspezifischen Starter verwenden.
 
 ## Vorlage verwenden
+
+### Begriffe
+
+- **Vorlagenmodus:** prüft, ob diese noch nicht initialisierte Vorlage vollständig
+  und konsistent ist. Befehl: `./scripts/check.sh --template`.
+- **Projektmodus:** prüft ein fertig initialisiertes Projekt mit dessen echten
+  projektbezogenen Prüfungen. Befehl: `./scripts/check.sh`.
+- **`.template-state`:** Markerdatei für den noch nicht initialisierten Zustand.
+  Sie wird erst entfernt, wenn alle Projektangaben, Prüfungen und CI-Schritte
+  eingerichtet sind.
+- **`scripts/project-check.sh`:** projektspezifischer Prüfpunkt für Build, Tests,
+  Lint und Format. Die mitgelieferte `.example`-Datei ist nur ein sicherer
+  Ausgangspunkt und schlägt ohne Anpassung absichtlich fehl.
 
 1. Repository kopieren und projektspezifischen Namen sowie Zweck eintragen.
 2. Laufzeit, Buildsystem und Abhängigkeiten des Projekts festlegen.
@@ -98,6 +129,11 @@ sondern meldet nur offene Initialisierungsschritte.
 ```bash
 ./scripts/check.sh
 ```
+
+Im unveränderten Vorlagenzustand schlägt dieser Befehl absichtlich fehl, weil
+noch kein echtes Projekt konfiguriert ist. Nutze dann
+`./scripts/check.sh --template`. Erst nach der Initialisierung ist
+`./scripts/check.sh` der richtige vollständige Prüfpunkt.
 
 Das Skript prüft immer grundlegende Repository-Eigenschaften. Im normalen
 Projektmodus stellt es zusätzlich sicher, dass die Initialisierung abgeschlossen
@@ -170,6 +206,9 @@ haben:
 
 - [`AGENTS.md`](AGENTS.md) enthält die dauerhaften Arbeitsregeln des Projekts.
   Codex liest diese Datei automatisch, bevor es mit einer Aufgabe beginnt.
+- [`SCHNELLSTART.md`](SCHNELLSTART.md) enthält ausgefüllte Startaufträge für
+  typische Projektarten. Sie helfen beim ersten Anpassen einer frisch kopierten
+  Vorlage.
 - `docs/` enthält tatsächliches Projektwissen wie Architektur, Planung und
   Entscheidungen. Diese Dateien werden bei Bedarf als fachlicher Kontext
   gelesen.
@@ -224,6 +263,7 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 .
 ├── .codex/                     # lokale Codex-Konfiguration und Arbeitsabläufe
 ├── .github/                    # CI sowie automatisch erkannte GitHub-Vorlagen
+├── .env.example                # Vorlage für dokumentierte Umgebungsvariablen
 ├── .template-state             # Marker der noch nicht initialisierten Vorlage
 ├── AGENTS.md                   # dauerhafte Projektregeln
 ├── AUTOR.md                    # Herkunft und Autorenschaft der Vorlage
@@ -231,7 +271,10 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 ├── docs/examples/              # ausgefüllte, nicht verbindliche Dokumentationsmuster
 ├── ERWEITERUNGEN.md            # empfohlene Codex-Erweiterungen
 ├── examples/                   # Beispiele oder projekttypische Alternative
+├── LICENSE                     # Lizenz der übernommenen Vorlagenbestandteile
+├── MCP.md                      # Orientierung zu typischen MCP-Integrationen
 ├── prompts/                    # Auftragsschablonen, inklusive Initialisierung
+├── SCHNELLSTART.md             # ausgefüllte Startaufträge für typische Projekte
 ├── scripts/check.sh            # einheitlicher Prüfpunkt
 ├── scripts/project-check.sh.example # Beispiel für projektspezifische Prüfungen
 ├── src/                        # Anwendungscode oder projekttypische Alternative
