@@ -8,6 +8,10 @@ vorzugeben.
 Informationen zur Entstehung der Vorlage stehen unter
 [`AUTOR.md`](AUTOR.md).
 
+Ausgefüllte Startaufträge für typische Projektarten stehen in
+[`SCHNELLSTART.md`](SCHNELLSTART.md), zum Beispiel für C++, Java,
+Webentwicklung und Videoprojekte.
+
 ## Kurzfassung
 
 1. Diese Vorlage zuerst an ein konkretes Projekt anpassen.
@@ -173,6 +177,9 @@ haben:
 
 - [`AGENTS.md`](AGENTS.md) enthält die dauerhaften Arbeitsregeln des Projekts.
   Codex liest diese Datei automatisch, bevor es mit einer Aufgabe beginnt.
+- [`SCHNELLSTART.md`](SCHNELLSTART.md) enthält ausgefüllte Startaufträge für
+  typische Projektarten. Sie helfen beim ersten Anpassen einer frisch kopierten
+  Vorlage.
 - `docs/` enthält tatsächliches Projektwissen wie Architektur, Planung und
   Entscheidungen. Diese Dateien werden bei Bedarf als fachlicher Kontext
   gelesen.
@@ -250,6 +257,7 @@ Nach einer Änderung führst du den passenden Prüfmodus aus und prüfst den Dif
 ├── LICENSE                     # Lizenz der übernommenen Vorlagenbestandteile
 ├── MCP.md                      # Orientierung zu typischen MCP-Integrationen
 ├── prompts/                    # Auftragsschablonen, inklusive Initialisierung
+├── SCHNELLSTART.md             # ausgefüllte Startaufträge für typische Projekte
 ├── scripts/check.sh            # einheitlicher Prüfpunkt
 ├── scripts/project-check.sh.example # Beispiel für projektspezifische Prüfungen
 ├── src/                        # Anwendungscode oder projekttypische Alternative

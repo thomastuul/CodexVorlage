@@ -25,6 +25,7 @@ template_paths=(
   prompts/initialisierung.md
   prompts/pruefung.md
   prompts/strukturpflege.md
+  SCHNELLSTART.md
   scripts/doctor.sh
   scripts/project-check.sh.example
   src
