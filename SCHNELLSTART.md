@@ -1,8 +1,8 @@
 # Schnellstart mit Codex
 
-Diese Beispiele zeigen, wie Codex diese Vorlage für konkrete Projektarten
-initialisieren kann. Kopiere einen passenden Textblock in deine Codex-Anfrage und
-ersetze die Platzhalter `[…]` durch echte Angaben.
+Diese Anleitung zeigt zwei Wege, wie Codex die Vorlage für ein konkretes Projekt
+initialisieren kann: ein geführtes Interview für noch unklare Entscheidungen und
+fertige Textblöcke für bereits bekannte Projektangaben.
 
 Die Beispiele sind bewusst Startpunkte. Codex soll daraus keine Architektur,
 Abhängigkeiten oder Prüfwerkzeuge erfinden, die nicht aus deinen Angaben folgen.
@@ -11,11 +11,38 @@ Wenn eine Entscheidung noch fehlt, soll Codex sie als offen markieren.
 ## Vorgehen
 
 1. Repository aus dieser Vorlage kopieren.
-2. Ein passendes Beispiel unten auswählen.
-3. Platzhalter ausfüllen oder ausdrücklich als „noch offen“ markieren.
-4. Den ausgefüllten Text an Codex senden.
+2. Den geführten Einstieg oder ein passendes Projektbeispiel unten auswählen.
+3. Den Textblock an Codex senden; bei einem Projektbeispiel zuvor die Platzhalter
+   ausfüllen oder ausdrücklich als „noch offen“ markieren.
+4. Beim geführten Einstieg erst die Zusammenfassung prüfen und dann die
+   Dateiänderungen bestätigen.
 5. Erst nach erfolgreichem `./scripts/doctor.sh` und `./scripts/check.sh` mit der
    fachlichen Implementierung beginnen.
+
+## Geführter Einstieg
+
+Dieser Weg eignet sich, wenn Projektumfang oder technische Entscheidungen noch
+nicht vollständig feststehen. Codex stellt die Fragen in kleinen Gruppen,
+erläutert bei Bedarf Auswahlmöglichkeiten und fasst den geplanten Umfang
+zusammen. Bis zu deiner Bestätigung werden keine Dateien geändert.
+
+```text
+Hilf mir interaktiv, dieses Repository aus der Codex-Projektvorlage zu
+initialisieren.
+
+Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort beschriebenen
+Vorgehensweise. Prüfe zunächst den Vorlagenzustand und stelle mir danach die
+nötigen Fragen in kleinen, thematisch zusammengehörigen Gruppen. Akzeptiere
+„noch offen“ als Antwort und erkläre technische Auswahlmöglichkeiten kurz, wenn
+ich sie noch nicht beurteilen kann.
+
+Fasse Ziel, Nicht-Ziele, Entscheidungen, vorgesehene Dateiänderungen,
+Akzeptanzkriterien und Risiken zusammen. Ändere keine Dateien, bevor ich diese
+Zusammenfassung ausdrücklich bestätigt habe.
+```
+
+Wenn die wesentlichen Projektangaben bereits bekannt sind, kann stattdessen
+direkt eines der folgenden Beispiele verwendet werden.
 
 ## C++-Projekt
 
