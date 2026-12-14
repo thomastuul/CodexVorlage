@@ -22,10 +22,12 @@ template_paths=(
   examples
   prompts/fehleranalyse.md
   prompts/funktionsauftrag.md
+  prompts/gefuehrte-initialisierung.md
   prompts/initialisierung.md
   prompts/pruefung.md
   prompts/strukturpflege.md
   SCHNELLSTART.md
+  scripts/ci-check.awk
   scripts/doctor.sh
   scripts/project-check.sh.example
   src
@@ -69,5 +71,7 @@ if ! grep -Eq 'actions/checkout@[0-9a-f]{40}' .github/workflows/ci.yml; then
   echo "actions/checkout muss in der CI auf einen vollständigen Commit-SHA gepinnt sein." >&2
   exit 1
 fi
+
+bash tests/ci-check.sh
 
 echo "Vorlagenprüfung erfolgreich."

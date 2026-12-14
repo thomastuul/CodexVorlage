@@ -1,23 +1,9 @@
 # Schnellstart mit Codex
 
-Diese Anleitung zeigt zwei Wege, wie Codex die Vorlage für ein konkretes Projekt
-initialisieren kann: ein geführtes Interview für noch unklare Entscheidungen und
-fertige Textblöcke für bereits bekannte Projektangaben.
-
-Die Beispiele sind bewusst Startpunkte. Codex soll daraus keine Architektur,
-Abhängigkeiten oder Prüfwerkzeuge erfinden, die nicht aus deinen Angaben folgen.
-Wenn eine Entscheidung noch fehlt, soll Codex sie als offen markieren.
-
-## Vorgehen
-
-1. Repository aus dieser Vorlage kopieren.
-2. Den geführten Einstieg oder ein passendes Projektbeispiel unten auswählen.
-3. Den Textblock an Codex senden; bei einem Projektbeispiel zuvor die Platzhalter
-   ausfüllen oder ausdrücklich als „noch offen“ markieren.
-4. Beim geführten Einstieg erst die Zusammenfassung prüfen und dann die
-   Dateiänderungen bestätigen.
-5. Erst nach erfolgreichem `./scripts/doctor.sh` und `./scripts/check.sh` mit der
-   fachlichen Implementierung beginnen.
+Öffne eine eigene Kopie der Vorlage in Codex. Für ein neues Projekt beginne
+mit dem Interview oder wähle weiter unten einen Projektauftrag und ersetze
+die Platzhalter `[…]`. Für einen ersten Versuch reicht der
+[Minimal-Modus](#minimal-modus).
 
 ## Geführter Einstieg
 
@@ -41,8 +27,29 @@ Akzeptanzkriterien und Risiken zusammen. Ändere keine Dateien, bevor ich diese
 Zusammenfassung ausdrücklich bestätigt habe.
 ```
 
-Wenn die wesentlichen Projektangaben bereits bekannt sind, kann stattdessen
-direkt eines der folgenden Beispiele verwendet werden.
+## Minimal-Modus
+
+Du kannst eine Idee lokal ausprobieren, bevor du dich für ein Buildsystem
+oder Testwerkzeug entscheidest. Sende zum Beispiel diesen Auftrag an Codex:
+
+```text
+Zeige mir im Minimal-Modus, wie ein kleines Bash-Skript einen Namen begrüßt.
+Erstelle in examples/ ein neues Beispiel mit der Endung .sh. Überschreibe
+keine Dateien. Lass .template-state, CI und Projektunterlagen unverändert.
+Führe ./scripts/check.sh --minimal aus. Starte das Beispiel mit dem Namen
+Ada und prüfe, ob es genau „Hallo, Ada!“ ausgibt. Berichte beide Ergebnisse.
+```
+
+`./scripts/check.sh --minimal` funktioniert mit vorhandenem Vorlagenmarker.
+Es prüft Struktur, Git-Diff und Bash-Syntax. Die Beispiele unter
+`examples/*.sh` werden dabei nur auf Syntax geprüft. Erst der separate
+Aufruf zeigt, ob die Ausgabe stimmt.
+
+Offene Punkte bei `./scripts/doctor.sh` und der Abbruch von
+`./scripts/check.sh` sind in dieser Phase zu erwarten. Bevor du mit der
+Projektentwicklung beginnst, folge der
+[Initialisierungscheckliste](README.md#initialisierungscheckliste).
+Die folgenden Aufträge helfen dir dabei.
 
 ## C++-Projekt
 
@@ -130,11 +137,13 @@ Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
 Erster eigenständig nutzbarer Ablauf: […]
-Art des Projekts: Videopipeline, Schnittautomation, Rendering, Lernvideo oder noch offen: […]
+Art des Projekts: Videopipeline, Schnittautomation, Rendering,
+  Lernvideo oder noch offen: […]
 Sprache und Laufzeit: Python, Node.js, C++, Shell oder noch offen: […]
 Wichtige Werkzeuge: ffmpeg, Blender, Manim, MoviePy oder noch offen: […]
 Ein- und Ausgaben: […]
-Testbare Qualitätskriterien: Dateiformat, Dauer, Auflösung, Tonspur oder noch offen: […]
+Testbare Qualitätskriterien: Dateiformat, Dauer, Auflösung, Tonspur
+  oder noch offen: […]
 Umgang mit großen Mediendateien und Artefakten: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]

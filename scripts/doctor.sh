@@ -33,12 +33,10 @@ done
 
 if [[ ! -f ".github/workflows/ci.yml" ]]; then
   report_open ".github/workflows/ci.yml fehlt."
-elif grep -Fq './scripts/check.sh --template' .github/workflows/ci.yml; then
-  report_open "CI verwendet noch den Vorlagenmodus; auf ./scripts/check.sh umstellen."
-elif grep -Fq './scripts/check.sh' .github/workflows/ci.yml; then
+elif awk -f scripts/ci-check.awk .github/workflows/ci.yml; then
   report_done "CI ruft den Projektcheck auf."
 else
-  report_open "CI enthält keinen erkennbaren Aufruf von ./scripts/check.sh."
+  report_open "CI auf ./scripts/check.sh ohne Modus umstellen."
 fi
 
 project_check="scripts/project-check.sh"
