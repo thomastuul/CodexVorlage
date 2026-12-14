@@ -1,10 +1,11 @@
 # Empfohlene Codex-Erweiterungen
 
-Die folgenden Erweiterungen sind für die Arbeit mit dieser Projektvorlage empfohlen.
-Sie ergänzen Codex um wiederverwendbare Arbeitsabläufe und passende
-Integrationen für typische Entwicklungsaufgaben.
+Die Vorlage funktioniert ohne Plugins. Die Überschriften nennen den
+Anzeigenamen und die technische Kennung aus dem jeweiligen Codex-Plugin.
+Die Anzeige kann je nach Sprache abweichen. Prüfe in deinem Plugin-Katalog,
+welche Erweiterungen für deinen Zugang verfügbar sind.
 
-## Codex-Sicherheit
+## Codex Security (`codex-security`)
 
 - **Gut geeignet für:** Sicherheitsprüfungen von Repositorys und Änderungssätzen,
   Bedrohungsmodelle, die Validierung möglicher Schwachstellen und die Analyse
@@ -20,7 +21,7 @@ Integrationen für typische Entwicklungsaufgaben.
   Sicherheitsrisiken. Bestätige jeden Treffer am Code oder durch einen kleinen
   Aufruf und trenne offene Vermutungen von belegten Problemen.“
 
-## GitHub
+## GitHub (`github`)
 
 - **Gut geeignet für:** Das Untersuchen von Repositorys, Pull Requests und
   Issues, das Bearbeiten von Prüfrückmeldungen sowie die Diagnose
@@ -35,7 +36,7 @@ Integrationen für typische Entwicklungsaufgaben.
   dieses Pull Requests, nenne die wahrscheinliche Ursache mit Logbeleg und
   schlage die kleinste Korrektur vor.“
 
-## Standardvorlagen (`openai-templates`)
+## Default templates (`openai-templates`)
 
 - **Gut geeignet für:** Das Erstellen einheitlich gestalteter Dokumente,
   Tabellen und Präsentationen auf Basis von OpenAI-Vorlagen.
@@ -48,17 +49,8 @@ Integrationen für typische Entwicklungsaufgaben.
   Projektübersicht für Stakeholder und nutze eine passende, einheitliche
   Dokumentvorlage.“
 
-## Auswahlhilfe
-
-| Situation | Sinnvolle Erweiterung | Warum |
-| --- | --- | --- |
-| Diff mit sensiblen Datenwegen, Authentifizierung oder externen Eingaben | Codex-Sicherheit | Sicherheitsfolgen strukturiert und belegbar prüfen |
-| Pull Requests, Issues oder CI auf GitHub | GitHub | Repository-Kontext, Checks und Diskussionen direkt einbeziehen |
-| Wiederverwendbare Dokumente, Tabellen oder Präsentationen | `openai-templates` | Einheitliches Ausgabeformat ohne jedes Mal neue Gestaltung |
-
-Beginne ohne zusätzliche Erweiterung, wenn die Standardwerkzeuge des Projekts
-reichen. Ergänze eine Erweiterung erst, wenn sie eine konkrete Informations- oder
-Arbeitslücke schließt.
+Falls **Default templates** in deinem Katalog fehlt, gib Codex eine eigene
+Vorlage mit und beschreibe die gewünschte Gestaltung.
 
 ## Empfehlung zur Verwendung
 

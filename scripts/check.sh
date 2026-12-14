@@ -27,19 +27,31 @@ case "${1:-}" in
   --template)
     exec ./scripts/template-check.sh
     ;;
-  --structure-only)
+  --minimal|--structure-only)
     for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh; do
       if [[ -f "$script" ]]; then
         bash -n "$script"
       fi
     done
+    if [[ "$1" == --minimal ]]; then
+      if [[ ! -f .template-state ]]; then
+        echo "Projekt bereits ohne Vorlagenmarker. Nutze ./scripts/check.sh." >&2
+        exit 2
+      fi
+      for example in examples/*.sh; do
+        if [[ -f "$example" ]]; then
+          bash -n "$example"
+        fi
+      done
+      echo "Minimal-Modus: Struktur und Bash-Syntax geprüft. Keine Projekttests ausgeführt."
+    fi
     exit 0
     ;;
   "")
     ;;
   *)
     echo "Unbekannte Option: $1" >&2
-    echo "Verwendung: $0 [--template|--structure-only]" >&2
+    echo "Verwendung: $0 [--minimal|--template|--structure-only]" >&2
     exit 2
     ;;
 esac
@@ -57,9 +69,8 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
   fi
 done
 
-if grep -Fq './scripts/check.sh --template' .github/workflows/ci.yml; then
-  echo "Die CI verwendet noch den Vorlagenmodus." >&2
-  echo "Ersetze ihn nach der Initialisierung durch ./scripts/check.sh." >&2
+if [[ ! -f .github/workflows/ci.yml ]] || ! awk -f scripts/ci-check.awk .github/workflows/ci.yml; then
+  echo "Die CI muss ./scripts/check.sh ohne Modus aufrufen." >&2
   exit 2
 fi
 
