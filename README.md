@@ -6,12 +6,22 @@
 ![Docs](https://img.shields.io/badge/docs-deutsch-orange)
 
 Mit dieser Vorlage kannst du ein Softwareprojekt mit einem KI-Assistenten planen,
-umsetzen
-und prüfen. Sprache, Framework und Werkzeuge wählst du selbst.
+umsetzen und prüfen. Sprache, Framework und Werkzeuge wählst du selbst.
 
-[Assistenten einrichten](docs/ASSISTENTEN.md) erklärt die Mehrfachauswahl
-und den Einstieg mit Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor,
-OpenCode oder einem lokalen Modell.
+## Unterstützte KI-Assistenten
+
+| Assistent      | Einbindung                                              |
+| -------------- | ------------------------------------------------------- |
+| OpenAI Codex   | Erkennt Skills über `.agents/skills`.                   |
+| Claude Code    | Importiert die Projektregeln über `CLAUDE.md`.          |
+| Gemini CLI     | Importiert die Projektregeln über `GEMINI.md`.          |
+| GitHub Copilot | Liest den Verweis in `.github/copilot-instructions.md`. |
+| Cursor         | Nutzt `AGENTS.md` direkt.                               |
+| OpenCode       | Nutzt `AGENTS.md` direkt.                               |
+| Lokale Modelle | Du übergibst die Regeln und Anleitungen manuell.        |
+
+Du kannst [einen oder mehrere Assistenten einrichten](docs/ASSISTENTEN.md)
+und später zwischen ihnen wechseln.
 
 ## Geführter Einstieg
 
