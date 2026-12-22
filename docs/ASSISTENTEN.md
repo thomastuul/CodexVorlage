@@ -13,6 +13,8 @@ Prüfe vor der Weitergabe, ob sie vertrauliche Projektdaten enthalten.
 
 ## Einrichtung in der Projektkopie
 
+![So erhalten die Assistenten Regeln und Skills](assets/assistenten.svg)
+
 Wähle einen oder mehrere Namen. Für eine Vorschau und anschließend nach
 Bestätigung für die Einrichtung nutzt du beispielsweise diese Befehle.
 

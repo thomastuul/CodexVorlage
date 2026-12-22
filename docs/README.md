@@ -28,6 +28,8 @@ und später zwischen ihnen wechseln.
 
 ## Was gehört ins eigene Projekt?
 
+![Wie Regeln, Skills und Prompts die Umsetzung steuern](assets/projektbestandteile.svg)
+
 **Projekt.** Fülle [Plan](PROJECT_PLAN.md) und [Architektur](ARCHITECTURE.md)
 aus. Halte Entscheidungen in [decisions](decisions/README.md) fest.
 [AGENTS.md](../AGENTS.md) beschreibt dauerhafte Regeln.

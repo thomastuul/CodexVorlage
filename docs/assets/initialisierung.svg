@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 408.12224999999995 833.7999999999998" width="408.12224999999995" height="833.7999999999998">
+<title>Von der Vorlage zum geprüften Projekt</title>
+<metadata>Beautiful Mermaid 1.1.3 · GitHub Light / Dark
+<![CDATA[flowchart TD
+    A["Vorlage"] --> B["In Vorbereitung<br/>Projekt einrichten"]
+    B --> C["Lokaler Marker und<br/>aktive Workflows?"]
+    C -->|Ja| D["Ungültig<br/>Modus klären"]
+    C -->|Nein| E["Gegenprobe, Nachweis<br/>und Diagnose"]
+    E -->|Nach Freigabe| F[".template-state entfernen"]
+    F --> G["doctor.sh erfolgreich?"]
+    G -->|Nein| H["Unvollständig<br/>Nacharbeiten"]
+    G -->|Ja| I["Initialisiert<br/>Struktur bereit"]
+    I --> J["check.sh ausführen"]
+    J -->|Erfolg| K["Einrichtung<br/>abgeschlossen"]]]></metadata>
+<style>
+  svg { --bg:#ffffff;--fg:#1f2328;--line:#0557ad;--accent:#0557ad;--muted:#0557ad;--border:#0557ad; background:var(--bg) }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117;--fg:#e6edf3;--line:#71bbff;--accent:#71bbff;--muted:#71bbff;--border:#71bbff }
+  }
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="156.35375,48.900000000000006 156.35375,74.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="156.35375,128.70000000000002 156.35375,154.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="129.47858333333332,208.50000000000003 129.47858333333332,440.8999999999999 73.72999999999999,440.8999999999999 73.72999999999999,499.19999999999993" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="183.22891666666666,208.50000000000003 183.22891666666666,222.50000000000003 238.97749999999996,222.50000000000003 238.97749999999996,280.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nach Freigabe" points="238.97749999999996,334.6 238.97749999999996,406.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="238.97749999999996,443.8 238.97749999999996,469.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="210.12633333333332,506.7 210.12633333333332,520.7 169.69174999999996,520.7 169.69174999999996,579" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="G" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="267.82866666666666,506.7 267.82866666666666,520.7 308.26324999999997,520.7 308.26324999999997,579" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="I" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="308.26324999999997,632.8 308.26324999999997,658.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="J" data-to="K" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Erfolg" points="308.26324999999997,695.6999999999999 308.26324999999997,767.9999999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="edge-label" data-from="C" data-to="D" data-label="Ja">
+  <rect x="58.23" y="447.8999999999999" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="73.589" y="463.0499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
+</g>
+<g class="edge-label" data-from="C" data-to="E" data-label="Nein">
+  <rect x="218.97749999999996" y="229.50000000000003" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="238.49449999999996" y="244.65000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
+</g>
+<g class="edge-label" data-from="E" data-to="F" data-label="Nach Freigabe">
+  <rect x="194.47749999999996" y="355.6" width="88.33600000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="238.64549999999997" y="370.75" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nach Freigabe</text>
+</g>
+<g class="edge-label" data-from="G" data-to="H" data-label="Nein">
+  <rect x="149.69174999999996" y="527.7" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="169.20874999999995" y="542.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
+</g>
+<g class="edge-label" data-from="G" data-to="I" data-label="Ja">
+  <rect x="292.76324999999997" y="527.7" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="308.12224999999995" y="542.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
+</g>
+<g class="edge-label" data-from="J" data-to="K" data-label="Erfolg">
+  <rect x="284.76324999999997" y="716.6999999999999" width="46.162" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="307.84425" y="731.8499999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Erfolg</text>
+</g>
+<g class="node" data-id="A" data-label="Vorlage" data-shape="rectangle">
+  <rect x="111.66674999999998" y="12" width="89.374" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="156.35375" y="30.450000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Vorlage</text>
+</g>
+<g class="node" data-id="B" data-label="In Vorbereitung
+Projekt einrichten" data-shape="rectangle">
+  <rect x="83.13825" y="74.9" width="146.43099999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="156.35375" y="101.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="156.35375" dy="-3.9000000000000012">In Vorbereitung</tspan><tspan x="156.35375" dy="16.900000000000002">Projekt einrichten</tspan></text>
+</g>
+<g class="node" data-id="C" data-label="Lokaler Marker und
+aktive Workflows?" data-shape="rectangle">
+  <rect x="75.72824999999997" y="154.70000000000002" width="161.251" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="156.35375" y="181.60000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="156.35375" dy="-3.9000000000000012">Lokaler Marker und</tspan><tspan x="156.35375" dy="16.900000000000002">aktive Workflows?</tspan></text>
+</g>
+<g class="node" data-id="D" data-label="Ungültig
+Modus klären" data-shape="rectangle">
+  <rect x="12" y="499.19999999999993" width="123.46" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="73.72999999999999" y="526.0999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="73.72999999999999" dy="-3.9000000000000012">Ungültig</tspan><tspan x="73.72999999999999" dy="16.900000000000002">Modus klären</tspan></text>
+</g>
+<g class="node" data-id="E" data-label="Gegenprobe, Nachweis
+und Diagnose" data-shape="rectangle">
+  <rect x="149.45999999999998" y="280.8" width="179.03499999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="238.97749999999996" y="307.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="238.97749999999996" dy="-3.9000000000000012">Gegenprobe, Nachweis</tspan><tspan x="238.97749999999996" dy="16.900000000000002">und Diagnose</tspan></text>
+</g>
+<g class="node" data-id="F" data-label=".template-state entfernen" data-shape="rectangle">
+  <rect x="147.60749999999996" y="406.90000000000003" width="182.74" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="238.97749999999996" y="425.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">.template-state entfernen</text>
+</g>
+<g class="node" data-id="G" data-label="doctor.sh erfolgreich?" data-shape="rectangle">
+  <rect x="152.42399999999998" y="469.8" width="173.107" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="238.97749999999996" y="488.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">doctor.sh erfolgreich?</text>
+</g>
+<g class="node" data-id="H" data-label="Unvollständig
+Nacharbeiten" data-shape="rectangle">
+  <rect x="108.70274999999997" y="579" width="121.97800000000001" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="169.69174999999996" y="605.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="169.69174999999996" dy="-3.9000000000000012">Unvollständig</tspan><tspan x="169.69174999999996" dy="16.900000000000002">Nacharbeiten</tspan></text>
+</g>
+<g class="node" data-id="I" data-label="Initialisiert
+Struktur bereit" data-shape="rectangle">
+  <rect x="244.68075" y="579" width="127.165" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="308.26324999999997" y="605.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="308.26324999999997" dy="-3.9000000000000012">Initialisiert</tspan><tspan x="308.26324999999997" dy="16.900000000000002">Struktur bereit</tspan></text>
+</g>
+<g class="node" data-id="J" data-label="check.sh ausführen" data-shape="rectangle">
+  <rect x="228.37874999999997" y="658.8" width="159.769" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="308.26324999999997" y="677.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">check.sh ausführen</text>
+</g>
+<g class="node" data-id="K" data-label="Einrichtung
+abgeschlossen" data-shape="rectangle">
+  <rect x="241.34624999999994" y="767.9999999999999" width="133.834" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="308.26324999999997" y="794.8999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="308.26324999999997" dy="-3.9000000000000012">Einrichtung</tspan><tspan x="308.26324999999997" dy="16.900000000000002">abgeschlossen</tspan></text>
+</g>
+</svg>

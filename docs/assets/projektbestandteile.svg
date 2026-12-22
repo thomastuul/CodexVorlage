@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 387.73825000000005 300.3" width="387.73825000000005" height="300.3">
+<title>Wie die Projektbestandteile zusammenwirken</title>
+<metadata>Beautiful Mermaid 1.1.3 · GitHub Light / Dark
+<![CDATA[flowchart TD
+    A["Benutzer<br/>und Prompts"] --> C["KI-Assistent"]
+    B["AGENTS.md<br/>Regeln"] --> C
+    D["Skills<br/>Abläufe"] --> C
+    C --> E["Umsetzung"]
+    F["docs/<br/>Projektwissen"] --> E
+    E --> G["Prüfskripte<br/>Ergebnis prüfen"]]]></metadata>
+<style>
+  svg { --bg:#ffffff;--fg:#1f2328;--line:#0557ad;--accent:#0557ad;--muted:#0557ad;--border:#0557ad; background:var(--bg) }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117;--fg:#e6edf3;--line:#71bbff;--accent:#71bbff;--muted:#71bbff;--border:#71bbff }
+  }
+  text { font-family: 'Inter', system-ui, sans-serif; }
+  svg {
+    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
+    --_text:          var(--fg);
+    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
+    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
+    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
+    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
+    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
+    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
+    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
+    --_group-fill:    var(--bg);
+    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
+    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
+    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
+  }
+</style>
+<defs>
+  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
+    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
+    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
+  </marker>
+</defs>
+<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="69.65450000000001,74.25 69.65450000000001,87.25 179.14175,87.25 179.14175,100.25000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="198.59300000000002,74.25 198.59300000000002,87.25 179.14175,87.25 179.14175,100.25000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="313.082,74.25 313.082,87.25 179.14175,87.25 179.14175,100.25000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="179.14175,137.15000000000003 179.14175,162.82500000000002 265.28525,162.82500000000002 265.28525,171.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="F" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="312.52625,154.05 312.52625,162.82500000000002 265.28525,162.82500000000002 265.28525,171.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="E" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="265.28525,208.50000000000003 265.28525,234.50000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<g class="node" data-id="A" data-label="Benutzer
+und Prompts" data-shape="rectangle">
+  <rect x="12" y="20.450000000000003" width="115.30900000000001" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="69.65450000000001" y="47.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="69.65450000000001" dy="-3.9000000000000012">Benutzer</tspan><tspan x="69.65450000000001" dy="16.900000000000002">und Prompts</tspan></text>
+</g>
+<g class="node" data-id="C" data-label="KI-Assistent" data-shape="rectangle">
+  <rect x="122.96925" y="100.25000000000001" width="112.34500000000001" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="179.14175" y="118.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">KI-Assistent</text>
+</g>
+<g class="node" data-id="B" data-label="AGENTS.md
+Regeln" data-shape="rectangle">
+  <rect x="141.30900000000003" y="20.450000000000003" width="114.568" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="198.59300000000002" y="47.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="198.59300000000002" dy="-3.9000000000000012">AGENTS.md</tspan><tspan x="198.59300000000002" dy="16.900000000000002">Regeln</tspan></text>
+</g>
+<g class="node" data-id="D" data-label="Skills
+Abläufe" data-shape="rectangle">
+  <rect x="269.877" y="20.450000000000003" width="86.41" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="313.082" y="47.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="313.082" dy="-3.9000000000000012">Skills</tspan><tspan x="313.082" dy="16.900000000000002">Abläufe</tspan></text>
+</g>
+<g class="node" data-id="E" data-label="Umsetzung" data-shape="rectangle">
+  <rect x="211.70625" y="171.60000000000002" width="107.158" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="265.28525" y="190.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Umsetzung</text>
+</g>
+<g class="node" data-id="F" data-label="docs/
+Projektwissen" data-shape="rectangle">
+  <rect x="249.31425000000002" y="100.25000000000001" width="126.424" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="312.52625" y="127.15000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="312.52625" dy="-3.9000000000000012">docs/</tspan><tspan x="312.52625" dy="16.900000000000002">Projektwissen</tspan></text>
+</g>
+<g class="node" data-id="G" data-label="Prüfskripte
+Ergebnis prüfen" data-shape="rectangle">
+  <rect x="196.51575000000003" y="234.50000000000003" width="137.539" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="265.28525" y="261.40000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="265.28525" dy="-3.9000000000000012">Prüfskripte</tspan><tspan x="265.28525" dy="16.900000000000002">Ergebnis prüfen</tspan></text>
+</g>
+</svg>
