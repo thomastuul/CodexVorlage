@@ -4,7 +4,8 @@ set -euo pipefail
 project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$project_dir"
 
-./scripts/check.sh --structure-only
+source scripts/validation.sh
+./scripts/check.sh --minimal
 
 template_paths=(
   .codex/config.toml
@@ -27,7 +28,9 @@ template_paths=(
   prompts/pruefung.md
   prompts/strukturpflege.md
   SCHNELLSTART.md
-  scripts/ci-check.awk
+  scripts/ci-check.rb
+  docs/ARCHITECTURE.md
+  docs/PROJECT_PLAN.md
   scripts/doctor.sh
   scripts/project-check.sh.example
   src
@@ -67,11 +70,11 @@ if [[ -e prompts/feature.md || -e prompts/debugging.md \
   exit 1
 fi
 
-if ! grep -Eq 'actions/checkout@[0-9a-f]{40}' .github/workflows/ci.yml; then
-  echo "actions/checkout muss in der CI auf einen vollständigen Commit-SHA gepinnt sein." >&2
-  exit 1
-fi
-
+for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
+  has_content "$document" || { echo "$document ist leer." >&2; exit 1; }
+done
+workflow_ready --template
+./docs/examples/minimal/test.sh
 bash tests/ci-check.sh
 
 echo "Vorlagenprüfung erfolgreich."
