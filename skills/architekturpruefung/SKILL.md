@@ -11,7 +11,7 @@ Komponenten und Abhängigkeiten lesend bewerten.
 
 ## Benötigte Angaben
 
-Nutzerablauf, dokumentierte Verträge und betroffene Komponenten.
+Nutzerablauf, dokumentierte Zusagen zum Verhalten und betroffene Komponenten.
 
 ## Arbeitsablauf
 

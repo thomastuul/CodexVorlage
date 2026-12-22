@@ -8,7 +8,7 @@ source scripts/validation.sh
 ./scripts/check.sh --minimal
 
 if [[ -e .local-only ]]; then
-  echo "Lokale Vorbereitung statt Vorlage. Workflow und Betriebsart prüfen." >&2
+  echo "Lokale Vorbereitung statt Vorlage. Automatische Abläufe und gewählte Arbeitsweise prüfen." >&2
   exit 2
 fi
 requirements --template
@@ -36,7 +36,7 @@ fi
 
 if [[ -e prompts/feature.md || -e prompts/debugging.md \
   || -e prompts/refactoring.md || -e prompts/review.md ]]; then
-  echo "Auftragsschablonen verwenden noch englische Dateinamen." >&2
+  echo "Auftragsvorlagen verwenden noch englische Dateinamen." >&2
   exit 1
 fi
 

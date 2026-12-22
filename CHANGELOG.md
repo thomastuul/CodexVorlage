@@ -8,19 +8,21 @@
 
 - GitHub Actions verwendet den festgelegten Commit von
   [Checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1).
-  Die Git-Diff-Prüfung unterscheidet Pull Requests, Pushes und neue Branches.
+  Die die mit Git erfassten Änderungen (Diff)-Prüfung unterscheidet Pull
+  Requests, Pushes und neue Branches.
 - Die Workflowprüfung weist unpassende Prüfmodi und fehlende Vergleichswerte
   zurück. Bestehende GitHub-Projekte müssen ihren Workflow anpassen.
-- Die Diagnose meldet widersprüchliche Betriebsarten als ungültig.
-  Prüfnachweise erkennen eingerückte Duplikate und ungültige Fehlercodes.
+- Die Diagnose meldet widersprüchliche Einstellungen für lokale Prüfungen und
+  GitHub als ungültig. Prüfnachweise erkennen eingerückte Duplikate und
+  ungültige Fehlercodes.
 
 ### Hinzugefügt
 
 - Die Vorlagen-CI prüft die Scannerintegration mit
   [Gitleaks 8.30.1](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1)
   und einem synthetischen Testrepository.
-- Die Abnahme deckt unterbrochene Einrichtung, schreibgeschützte Dokumente
-  sowie Projektpfade mit Leerzeichen und Umlauten ab.
+- Die Abnahme deckt unterbrochene Einrichtung, schreibgeschützte Dokumente sowie
+  Projektpfade mit Leerzeichen und Umlauten ab.
 
 Hinweise für bestehende Projekte stehen in der
-[Migrationsanleitung](docs/RELEASE.md#migration).
+[Anleitung zum Versionswechsel](docs/RELEASE.md#umstieg-auf-eine-neue-version).

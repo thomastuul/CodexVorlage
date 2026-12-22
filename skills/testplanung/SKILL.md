@@ -1,6 +1,10 @@
 ---
 name: testplanung
-description: Entwirft aus Nutzerverträgen und Ausfallfolgen einen kompakten, priorisierten Satz beobachtbarer Prüfungen. Verwenden, wenn Testfälle geplant oder auf relevante Lücken untersucht werden sollen; Implementierung nur auf ausdrücklichen Auftrag.
+description:
+  Entwirft aus zugesichertem Verhalten und Ausfallfolgen einen kompakten,
+  priorisierten Satz beobachtbarer Prüfungen. Verwenden, wenn Testfälle geplant
+  oder auf relevante Lücken untersucht werden sollen; Implementierung nur auf
+  ausdrücklichen Auftrag.
 ---
 
 # Testplanung
@@ -15,7 +19,7 @@ Nutzerablauf, Grenzwerte und Ausfallfolgen.
 
 ## Arbeitsablauf
 
-1. Nutzervertrag, wichtige Aufrufer und bestehende Prüfungen erfassen.
+1. Zugesichertes Verhalten, wichtige Aufrufer und bestehende Prüfungen erfassen.
 2. Ergebnisse und Zustände benennen, die außerhalb der Komponente sichtbar sein
    müssen.
 3. Risiken nach möglicher Auswirkung und Eintrittswahrscheinlichkeit ordnen.
@@ -35,7 +39,7 @@ Jeder Test benötigt ein beobachtbares Ergebnis und einen klaren Fehlerfall.
 
 ## Grenzen und Abbruch
 
-Bei unklarem Vertrag Rückfrage statt erfundener Erwartung. Ohne Auftrag
+Bei unklarem Sollverhalten Rückfrage statt erfundener Erwartung. Ohne Auftrag
 keine Implementierung.
 
 ## Ergebnis

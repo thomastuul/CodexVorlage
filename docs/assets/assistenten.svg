@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 471.574 383.45000000000005" width="471.574" height="383.45000000000005">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 593.063 494.8" width="593.063" height="494.8">
 <title>Wie Assistenten die Projektregeln erhalten</title>
 <metadata>Beautiful Mermaid 1.1.3 · GitHub Light / Dark
 <![CDATA[flowchart LR
-    A["AGENTS.md<br/>und Skills"] --> B["Direkter<br/>Zugriff"]
+    A["AGENTS.md<br/>und Anleitungen"] --> B["Direkter<br/>Zugriff"]
     A --> C["Import oder<br/>Verweis"]
     A --> D["Manuelle<br/>Übergabe"]
     B --> E["Codex<br/>.agents/skills"]
     B --> F["Cursor und<br/>OpenCode"]
     C --> G["Claude und Gemini<br/>CLAUDE.md und<br/>GEMINI.md"]
     C --> H["Copilot<br/>copilot-instructions.md"]
-    D --> I["Lokales Modell<br/>Regeln und Skill<br/>als Text"]]]></metadata>
+    D --> I["Lokales Modell<br/>Regeln und Anleitung<br/>als Text"]]]></metadata>
 <style>
   svg { --bg:#ffffff;--fg:#1f2328;--line:#0557ad;--accent:#0557ad;--muted:#0557ad;--border:#0557ad; background:var(--bg) }
   @media (prefers-color-scheme: dark) {
@@ -40,59 +40,59 @@
     <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
   </marker>
 </defs>
-<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="126.568,221.07500000000002 139.068,221.07500000000002 139.068,72.80000000000001 151.568,72.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="126.568,221.07500000000002 139.068,221.07500000000002 139.068,221.07500000000002 151.568,221.07500000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="126.568,221.07500000000002 139.068,221.07500000000002 139.068,335.45 151.568,335.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="242.424,72.80000000000001 259.68475,72.80000000000001 259.68475,38.900000000000006 276.94550000000004,38.900000000000006" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="242.424,72.80000000000001 259.68475,72.80000000000001 259.68475,106.70000000000002 276.94550000000004,106.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="259.46700000000004,221.07500000000002 268.20625000000007,221.07500000000002 268.20625000000007,182.95000000000002 276.94550000000004,182.95000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="259.46700000000004,221.07500000000002 268.20625000000007,221.07500000000002 268.20625000000007,259.2 276.94550000000004,259.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="251.316,335.45 276.94550000000004,335.45000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="176.05700000000002,284.075 194.05700000000002,284.075 194.05700000000002,107.80000000000003 212.05700000000002,107.80000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="176.05700000000002,284.075 194.05700000000002,284.075 194.05700000000002,284.075 212.05700000000002,284.075" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="176.05700000000002,284.075 194.05700000000002,284.075 194.05700000000002,419.45 212.05700000000002,419.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="302.913,107.80000000000003 323.136,107.80000000000003 323.136,66.9 343.35900000000004,66.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="B" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="302.913,107.80000000000003 323.136,107.80000000000003 323.136,148.70000000000002 343.35900000000004,148.70000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="319.956,284.075 349.956,284.075 349.956,238.95000000000002 379.956,238.95000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="319.956,284.075 349.956,284.075 349.956,329.2 379.956,329.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="D" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="311.805,419.45 343.35900000000004,419.45000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
 <g class="node" data-id="A" data-label="AGENTS.md
-und Skills" data-shape="rectangle">
-  <rect x="12" y="194.175" width="114.568" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="69.28399999999999" y="221.07500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="69.28399999999999" dy="-3.9000000000000012">AGENTS.md</tspan><tspan x="69.28399999999999" dy="16.900000000000002">und Skills</tspan></text>
+und Anleitungen" data-shape="rectangle">
+  <rect x="40" y="257.175" width="136.05700000000002" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="108.02850000000001" y="284.075" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="108.02850000000001" dy="-3.9000000000000012">AGENTS.md</tspan><tspan x="108.02850000000001" dy="16.900000000000002">und Anleitungen</tspan></text>
 </g>
 <g class="node" data-id="B" data-label="Direkter
 Zugriff" data-shape="rectangle">
-  <rect x="151.568" y="45.900000000000006" width="90.856" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="196.996" y="72.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="196.996" dy="-3.9000000000000012">Direkter</tspan><tspan x="196.996" dy="16.900000000000002">Zugriff</tspan></text>
+  <rect x="212.05700000000002" y="80.90000000000002" width="90.856" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="257.485" y="107.80000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="257.485" dy="-3.9000000000000012">Direkter</tspan><tspan x="257.485" dy="16.900000000000002">Zugriff</tspan></text>
 </g>
 <g class="node" data-id="C" data-label="Import oder
 Verweis" data-shape="rectangle">
-  <rect x="151.568" y="194.175" width="107.89900000000002" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="205.5175" y="221.07500000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="205.5175" dy="-3.9000000000000012">Import oder</tspan><tspan x="205.5175" dy="16.900000000000002">Verweis</tspan></text>
+  <rect x="212.05700000000002" y="257.175" width="107.89900000000002" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="266.0065" y="284.075" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="266.0065" dy="-3.9000000000000012">Import oder</tspan><tspan x="266.0065" dy="16.900000000000002">Verweis</tspan></text>
 </g>
 <g class="node" data-id="D" data-label="Manuelle
 Übergabe" data-shape="rectangle">
-  <rect x="151.568" y="308.55" width="99.74799999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="201.442" y="335.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="201.442" dy="-3.9000000000000012">Manuelle</tspan><tspan x="201.442" dy="16.900000000000002">Übergabe</tspan></text>
+  <rect x="212.05700000000002" y="392.55" width="99.74799999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="261.93100000000004" y="419.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="261.93100000000004" dy="-3.9000000000000012">Manuelle</tspan><tspan x="261.93100000000004" dy="16.900000000000002">Übergabe</tspan></text>
 </g>
 <g class="node" data-id="E" data-label="Codex
 .agents/skills" data-shape="rectangle">
-  <rect x="276.94550000000004" y="12" width="119.75500000000001" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="336.82300000000004" y="38.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="336.82300000000004" dy="-3.9000000000000012">Codex</tspan><tspan x="336.82300000000004" dy="16.900000000000002">.agents/skills</tspan></text>
+  <rect x="343.35900000000004" y="40" width="119.75500000000001" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="403.23650000000004" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="403.23650000000004" dy="-3.9000000000000012">Codex</tspan><tspan x="403.23650000000004" dy="16.900000000000002">.agents/skills</tspan></text>
 </g>
 <g class="node" data-id="F" data-label="Cursor und
 OpenCode" data-shape="rectangle">
-  <rect x="276.94550000000004" y="79.80000000000001" width="109.381" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="331.636" y="106.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="331.636" dy="-3.9000000000000012">Cursor und</tspan><tspan x="331.636" dy="16.900000000000002">OpenCode</tspan></text>
+  <rect x="343.35900000000004" y="121.80000000000001" width="109.381" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="398.0495" y="148.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="398.0495" dy="-3.9000000000000012">Cursor und</tspan><tspan x="398.0495" dy="16.900000000000002">OpenCode</tspan></text>
 </g>
 <g class="node" data-id="G" data-label="Claude und Gemini
 CLAUDE.md und
 GEMINI.md" data-shape="rectangle">
-  <rect x="276.94550000000004" y="147.60000000000002" width="148.654" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="351.27250000000004" y="182.95000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="351.27250000000004" dy="-12.350000000000001">Claude und Gemini</tspan><tspan x="351.27250000000004" dy="16.900000000000002">CLAUDE.md und</tspan><tspan x="351.27250000000004" dy="16.900000000000002">GEMINI.md</tspan></text>
+  <rect x="379.956" y="203.60000000000002" width="148.654" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="454.283" y="238.95000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="454.283" dy="-12.350000000000001">Claude und Gemini</tspan><tspan x="454.283" dy="16.900000000000002">CLAUDE.md und</tspan><tspan x="454.283" dy="16.900000000000002">GEMINI.md</tspan></text>
 </g>
 <g class="node" data-id="H" data-label="Copilot
 copilot-instructions.md" data-shape="rectangle">
-  <rect x="276.94550000000004" y="232.3" width="173.107" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="363.499" y="259.2" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="363.499" dy="-3.9000000000000012">Copilot</tspan><tspan x="363.499" dy="16.900000000000002">copilot-instructions.md</tspan></text>
+  <rect x="379.956" y="302.3" width="173.107" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="466.5095" y="329.2" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="466.5095" dy="-3.9000000000000012">Copilot</tspan><tspan x="466.5095" dy="16.900000000000002">copilot-instructions.md</tspan></text>
 </g>
 <g class="node" data-id="I" data-label="Lokales Modell
-Regeln und Skill
+Regeln und Anleitung
 als Text" data-shape="rectangle">
-  <rect x="276.94550000000004" y="300.1" width="135.316" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="344.60350000000005" y="335.45000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="344.60350000000005" dy="-12.350000000000001">Lokales Modell</tspan><tspan x="344.60350000000005" dy="16.900000000000002">Regeln und Skill</tspan><tspan x="344.60350000000005" dy="16.900000000000002">als Text</tspan></text>
+  <rect x="343.35900000000004" y="384.1" width="164.95600000000002" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="425.83700000000005" y="419.45000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="425.83700000000005" dy="-12.350000000000001">Lokales Modell</tspan><tspan x="425.83700000000005" dy="16.900000000000002">Regeln und Anleitung</tspan><tspan x="425.83700000000005" dy="16.900000000000002">als Text</tspan></text>
 </g>
 </svg>

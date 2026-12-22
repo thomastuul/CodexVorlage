@@ -1,8 +1,8 @@
 # Häufig eingesetzte MCP-Server in der Softwareentwicklung
 
-Prüfe je Client die verfügbaren
-Werkzeuge, Datenfreigaben und Zugriffsrechte. Die Codex-Konfiguration gilt
-nur für Codex. Die [Einrichtung](docs/ASSISTENTEN.md) aktiviert keine Server.
+Prüfe je Client die verfügbaren Werkzeuge, Datenfreigaben und Zugriffsrechte.
+Die Codex-Konfiguration gilt nur für Codex. Die
+[Einrichtung](docs/ASSISTENTEN.md) aktiviert keine Server.
 
 Eine allgemein anerkannte Rangliste zur Nutzung von MCP-Servern gibt es nicht.
 Die folgende Auswahl umfasst jedoch typische Integrationen, die in
@@ -11,8 +11,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 
 ## GitHub MCP
 
-- **Zweck:** Verbindet den Entwicklungsassistenten mit Repositorys,
-  Pull Requests, Issues, Prüfungen und GitHub Actions.
+- **Zweck:** Verbindet den Entwicklungsassistenten mit Repositorys, Pull
+  Requests, Issues, Prüfungen und GitHub Actions.
 - **Hilft bei:** Der Untersuchung von Änderungen, dem Einordnen von
   Prüfrückmeldungen, der Diagnose fehlgeschlagener CI-Prüfungen und der
   Verknüpfung von Quellcode mit Issues.
@@ -21,8 +21,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 
 ## Context7
 
-- **Zweck:** Liefert aktuelle und möglichst versionsbezogene Dokumentation
-  sowie Codebeispiele für Bibliotheken und Frameworks.
+- **Zweck:** Liefert aktuelle und möglichst versionsbezogene Dokumentation sowie
+  Codebeispiele für Bibliotheken und Frameworks.
 - **Hilft bei:** Der Prüfung aktueller APIs, der Vermeidung veralteter
   Funktionsaufrufe und der Suche nach zur eingesetzten Version passenden
   Beispielen.
@@ -53,8 +53,8 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 
 - **Zweck:** Macht Git-Funktionen wie Status, Historie, Diffs, Commits und
   Branches über MCP verfügbar.
-- **Hilft bei:** Der Analyse der Änderungshistorie, dem Vergleich von
-  Versionen und der Vorbereitung nachvollziehbarer Änderungssätze.
+- **Hilft bei:** Der Analyse der Änderungshistorie, dem Vergleich von Versionen
+  und der Vorbereitung nachvollziehbarer Änderungen.
 - **Für Codex relevant:** Häufig redundant, weil Codex die lokal installierte
   Git-CLI direkt und kontrolliert verwenden kann.
 
@@ -73,37 +73,38 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
   Images, Deployments und Cluster bereit.
 - **Hilft bei:** Der Untersuchung von Logs, Containerzuständen,
   Deploymentfehlern und Unterschieden zwischen Entwicklungs- und
-  Laufzeitumgebungen.
+  Ausführungsumgebungumgebungen.
 - **Relevant, wenn:** Anwendungen in Containern gebaut, getestet oder betrieben
-  werden oder ihre Laufzeitumgebung über Kubernetes verwaltet wird.
+  werden oder ihre Ausführungsumgebungumgebung über Kubernetes verwaltet wird.
 
 ## Sentry- und Monitoring-MCPs
 
-- **Zweck:** Binden Fehlerüberwachung, Ereignisse und Laufzeitdiagnosen aus
-  Monitoring-Plattformen ein.
-- **Hilft bei:** Der Zuordnung von Produktionsfehlern zu Quellcode, Releases
-  und auffälligen Laufzeitereignissen.
-- **Relevant, wenn:** Produktionsfehler, Laufzeitereignisse oder Releases mit dem
-  Quellcode abgeglichen werden sollen. Bei nativen Programmen sind Symbole und
-  Release-Zuordnung besonders wichtig.
+- **Zweck:** Binden Fehlerüberwachung, Ereignisse und
+  Ausführungsumgebungdiagnosen aus Monitoring-Plattformen ein.
+- **Hilft bei:** Der Zuordnung von Produktionsfehlern zu Quellcode, Releases und
+  auffälligen Ausführungsumgebungereignissen.
+- **Relevant, wenn:** Produktionsfehler, Ausführungsumgebungereignisse oder
+  Releases mit dem Quellcode abgeglichen werden sollen. Bei nativen Programmen
+  sind Symbole und Release-Zuordnung besonders wichtig.
 
 ## Jira- und Linear-MCPs
 
-- **Zweck:** Verbinden Anforderungen, Fehlerberichte und Arbeitsaufträge mit
-  dem Entwicklungsablauf.
-- **Hilft bei:** Der Ermittlung von Akzeptanzkriterien, dem Nachvollziehen von
-  Entscheidungen und der Zuordnung von Änderungen zu Tickets.
-- **Relevant, wenn:** Anforderungen, Akzeptanzkriterien oder Fehlerberichte in
-  Ticketsystemen gepflegt werden.
+- **Zweck:** Verbinden Anforderungen, Fehlerberichte und Arbeitsaufträge mit dem
+  Entwicklungsablauf.
+- **Hilft bei:** Der Ermittlung von Kriterien für die erfolgreiche Umsetzung,
+  dem Nachvollziehen von Entscheidungen und der Zuordnung von Änderungen zu
+  Tickets.
+- **Relevant, wenn:** Anforderungen, Kriterien für die erfolgreiche Umsetzung
+  oder Fehlerberichte in Ticketsystemen gepflegt werden.
 
 ## Security-MCPs
 
 - **Zweck:** Unterstützen Sicherheitsprüfungen von Repositorys und
-  Änderungssätzen sowie die Analyse möglicher Schwachstellen.
+  zusammengehörigen Änderungen sowie die Analyse möglicher Schwachstellen.
 - **Hilft bei:** Security-Scans, Threat Models, der Validierung von Findings und
   der Untersuchung von Angriffspfaden.
-- **Relevant, wenn:** sicherheitsrelevante Verträge geprüft werden müssen,
-  insbesondere bei privilegierten Prozessen, sensiblen Daten oder der
+- **Relevant, wenn:** Sicherheitsanforderungen an Schnittstellen geprüft werden
+  müssen, insbesondere bei privilegierten Prozessen, sensiblen Daten oder der
   Verarbeitung nicht vertrauenswürdiger Eingaben.
 
 ## Projektwerkzeuge ohne MCP
@@ -113,12 +114,11 @@ benötigt nicht zwingend einen MCP-Server. Typische Beispiele sind:
 
 - Sprachserver wie `clangd`, `pyright`, `typescript-language-server` oder
   `rust-analyzer` für Codeverständnis und Navigation,
-- Build- und Paketwerkzeuge wie `cmake`, `make`, `npm`, `uv`, `cargo` oder
-  `go`,
+- Build- und Paketwerkzeuge wie `cmake`, `make`, `npm`, `uv`, `cargo` oder `go`,
 - Test- und Qualitätswerkzeuge wie `ctest`, `pytest`, `vitest`, `cargo test`,
   `go test`, `ruff`, `eslint`, `clang-tidy` oder `cppcheck`,
-- Debugger und Laufzeitprüfungen wie `gdb`, `lldb`, `debugpy`, AddressSanitizer,
-  UndefinedBehaviorSanitizer, ThreadSanitizer oder `valgrind`.
+- Debugger und Ausführungsumgebungprüfungen wie `gdb`, `lldb`, `debugpy`,
+  AddressSanitizer, UndefinedBehaviorSanitizer, ThreadSanitizer oder `valgrind`.
 
 Direkte, im Repository dokumentierte Befehle sind für diese Werkzeuge häufig
 einfacher, transparenter und reproduzierbarer als zusätzliche MCP-Schichten.

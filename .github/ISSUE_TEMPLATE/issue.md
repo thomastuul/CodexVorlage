@@ -12,11 +12,11 @@
 
 […]
 
-## Umfang / Nicht-Ziele
+## Was gehört zum Auftrag und was bleibt ausgeschlossen?
 
 […]
 
-## Akzeptanzkriterien
+## Kriterien für die erfolgreiche Umsetzung
 
 - [ ] […]
 

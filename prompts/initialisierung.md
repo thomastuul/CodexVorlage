@@ -1,32 +1,31 @@
-# Initialisierung aus der Vorlage
+# Projekteinrichtung aus der Vorlage
 
-Diese Auftragsschablonen helfen dabei, ein frisch kopiertes Repository mit KI-Unterstützung
-kontrolliert an ein konkretes Projekt anzupassen. Kopiere den passenden
-Textblock in deine Anfrage und ersetze die Platzhalter `[…]` durch echte
-Angaben. Unbekannte Punkte dürfen als „noch offen“ markiert werden.
+Diese Auftragsvorlagen helfen dabei, ein frisch kopiertes Repository mit
+KI-Unterstützung kontrolliert an ein konkretes Projekt anzupassen. Kopiere den
+passenden Textblock in deine Anfrage und ersetze die Platzhalter `[…]` durch
+echte Angaben. Unbekannte Punkte dürfen als „noch offen“ markiert werden.
 
-## 1. Gesamte Vorlage initialisieren
+## 1. Eigenes Projekt einrichten
 
 ```text
-Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-KI-Projektvorlage für folgendes
-Projekt:
+Folge docs/INITIALISIERUNG.md. Richte mit dieser Vorlage folgendes Projekt
+ein:
 
 KI-Assistenten (Mehrfachauswahl oder offen): […]
 Projektname: […]
 Zweck in einem Satz: […]
-Hauptnutzer und wichtigste Nutzungssituation: […]
-Erster eigenständig nutzbarer Ablauf: […]
-Sprache/Laufzeit: […]
+Hauptnutzer und wichtigster Anwendungsfall: […]
+Erste eigenständig nutzbare Funktion: […]
+Sprache/Ausführungsumgebung: […]
 Buildsystem oder Paketmanager: […]
 Testframework: […]
-Lint- und Formatwerkzeuge: […]
-Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Codeprüfung und Formatierung: […]
+Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
 Zielsysteme, CI und erlaubte Netzwerkzugriffe: […]
 Externe Systeme oder sensible Daten: […]
-Nicht-Ziele: […]
+Was ausdrücklich ausgeschlossen ist: […]
 
-Passe nur die für die Initialisierung nötigen Dateien an:
+Passe nur die für die Projekteinrichtung nötigen Dateien an:
 - README.md
 - AGENTS.md
 - docs/ARCHITECTURE.md
@@ -35,12 +34,13 @@ Passe nur die für die Initialisierung nötigen Dateien an:
 - .github/workflows/ci.yml oder .local-only und docs/ci.yml.example
 - gegebenenfalls .gitignore und .env.example
 
-Erfinde keine Projektarchitektur, Abhängigkeiten oder Prüfwerkzeuge, die aus den
-Angaben nicht folgen. Markiere offene Entscheidungen ausdrücklich. Bei offenen
-Pflichtentscheidungen stoppe mit Marker. Sonst entferne
-.template-state erst als letzten Initialisierungsschritt. Führe danach
-./scripts/doctor.sh und ./scripts/check.sh aus. Berichte geänderte Dateien,
-Prüfergebnisse und verbleibende offene Punkte.
+Erfinde keine Projektarchitektur, Abhängigkeiten oder Prüfwerkzeuge, die aus
+den Angaben nicht folgen. Markiere offene Entscheidungen ausdrücklich. Solange
+notwendige Entscheidungen ausstehen, halte an und behalte .template-state.
+Entferne .template-state erst am Ende, wenn beide Testfälle das erwartete
+Ergebnis liefern und ich zugestimmt habe. Führe danach ./scripts/doctor.sh und
+./scripts/check.sh aus. Berichte geänderte Dateien, Prüfergebnisse und
+verbleibende offene Punkte.
 ```
 
 ## 2. Projektcheck einrichten
@@ -57,11 +57,11 @@ Verwendete Werkzeuge:
 
 Der Check darf nicht nur erfolgreich enden, sondern muss echte projektbezogene
 Prüfungen ausführen. Nutze Bash mit set -euo pipefail, halte die Befehle knapp
-und nachvollziehbar und führe keine externen Schreibaktionen aus. Mache die
-Datei
-ausführbar. Prüfe sie direkt einschließlich Gegenprobe und dokumentiere
-beide Ergebnisse. Führe ./scripts/doctor.sh aus. Nutze ./scripts/check.sh
-erst nach abgeschlossener Einrichtung ohne Marker.
+und nachvollziehbar und ändere nichts an externen Systemen. Mache die Datei
+ausführbar. Prüfe sie direkt mit einem gültigen und einem absichtlich
+fehlerhaften Fall und dokumentiere beide Ergebnisse. Führe ./scripts/doctor.sh
+aus. Nutze ./scripts/check.sh erst nach abgeschlossener Einrichtung ohne
+.template-state.
 ```
 
 ## 3. Architektur und Projektplan konkretisieren
@@ -73,44 +73,47 @@ Projektzweck: […]
 Nutzerrollen: […]
 Wichtigster Nutzerablauf: […]
 Eingaben und Ausgaben: […]
-Externe Systeme und Vertrauensgrenzen: […]
+Externe Systeme und Übergänge zwischen Bereichen mit unterschiedlichen
+Sicherheitsanforderungen: […]
 Dauerhaft gespeicherte Daten: […]
 Sensible oder personenbezogene Daten: […]
-Nicht-Ziele: […]
+Was ausdrücklich ausgeschlossen ist: […]
 Erfolgskriterien: […]
-Erster Lieferabschnitt: […]
+Erster Umsetzungsschritt: […]
 Offene Entscheidungen: […]
 
 Ersetze alle Platzhalter […]. Dokumentiere nur, was aus den Angaben ableitbar
 ist. Wenn eine wichtige Information fehlt, schreibe sie als offene Entscheidung
 statt sie zu erfinden. Führe anschließend ./scripts/doctor.sh aus und berichte,
-ob noch Initialisierungsschritte offen sind.
+ob noch Schritte zur Einrichtung offen sind.
 ```
 
-## 4. Bestehende Initialisierung prüfen und abschließen
+## 4. Bestehende Projekteinrichtung prüfen und abschließen
 
 ```text
-Prüfe, ob dieses Repository vollständig aus der Vorlage initialisiert wurde.
+Prüfe, ob dieses Repository vollständig aus der Vorlage eingerichtet wurde.
 
 Folge docs/INITIALISIERUNG.md ab der Diagnose. Behebe ausschließlich
-Einrichtungsprobleme. Beachte Gegenprobe und Freigabe. Berichte offene
-Punkte, geänderte Dateien, Prüfergebnisse und verbleibende Risiken.
+Einrichtungsprobleme. Teste den Normalfall und einen absichtlich fehlerhaften
+Fall. Warte vor dem Entfernen von .template-state auf meine Freigabe. Berichte
+offene Punkte, geänderte Dateien, Prüfergebnisse und verbleibende Risiken.
 ```
 
 ## 5. Minimalauftrag bei noch unklarer Werkzeugwahl
 
 ```text
 Hilf mir, diese KI-Projektvorlage für ein neues Projekt vorzubereiten, ohne
-sie schon vollständig zu initialisieren.
+sie schon vollständig einzurichten.
 
 Bekannt ist:
 - Projektidee: […]
 - Zielnutzer: […]
-- wahrscheinlich verwendete Sprache oder Laufzeit: […]
+- wahrscheinlich verwendete Sprache oder Ausführungsumgebung: […]
 - noch unklare Werkzeugentscheidung: […]
 
 Lies README.md, AGENTS.md, docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md und
-scripts/check.sh. Schlage danach eine kurze Initialisierungsreihenfolge vor und
-nenne die Entscheidungen, die ich vor dem Entfernen von .template-state treffen
-muss. Bearbeite keine Dateien, außer ich bestätige den vorgeschlagenen Umfang.
+scripts/check.sh. Schlage danach eine kurze Reihenfolge für die Einrichtung
+vor und nenne die Entscheidungen, die ich vor dem Entfernen von
+.template-state treffen muss. Bearbeite keine Dateien, außer ich bestätige den
+vorgeschlagenen Umfang.
 ```

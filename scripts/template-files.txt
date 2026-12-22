@@ -19,6 +19,7 @@ docs/ARCHITECTURE.md
 docs/ASSISTENTEN.md
 docs/CHECKLISTS.md
 docs/English.md
+docs/GLOSSAR.md
 docs/INITIALISIERUNG.md
 docs/PROJECT_PLAN.md
 docs/PRUEFUNGEN.md

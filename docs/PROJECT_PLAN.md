@@ -2,30 +2,31 @@
 
 ## Gewünschte Wirkung
 
-- Welche beobachtbare Veränderung soll das Projekt bewirken? […]
-- Für wen ist diese Veränderung relevant? […]
+- Was soll mit dem fertigen Projekt einfacher, schneller oder überhaupt erst
+  möglich werden? […]
+- Wem hilft das? […]
 
 ## Ausgangslage und Grenzen
 
 - Wie wird die Aufgabe heute erledigt? […]
 - Was bleibt bewusst außerhalb dieses Vorhabens? […]
-- Welche Regeln oder Verträge dürfen sich nicht ändern? […]
+- Welche Regeln und welches Verhalten müssen erhalten bleiben? […]
 
 ## Nachweis des Erfolgs
 
 - [ ] Ein realer Ablauf zeigt das gewünschte Ergebnis: […]
 - [ ] Ein Grenz- oder Fehlerszenario endet kontrolliert: […]
-- [ ] Die vorgesehenen Prüfkommandos sind erfolgreich: […]
+- [ ] Die vorgesehenen Befehle zur Überprüfung sind erfolgreich: […]
 
-## Erster Lieferabschnitt
+## Erster Umsetzungsschritt
 
-- enthaltene Nutzerhandlung: […]
+- Was der Benutzer tun kann: […]
 - dafür notwendige Änderung: […]
 - bewusst auf später verschoben: […]
 
 ## Technischer Rahmen
 
-- vorhandene Laufzeit und Werkzeuge: […]
+- vorhandene Ausführungsumgebung und Werkzeuge: […]
 - berührte Schnittstellen und Daten: […]
 - vorgesehene Prüfungen: […]
 - unterstützte Betriebsumgebungen: […]
@@ -34,7 +35,7 @@
 
 - Frage, mögliche Folgen und verantwortliche Person: […]
 
-## Abschlussbedingung
+## Voraussetzungen für den Abschluss
 
 - [ ] Ergebnisse, Grenzen und verbleibende Unsicherheit sind dokumentiert.
 - [ ] `./scripts/check.sh` ist erfolgreich.

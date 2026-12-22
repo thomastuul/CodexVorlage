@@ -5,7 +5,7 @@ Beobachtetes Problem: […]
 Erwarteter Nutzerablauf: […]
 Kleinster bekannter Auslöser: […]
 Anonymisierte Ausgabe, bereinigte Logs oder Fehlermeldung: […]
-Laufzeit und Umgebung: […]
+Ausführungsumgebung und Betriebssystem: […]
 Betroffener Bereich: […]
 Bereits geprüfte Erklärungen: […]
 

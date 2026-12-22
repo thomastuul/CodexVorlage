@@ -1,15 +1,15 @@
 # Empfohlene Codex-Erweiterungen
 
-Die Vorlage funktioniert ohne Plugins. Die Überschriften nennen den
-Anzeigenamen und die technische Kennung aus dem jeweiligen Codex-Plugin.
-Die Anzeige kann je nach Sprache abweichen. Prüfe in deinem Plugin-Katalog,
-welche Erweiterungen für deinen Zugang verfügbar sind.
+Die Vorlage funktioniert ohne Plugins. Die Überschriften nennen den Anzeigenamen
+und die technische Kennung aus dem jeweiligen Codex-Plugin. Die Anzeige kann je
+nach Sprache abweichen. Prüfe in deinem Plugin-Katalog, welche Erweiterungen für
+deinen Zugang verfügbar sind.
 
 ## Codex Security (`codex-security`)
 
-- **Gut geeignet für:** Sicherheitsprüfungen von Repositorys und Änderungssätzen,
-  Bedrohungsmodelle, die Validierung möglicher Schwachstellen und die Analyse
-  von Angriffspfaden.
+- **Gut geeignet für:** Sicherheitsprüfungen von Repositorys und
+  zusammengehörigen Änderungen, Bedrohungsmodelle, die Validierung möglicher
+  Schwachstellen und die Analyse von Angriffspfaden.
 - **Zweck:** Die Erweiterung stellt strukturierte Sicherheitsarbeitsabläufe
   bereit. Sie hilft dabei, sicherheitsrelevante Probleme nachvollziehbar zu
   entdecken, ihre tatsächliche Auswirkung zu prüfen und geeignete Korrekturen
@@ -44,7 +44,7 @@ welche Erweiterungen für deinen Zugang verfügbar sind.
   Produktivitätsdateien. Dadurch kann Codex Ergebnisse schneller in einer
   konsistenten, direkt weiterverwendbaren Form erzeugen.
 - **Nicht nötig, wenn:** Das Projekt ausschließlich Quellcode, Markdown oder
-  einfache Textartefakte erzeugt.
+  einfache Textdateien erzeugt.
 - **Beispielauftrag:** „Erzeuge aus docs/PROJECT_PLAN.md eine kurze
   Projektübersicht für Stakeholder und nutze eine passende, einheitliche
   Dokumentvorlage.“

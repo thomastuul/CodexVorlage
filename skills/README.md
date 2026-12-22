@@ -8,6 +8,6 @@ Alle Assistenten verwenden dieselben Dateien.
 - [Dokumentationsprüfung](dokumentationspruefung/SKILL.md)
 - [Fehleranalyse](fehleranalyse/SKILL.md)
 - [Git-Abschluss](git-abschluss/SKILL.md)
-- [Projektinitialisierung](projektinitialisierung/SKILL.md)
+- [Projekt einrichten](projektinitialisierung/SKILL.md)
 - [Sicherheitsprüfung](sicherheitspruefung/SKILL.md)
 - [Testplanung](testplanung/SKILL.md)

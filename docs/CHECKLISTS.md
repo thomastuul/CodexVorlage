@@ -1,29 +1,32 @@
 # Checklisten
 
-## Bei der Initialisierung aus dieser Vorlage
+## Bei der Projekteinrichtung aus dieser Vorlage
 
-Folge der [Initialisierung](INITIALISIERUNG.md) einschließlich Gegenprobe.
+Folge der [Projekteinrichtung](INITIALISIERUNG.md) und prüfe, ob die Tests auch
+einen absichtlich eingebauten Fehler erkennen.
 
 ## Vor der Implementierung
 
 - beobachtbaren Nutzen und betroffene Personen beschrieben
 - ausgeschlossenen Umfang ausdrücklich notiert
-- Erfolg anhand sichtbarer Ergebnisse entscheidbar gemacht
-- berührte Verträge, Dateien und Abhängigkeiten erfasst
+- festgelegt, woran der Erfolg zu erkennen ist
+- betroffene Schnittstellen und deren zugesichertes Verhalten, Dateien und
+  Abhängigkeiten erfasst
 - kleinsten vollständig nutzbaren Umfang festgelegt
 
 ## Vor der Prüfung
 
-- Änderungssatz auf ein begründbares Thema begrenzt
-- Strukturpflege ohne fachliche Nebenwirkung gehalten
+- Änderungen auf ein begründbares Thema begrenzt
+- geprüft, dass die verbesserte Codestruktur das Verhalten unverändert lässt
 - wichtige Nutzerabläufe, Grenzübergänge und Fehlbedienungen geprüft
-- erneutes Auftreten behobener Defekte erkennbar gemacht
+- Tests ergänzt, die ein erneutes Auftreten behobener Fehler erkennen
 - Ausfälle, sensible Informationen und Datenwege untersucht
 - Dokumentation mit dem vorhandenen Verhalten abgeglichen
 
-## Vor einem Deployment
+## Vor der Bereitstellung (Deployment)
 
-- Artefakt reproduzierbar erstellt und Prüfergebnisse archiviert
+- Softwarepaket oder Ausgabedatei reproduzierbar erstellt und Prüfergebnisse
+  archiviert
 - Zugriffsrechte, geheime Werte und ausgehende Datenwege kontrolliert
 - Betriebsparameter und Zustandsänderungen nachvollziehbar beschrieben
 - Rückkehr zum letzten stabilen Stand praktisch erprobt
