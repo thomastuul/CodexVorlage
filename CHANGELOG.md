@@ -1,6 +1,6 @@
 # Änderungsprotokoll
 
-## Unveröffentlicht
+## v1.0.0 – 22.12.2026
 
 Änderungen gegenüber dem Stand von PR #15 (`f465c4c`).
 
