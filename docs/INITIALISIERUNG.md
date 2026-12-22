@@ -27,7 +27,10 @@ Dokumenten, Projektcheck oder lokalem Marker.
    Andere Plattformen verwenden zunächst lokale Prüfungen.
 3. Für GitHub benötigst du Ruby mit YAML-Unterstützung lokal und im Runner.
    Behalte die Ereignisse push und pull_request und den verpflichtenden
-   Job verify. Richte Projektwerkzeuge ein. Ersetze den Verify-Befehl durch
+   Job verify. Behalte genau einen Checkout mit vollständiger Historie
+   (fetch-depth 0) vor der Prüfung. Lasse ref, repository, path und
+   sparse-checkout ungesetzt. Erhalte die Git-Diff-Prüfung mit BASE zwischen
+   Checkout und Verify. Ersetze den Verify-Befehl durch
    `./scripts/check.sh` in einem eigenen unbedingten run-Schritt ohne
    Fehlertoleranz. Verwende ungefilterte Ereignisse, keine run-Defaults
    und weder abweichendes Arbeitsverzeichnis noch eigene Shell außer bash.
@@ -36,7 +39,9 @@ Dokumenten, Projektcheck oder lokalem Marker.
    Der Parser unterstützt direkte Aufrufe, keine Wrapper.
    Die statische Prüfung ersetzt keinen erfolgreichen CI-Lauf.
 4. Richte eine ausführbare Bash-Datei `scripts/project-check.sh` mit echten
-   Prüfungen ein. Teste sie direkt mit einem gültigen Fall und in einer
+   Prüfungen ein. Verwende `set -euo pipefail` und reiche Fehler weiter.
+   Der Projektcheck startet das Skript mit Bash, errexit und pipefail.
+   Teste es direkt mit einem gültigen Fall und in einer
    isolierten Kopie mit einer gezielt verletzten Erwartung. Nur der zweite
    Aufruf darf scheitern. Inhalt und Syntax allein belegen keine Testwirkung.
    Bei ausbleibendem Fehler stoppe mit Marker und korrigiere den Test.
@@ -48,7 +53,13 @@ Dokumenten, Projektcheck oder lokalem Marker.
    ```text
    Positiv: […] Code 0
    Negativ: […] Code 1
+   Prüfsumme: […]
    ```
+
+   Verwende jede Zeile genau einmal ohne Einrückung. Übernimm für
+   die Prüfsumme die Ausgabe von `cksum < scripts/project-check.sh`.
+   Wiederhole beide Tests nach Skriptänderungen und erneuere den Nachweis.
+   Die Prüfsumme dient ausschließlich dem Erkennen veralteter Nachweise.
 
 5. Führe `./scripts/doctor.sh` aus. Kläre offene Punkte außer dem Marker.
    Prüfe auch die Zieladresse, bevor du veröffentlichst.

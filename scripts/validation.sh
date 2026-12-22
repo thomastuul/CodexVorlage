@@ -13,7 +13,7 @@ document_ready() {
 
 project_ready() {
   local script=scripts/project-check.sh
-  local inert='^[[:space:]]*(#.*|(set([[:space:]][^;&|]*)?|true|:|exit([[:space:]]+0)?)[[:space:]]*(#.*)?)?[[:space:]]*$'
+  local inert='^[[:space:]]*(#.*|(set([[:space:]][^;&|]*)?|echo([[:space:]][^;&|]*)?|true|:|exit([[:space:]]+0)?)[[:space:]]*(#.*)?)?[[:space:]]*$'
   [[ -x "$script" ]] && has_content "$script" && bash -n "$script" &&
     grep -Ev "$inert" "$script" | grep '[^[:space:]]' >/dev/null &&
     ! grep -Fq 'Keine projektspezifische Prüfung konfiguriert.' "$script"
@@ -34,7 +34,10 @@ workflow_ready() {
 structure_ready() {
   local path
   for path in AGENTS.md README.md; do
-    [[ -s "$path" && -f "$path" && -r "$path" ]] || { echo "$path fehlt oder ist leer." >&2; return 1; }
+    if [[ ! -f "$path" || ! -r "$path" ]] || ! grep -q "[^[:space:]]" "$path"; then
+      echo "$path fehlt oder ist leer." >&2
+      return 1
+    fi
   done
   for path in docs prompts scripts; do
     [[ -d "$path" ]] || { echo "$path fehlt." >&2; return 1; }
@@ -47,19 +50,27 @@ readme_ready() {
 
 evidence_ready() {
   local file=docs/PRUEFNACHWEIS.md
-  document_ready "$file" &&
-    grep -Eq '^Positiv: +[^ ].* Code 0$' "$file" &&
-    grep -Eq '^Negativ: +[^ ].* Code [1-9][0-9]*$' "$file"
+  local line positive=0 negative=0 fingerprint=0 sum
+  document_ready "$file" && [[ -f scripts/project-check.sh ]] || return 1
+  sum=$(cksum < scripts/project-check.sh) || return 1
+  while IFS= read -r line || [[ -n "$line" ]]; do
+    case "$line" in
+      Positiv:*) [[ $line =~ ^Positiv:\ +[^[:space:]].*\ Code\ 0$ ]] || return 1; ((++positive)) ;;
+      Negativ:*) [[ $line =~ ^Negativ:\ +[^[:space:]].*\ Code\ [1-9][0-9]*$ ]] || return 1; ((++negative)) ;;
+      Prüfsumme:*) [[ "$line" == "Prüfsumme: $sum" ]] || return 1; ((++fingerprint)) ;;
+    esac
+  done < "$file"
+  (( positive == 1 && negative == 1 && fingerprint == 1 ))
 }
 
 requirements() {
   local tool missing=0
-  local tools=(bash grep dirname)
+  local tools=(bash grep dirname cksum cat)
   if [[ ! -f .local-only || ${1:-} == --template ]]; then
-    tools+=(ruby)
+    tools+=(ruby git)
   fi
   if [[ ${1:-} == --template || ( -e .template-state && ! -f .local-only ) ]]; then
-    tools+=(git ln sed sha256sum mktemp mkdir cp mv chmod touch rm)
+    tools+=(ln sed sha256sum mktemp mkdir cp mv chmod touch rm)
   fi
   for tool in "${tools[@]}"; do
     if command -v "$tool" >/dev/null; then

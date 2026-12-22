@@ -1,6 +1,13 @@
 require "yaml"
 
-File.readlines("scripts/template-files.txt", chomp: true).each do |file|
+files = File.readlines("scripts/template-files.txt", chomp: true)
+if File.exist?(".git")
+  tracked = IO.popen(["git", "ls-files", "-z"], &:read).split("\0")
+  abort "Git-Dateiliste nicht lesbar" unless $?.success?
+  missing = tracked - files
+  abort "In Vorlagenliste ergänzen: #{missing.join(', ')}" unless missing.empty?
+end
+files.each do |file|
   abort "Fehlt oder leer: #{file}" unless File.file?(file) && (file.end_with?(".gitkeep") || File.size?(file))
   next unless file.end_with?(".md")
   body = File.read(file)
