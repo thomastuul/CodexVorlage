@@ -3,6 +3,9 @@
 .env.*
 !.env*.example
 
+# Lokale KI-Werkzeugkonfiguration
+.serena/
+
 # Editor- und Betriebssystemdateien
 .DS_Store
 .idea/
