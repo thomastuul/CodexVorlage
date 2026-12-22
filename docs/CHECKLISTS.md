@@ -1,5 +1,9 @@
 # Checklisten
 
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+
 ## Bei der Projekteinrichtung aus dieser Vorlage
 
 Folge der [Projekteinrichtung](INITIALISIERUNG.md) und prüfe, ob die Tests auch
@@ -18,7 +22,7 @@ einen absichtlich eingebauten Fehler erkennen.
 
 - Änderungen auf ein begründbares Thema begrenzt
 - geprüft, dass die verbesserte Codestruktur das Verhalten unverändert lässt
-- wichtige Nutzerabläufe, Grenzübergänge und Fehlbedienungen geprüft
+- wichtige Bedienungsschritte, Grenzübergänge und Fehlbedienungen geprüft
 - Tests ergänzt, die ein erneutes Auftreten behobener Fehler erkennen
 - Ausfälle, sensible Informationen und Datenwege untersucht
 - Dokumentation mit dem vorhandenen Verhalten abgeglichen

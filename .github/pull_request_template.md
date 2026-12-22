@@ -22,7 +22,7 @@
 […]
 ```
 
-## Risiken, Datenschutz und Rollback
+## Risiken, Datenschutz und Rückkehr zum vorherigen Stand
 
 […]
 

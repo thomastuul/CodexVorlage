@@ -16,4 +16,6 @@ Wenn eine ungeklärte Annahme den Umfang oder das zugesicherte Verhalten
 wesentlich verändert, halte vor der Umsetzung an. Andernfalls bearbeite nur
 den festgelegten Abschnitt. Berichte abschließend Änderungen am zugesicherten
 Verhalten, Prüfergebnisse und offene Folgen.
+Bei einer nutzbaren Anwendung aktualisiere BEDIENUNG.md gemäß AGENTS.md.
+Erkläre mir, wie ich das Ergebnis selbst ausprobiere und später neu starte.
 ```

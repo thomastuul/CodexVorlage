@@ -1,7 +1,9 @@
 # Drei kleine Projekte
 
 Die folgenden Beispieldialoge zeigen, wie aus einer Idee ein prüfbarer erster
-Schritt wird. Starte die Befehle im Projektstamm.
+Schritt wird. Das Haushaltsbuch läuft im Browser. Für die Python-Beispiele kann
+dein Assistent die Befehle im obersten Projektordner starten.
+[Terminalhilfe](../TERMINAL.md)
 
 ## Haushaltsbuch
 
@@ -12,6 +14,8 @@ Speichern kann warten.“
 Centbeträge im Arbeitsspeicher. Gib 12,50 und 0,10 ein. Die Liste zeigt zwei
 Posten, die Summe 12,60 €. Ein negativer Betrag darf nichts ändern. Nach dem
 Neuladen steht dort 0,00 €.
+
+[Entwickle das Haushaltsbuch weiter](../ERSTES-PROJEKT.md).
 
 ## Dateien sortieren
 

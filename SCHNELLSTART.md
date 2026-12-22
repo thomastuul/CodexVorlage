@@ -1,5 +1,9 @@
 # Schnellstart mit KI-Assistenten
 
+Zum ersten Mal hier? [Haushaltsbuch im Browser öffnen](EINSTEIGER.md) oder
+[ein vorhandenes Projekt übernehmen](prompts/uebernahme.md). Der Minimal-Modus
+ist für einen eigenen Versuch mit Bash gedacht.
+
 Das [Glossar](docs/GLOSSAR.md) erklärt die Fachbegriffe in den Aufträgen.
 
 Öffne eine eigene Kopie der Vorlage im KI-Assistenten deiner Wahl. Für ein neues
@@ -11,14 +15,14 @@ und ersetze die Platzhalter `[…]`. Für einen ersten Versuch reicht der
 den Einstieg mit Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor,
 OpenCode oder einem lokalen Modell.
 
-![Minimal-Modus, Interview oder Projektauftrag wählen](docs/assets/einstieg.svg)
+![Beispiel, neues oder vorhandenes Projekt wählen](docs/assets/einstieg.svg)
 
 ## Geführter Einstieg
 
 Dieser Weg eignet sich, wenn Projektumfang oder technische Entscheidungen noch
-nicht vollständig feststehen. Der Assistent stellt die Fragen in kleinen
-Gruppen, erläutert bei Bedarf Auswahlmöglichkeiten und fasst den geplanten
-Umfang zusammen. Bis zu deiner Bestätigung werden keine Dateien geändert.
+nicht vollständig feststehen. Der Assistent stellt die Fragen einzeln, erläutert
+bei Bedarf Auswahlmöglichkeiten und fasst den geplanten Umfang zusammen. Bis zu
+deiner Bestätigung werden keine Dateien geändert.
 
 ```text
 Hilf mir Schritt für Schritt, mit dieser Vorlage mein eigenes Projekt
@@ -26,8 +30,8 @@ einzurichten.
 
 Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort
 beschriebenen Vorgehensweise. Prüfe zunächst den Stand der Projekteinrichtung
-und stelle mir danach die nötigen Fragen in kleinen, thematisch
-zusammengehörigen Gruppen. Akzeptiere „noch offen“ als Antwort und erkläre
+und stelle mir danach die nötigen Fragen einzeln in Alltagssprache.
+Akzeptiere „noch offen“ als Antwort und erkläre
 technische Auswahlmöglichkeiten kurz, wenn ich sie noch nicht beurteilen kann.
 
 Fasse Ziel, bewusst ausgeschlossene Aufgaben, Entscheidungen, vorgesehene
@@ -70,7 +74,8 @@ den Code auf mögliche Fehler.
 ```text
 Richte mein C++-Projekt gemäß docs/INITIALISIERUNG.md ein.
 Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
+Geräte und Betriebssysteme: […]
+CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigster Anwendungsfall: […]
@@ -94,7 +99,8 @@ ausstehen.
 ```text
 Richte mein Java-Projekt gemäß docs/INITIALISIERUNG.md ein.
 Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
+Geräte und Betriebssysteme: […]
+CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigster Anwendungsfall: […]
@@ -117,7 +123,8 @@ Halte an, solange notwendige Entscheidungen ausstehen.
 ```text
 Richte mein Webentwicklungs-Projekt gemäß docs/INITIALISIERUNG.md ein.
 Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
+Geräte und Betriebssysteme: […]
+CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigster Anwendungsfall: […]
@@ -145,7 +152,8 @@ an, solange notwendige Entscheidungen ausstehen.
 ```text
 Richte mein Videoprojekt gemäß docs/INITIALISIERUNG.md ein.
 Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
+Geräte und Betriebssysteme: […]
+CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigster Anwendungsfall: […]
@@ -193,7 +201,8 @@ bestätige den vorgeschlagenen Umfang.
 Die Anforderung lautet, Ada zu begrüßen und fehlende Namen mit Code 2
 abzuweisen. Das [Bash-Beispiel](docs/examples/minimal/gruss.sh) und der
 [Verhaltenstest](docs/examples/minimal/test.sh) zeigen eine mögliche Umsetzung.
-Starte im Projektstamm mit Bash.
+Dein Assistent kann das Beispiel für dich starten. Alternativ öffne ein
+[Terminal](docs/TERMINAL.md) im obersten Projektordner und verwende Bash.
 
 ```bash
 ./docs/examples/minimal/gruss.sh Ada
@@ -206,5 +215,8 @@ falsche Erwartung aus. Dieser Test muss mit Code 1 scheitern.
 ```bash
 ./docs/examples/minimal/test.sh "Hallo, Max!"
 ```
+
+Die Meldung „Unerwartete Ausgabe: Hallo, Ada!“ ist hier beabsichtigt, denn der
+Test erwartet Max.
 
 Die komplette Vorlage prüfst du mit `./scripts/check.sh --template`.

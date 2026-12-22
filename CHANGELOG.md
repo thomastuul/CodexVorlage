@@ -13,16 +13,16 @@
 - Die Workflowprüfung weist unpassende Prüfmodi und fehlende Vergleichswerte
   zurück. Bestehende GitHub-Projekte müssen ihren Workflow anpassen.
 - Die Diagnose meldet widersprüchliche Einstellungen für lokale Prüfungen und
-  GitHub als ungültig. Prüfnachweise erkennen eingerückte Duplikate und
-  ungültige Fehlercodes.
+  GitHub als ungültig. Die Prüfung der dokumentierten Testergebnisse erkennt
+  eingerückte Duplikate und ungültige Fehlercodes.
 
 ### Hinzugefügt
 
 - Die Vorlagen-CI prüft die Scannerintegration mit
   [Gitleaks 8.30.1](https://github.com/gitleaks/gitleaks/releases/tag/v8.30.1)
-  und einem synthetischen Testrepository.
-- Die Abnahme deckt unterbrochene Einrichtung, schreibgeschützte Dokumente sowie
-  Projektpfade mit Leerzeichen und Umlauten ab.
+  und einem eigens erstellten Testrepository.
+- Die abschließende Prüfung deckt unterbrochene Einrichtung, schreibgeschützte
+  Dokumente sowie Projektpfade mit Leerzeichen und Umlauten ab.
 
 Hinweise für bestehende Projekte stehen in der
 [Anleitung zum Versionswechsel](docs/RELEASE.md#umstieg-auf-eine-neue-version).

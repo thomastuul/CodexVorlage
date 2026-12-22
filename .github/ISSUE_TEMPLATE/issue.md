@@ -4,11 +4,11 @@
 
 […]
 
-## Soll-/Istverhalten
+## Was sollte passieren und was passiert tatsächlich?
 
 […]
 
-## Reproduktion oder Nutzerfluss
+## Mit welchen Schritten lässt sich das Problem erneut auslösen?
 
 […]
 

@@ -14,19 +14,26 @@ docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md, scripts/doctor.sh und
 scripts/check.sh. Prüfe außerdem den aktuellen Stand der Projekteinrichtung,
 ohne Dateien zu verändern.
 
-Stelle mir anschließend die für die Projekteinrichtung nötigen Fragen in
-kleinen,
-thematisch zusammengehörigen Gruppen. Frage nicht alles auf einmal. Beginne mit:
-- Projektname und Zweck
-- Hauptnutzer und wichtigster Anwendungsfall
-- erste eigenständig nutzbare Funktion
-- Was ausdrücklich ausgeschlossen ist
+Frage mich in Alltagssprache jeweils nur nach einem noch ungeklärten Punkt.
+Überspringe bereits beantwortete Fragen. Beginne mit meinem Alltag.
+
+- Was möchtest du erreichen und wie soll das Projekt heißen?
+- Wer soll das Programm benutzen?
+- Auf welchem Gerät soll es laufen?
+- Was soll zuerst funktionieren und was schließen wir ausdrücklich aus?
+- Welche Daten sollen gespeichert werden?
+- Braucht das Programm eine Internetverbindung?
+- Was darf auf keinen Fall passieren?
+- An welchem Beispiel erkennst du, dass es funktioniert?
 
 Frage danach, welche KI-Assistenten ich verwenden möchte. Erlaube mehrere
 Antworten oder „noch offen“. Folge docs/ASSISTENTEN.md und zeige vor der
 Bestätigung nur die Vorschau. Nenne die geplanten Dateien im Plan.
 
-Kläre danach, soweit für das Projekt relevant:
+Erarbeite aus meinen Antworten selbst eine technische Empfehlung.
+Die folgende Liste ist für dich, kein Fragebogen für mich. Frage nur nach,
+wenn eine Entscheidung von mir nötig ist. Beschreibe Nutzen, Nachteile,
+Kosten, Datenwege und nötige Installationen. Kläre für das Projekt:
 - Sprache und Ausführungsumgebung
 - Buildsystem oder Paketmanager
 - Teststrategie und Testwerkzeuge

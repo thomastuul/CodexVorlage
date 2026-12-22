@@ -1,5 +1,9 @@
 # Versionierung und Freigabe
 
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+
 ## Versionsstrategie
 
 Die erste stabile Ausgabe ist als `v1.0.0` vorgesehen. Bis zur Freigabe bleiben

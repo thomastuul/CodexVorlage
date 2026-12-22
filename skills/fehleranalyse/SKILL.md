@@ -45,7 +45,8 @@ Trenne gesicherte Beobachtung und Vermutung.
 
 ## Grenzen und Abbruch
 
-Keine Änderungen. Bei Datenrisiko die Reproduktion abbrechen.
+Keine Änderungen. Bei Datenrisiko den Versuch zum Nachstellen des Fehlers
+abbrechen.
 
 ## Ergebnis
 

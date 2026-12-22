@@ -1,7 +1,37 @@
 # Assistenten auswählen und wechseln
 
-Die Auswahl ist optional. Öffne deine Projektkopie und beginne bei Bedarf mit
-diesem Auftrag, auch mit einem lokalen Modell ohne automatische Erkennung.
+## Welcher Assistent passt zu mir?
+
+Für die Planung genügt ein Chat. Wenn du wenig selbst am Computer ausführen
+möchtest, wähle einen Assistenten, der deinen Projektordner öffnen und nach
+Freigabe bearbeiten und testen kann. Prüfe Kosten, Berechtigungen und
+Datenübertragung für dein Konto vorab.
+
+| Aufgabe     | Mit Projektzugriff       | Nur Chat                    |
+| ----------- | ------------------------ | --------------------------- |
+| Lesen       | Freigegebene Dateien     | Texte selbst einfügen       |
+| Ändern      | Mit Recht und Zustimmung | Entwurf selbst übernehmen   |
+| Testen      | Mit Ausführungsrecht     | Selbst starten              |
+| Fehlersuche | Dateien und Ausgaben     | Bereinigte Meldungen teilen |
+
+## Zugriff prüfen
+
+```text
+Ich habe noch keine Programmiererfahrung. Prüfe nur lesend, ob du
+README.md und docs/PROJECT_PLAN.md im geöffneten Ordner findest.
+Welche Dateien kannst du lesen? Darfst du schreiben oder Programme starten?
+Was muss ich selbst tun? Kennzeichne ungewisse Rechte. Schreibe keine
+Testdateien und ändere nichts.
+```
+
+Bei Erfolg
+[starte das Interview](../EINSTEIGER.md#3-starte-dein-eigenes-projekt). Fehlt
+der Zugriff, beginne mit dem folgenden Auftrag.
+
+## Für den Assistenten
+
+Die Auswahl ist optional. Öffne deine Kopie der Vorlage und beginne bei Bedarf
+mit diesem Auftrag, auch mit einem lokalen Modell ohne automatische Erkennung.
 
 ```text
 Lies AGENTS.md und skills/README.md. Verwende für meinen Auftrag die passende
@@ -11,12 +41,13 @@ Anleitung. Falls du die Dateien nicht öffnen kannst, frage nach ihrem Inhalt.
 Ohne Dateizugriff gibst du die Regeln und die gewählte Anleitung als Text mit.
 Prüfe vor der Weitergabe, ob sie vertrauliche Projektdaten enthalten.
 
-## Einrichtung in der Projektkopie
+## Einrichtung in der Kopie der Vorlage
 
 ![So erhalten die Assistenten Regeln und Arbeitsanleitungen (Skills)](assets/assistenten.svg)
 
-Wähle einen oder mehrere Namen. Für eine Vorschau und anschließend nach
-Bestätigung für die Einrichtung nutzt du beispielsweise diese Befehle.
+Der Assistent kann die folgenden Befehle im [Terminal](TERMINAL.md) ausführen.
+Wähle nur benötigte Namen. Der erste Aufruf zeigt die Vorschau. Prüfe sie, bevor
+du den zweiten erlaubst. Dieses Beispiel richtet drei Assistenten ein.
 
 ```bash
 ./scripts/assistants.sh claude gemini copilot

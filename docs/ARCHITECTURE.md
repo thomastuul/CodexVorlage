@@ -1,13 +1,17 @@
 # Architektur
 
-## Systemkontext
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+
+## Wie die Anwendung mit ihrer Umgebung zusammenarbeitet
 
 - Nutzer und wichtigste Anwendungsfälle: […]
 - Ein- und Ausgaben: […]
 - externe Systeme und Übergänge zwischen Bereichen mit unterschiedlichen
   Sicherheitsanforderungen: […]
 
-## Komponenten
+## Bestandteile des Programms
 
 Beschreibe für jede öffentliche Schnittstelle, worauf sich andere Programme
 verlassen können.
@@ -25,7 +29,7 @@ verlassen können.
 ## Entscheidungen und Grenzen
 
 - gewählte Sprache, Ausführungsumgebung und Buildsystem: […]
-- bewusst eingegangene Abhängigkeiten: […]
+- Welche zusätzliche Software wird benötigt und warum? […]
 - Ausgeschlossene Funktionen und bekannte Grenzen: […]
 
 Dokumentiere nur die tatsächlich implementierte Architektur. Größere

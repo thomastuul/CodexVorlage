@@ -4,6 +4,37 @@ Du kannst beim [Schnellstart](../SCHNELLSTART.md) technische Fragen mit „noch
 offen“ beantworten. Bitte den Assistenten dann, die Möglichkeiten an deinem
 Projekt zu erklären.
 
+[Grundlagen](#grundlagen) · [Werkzeuge](#werkzeuge-und-dateien) ·
+[Git](#änderungen-gemeinsam-bearbeiten) · [Software](#software-entwickeln) ·
+[Tests](#prüfen-und-bereitstellen)
+
+## Grundlagen
+
+- **Lokal** – Auf deinem eigenen Computer.
+- **Benutzeroberfläche** – Was du siehst und bedienst, etwa das Eingabefeld für
+  den Betrag.
+- **Prototyp** – Eine frühe Version, mit der du eine Idee ausprobieren kannst.
+- **Platzhalter** – Text wie `[…]`, den du durch eigene Angaben ersetzt.
+- **Projektstamm** – Der oberste Projektordner. Hier liegen `README.md` und der
+  Ordner `docs`.
+- **Pfad** – Die Adresse einer Datei oder eines Ordners, etwa
+  `docs/examples/haushalt.html`.
+- **Dateiendung** – Der letzte Teil eines Dateinamens, zum Beispiel `.html`.
+- **README** – Die zentrale Beschreibung eines Projekts mit Hinweisen zum Start.
+- **Markdown** – Ein Textformat für Überschriften, Listen und Links. Diese Datei
+  ist in Markdown geschrieben.
+
+## Werkzeuge und Dateien
+
+- **Terminal** – Ein Fenster für Textbefehle. [Erste Schritte](TERMINAL.md)
+- **Bash** – Ein Programm, das Befehle und Skripte ausführt.
+- **Skript** – Eine Datei mit Anweisungen, die ein Programm wie Bash ausführt.
+- **WSL** – Eine Linux-Umgebung unter Windows.
+- **YAML** – Ein Textformat für Einstellungen und Abläufe. Einrückungen
+  bestimmen die Zuordnung.
+- **MCP** – Ein Standard, über den KI-Assistenten auf angebundene Werkzeuge und
+  Datenquellen zugreifen können.
+
 ## Projekt einrichten
 
 - **Repository** – Ein Projektordner mit Versionsverwaltung. Git hält fest, wie
@@ -23,6 +54,11 @@ Projekt zu erklären.
 
 ## Änderungen gemeinsam bearbeiten
 
+- **Git** – Ein Werkzeug, das Änderungen am Projekt speichert und vergleichbar
+  macht.
+- **GitHub** – Eine Plattform, auf der Menschen Git-Projekte speichern und
+  gemeinsam bearbeiten können.
+
 - **Branch** – Ein Entwicklungszweig. Darin kannst du Änderungen ausprobieren,
   während der Hauptzweig unverändert bleibt.
 - **Commit** – Ein in Git gespeicherter Projektstand mit einer Beschreibung der
@@ -35,6 +71,20 @@ Projekt zu erklären.
   geprüften Pull Request.
 
 ## Software entwickeln
+
+- **Quellcode** – Text, der beschreibt, was ein Programm tun soll.
+- **Programmiersprache** – Eine Sprache mit festen Regeln für diesen Text, zum
+  Beispiel Python.
+- **Abhängigkeit** – Zusätzliche Software, die das Projekt benötigt.
+- **Bibliothek** – Eine Sammlung von Funktionen, die andere Programme verwenden
+  können.
+- **Datenbank** – Ein System, das Daten geordnet speichert und gezieltes Suchen
+  ermöglicht.
+- **Server** – Ein Programm oder Rechner, der Dienste bereitstellt, etwa eine
+  Webseite.
+- **Frontend** – Der Teil der Anwendung, mit dem du direkt arbeitest.
+- **Backend** – Der Teil im Hintergrund, der beispielsweise Eingaben verarbeitet
+  und speichert.
 
 - **API** – Eine Schnittstelle, über die Programme Daten austauschen oder
   Funktionen aufrufen. Im [Aufgabenbeispiel](examples/README.md#aufgaben-api)
@@ -49,6 +99,15 @@ Projekt zu erklären.
   ihre Versionen verwaltet.
 
 ## Prüfen und bereitstellen
+
+- **Automatischer Test** – Ein Programm vergleicht ein tatsächliches Ergebnis
+  mit dem erwarteten Wert.
+- **Fehlermeldung** – Ein Hinweis darauf, was nicht wie vorgesehen funktioniert
+  hat.
+- **Protokoll (Log)** – Eine Aufzeichnung von Ereignissen und Meldungen. Sie
+  kann private Daten enthalten.
+- **Prüfsumme** – Ein berechneter Wert, mit dem sich Änderungen einer Datei
+  erkennen lassen.
 
 - **CI (Continuous Integration)** – Automatische Prüfungen, die beispielsweise
   beim Hochladen von Änderungen starten.

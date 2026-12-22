@@ -42,8 +42,8 @@ der bei der Einrichtung übernommen werden muss.
 - berührte Schnittstellen und Daten: Lokale CSV-Dateien; keine externen Dienste.
 - vorgesehene Prüfungen: Unit-Tests für Regeln, CLI-Aufruf mit Beispieldatei,
   vollständiger `./scripts/check.sh`.
-- unterstützte Betriebsumgebungen: Lokale Entwicklungsumgebung und CI unter
-  Linux; weitere Plattformen nach Bedarf.
+- Wo kann das Programm ausgeführt werden? Lokale Entwicklungsumgebung und CI
+  unter Linux; weitere Plattformen nach Bedarf.
 
 ## Offene Entscheidungen
 

@@ -29,7 +29,7 @@
 - vorhandene Ausführungsumgebung und Werkzeuge: […]
 - berührte Schnittstellen und Daten: […]
 - vorgesehene Prüfungen: […]
-- unterstützte Betriebsumgebungen: […]
+- Wo kann das Programm ausgeführt werden? […]
 
 ## Offene Entscheidungen
 

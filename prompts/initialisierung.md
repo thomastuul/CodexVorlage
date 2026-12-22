@@ -21,7 +21,7 @@ Buildsystem oder Paketmanager: […]
 Testframework: […]
 Codeprüfung und Formatierung: […]
 Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Zielsysteme, CI und erlaubte Netzwerkzugriffe: […]
+Geräte und Betriebssysteme, CI und erlaubte Netzwerkzugriffe: […]
 Externe Systeme oder sensible Daten: […]
 Was ausdrücklich ausgeschlossen ist: […]
 
@@ -43,7 +43,7 @@ Ergebnis liefern und ich zugestimmt habe. Führe danach ./scripts/doctor.sh und
 verbleibende offene Punkte.
 ```
 
-## 2. Projektcheck einrichten
+## 2. Projektprüfung einrichten
 
 ```text
 Folge docs/INITIALISIERUNG.md für die Projektprüfung.

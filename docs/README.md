@@ -2,8 +2,14 @@
 
 ## Wie fange ich an?
 
-Beginne mit dem [Schnellstart](../SCHNELLSTART.md). Das [Glossar](GLOSSAR.md)
-erklärt die Fachbegriffe.
+[Probiere ein Beispiel aus](../EINSTEIGER.md#2-probiere-das-haushaltsbuch-aus),
+[starte dein erstes Projekt](ERSTES-PROJEKT.md) oder
+[übernimm ein bestehendes](../prompts/uebernahme.md).
+
+[Werkzeuge](VORAUSSETZUNGEN.md) · [Terminal](TERMINAL.md) · [Hilfe](HILFE.md) ·
+[Schnellstart](../SCHNELLSTART.md)
+
+Das [Glossar](GLOSSAR.md) erklärt die Fachbegriffe.
 
 ## Unterstützte KI-Assistenten
 
@@ -60,8 +66,8 @@ Aufräumen Verweise und Lizenzhinweise und bestätige Löschungen einzeln.
 ### Brauche ich Programmiererfahrung oder ein Abo?
 
 Du kannst mit einer Idee beginnen und technische Fragen offenlassen. Für die
-Abnahme solltest du das Ergebnis testen können. Die Vorlage selbst verlangt kein
-Abo. Für den gewählten Dienst können Kosten entstehen.
+abschließende Prüfung solltest du das Ergebnis testen können. Die Vorlage selbst
+verlangt kein Abo. Für den gewählten Dienst können Kosten entstehen.
 
 ### Geht das ohne GitHub und mit lokalen Modellen?
 
@@ -71,7 +77,8 @@ ab. Teile keine Zugangsdaten oder privaten Protokolle.
 
 ### Was passiert bei einem neuen Chat?
 
-Bitte den Assistenten, Projektplan, Entscheidungen und Übergabe zu lesen. Nur
+Lass den Stand mit dem [Übergabeauftrag](../prompts/uebergabe.md) speichern.
+Nutze später den [Starttext für den neuen Chat](UEBERGABE.md#neuer-chat). Nur
 dokumentierte Informationen stehen verlässlich wieder zur Verfügung.
 
 ### Welche Systeme kommen infrage?

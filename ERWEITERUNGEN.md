@@ -1,5 +1,9 @@
 # Empfohlene Codex-Erweiterungen
 
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](EINSTEIGER.md#4-prüfe-den-plan)
+
 Die Vorlage funktioniert ohne Plugins. Die Überschriften nennen den Anzeigenamen
 und die technische Kennung aus dem jeweiligen Codex-Plugin. Die Anzeige kann je
 nach Sprache abweichen. Prüfe in deinem Plugin-Katalog, welche Erweiterungen für

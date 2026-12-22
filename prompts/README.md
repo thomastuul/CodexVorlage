@@ -1,5 +1,8 @@
 # Aufträge für deinen Assistenten
 
+[Mein erstes Projekt](einsteiger.md) · [Ich brauche Hilfe](hilfe.md) ·
+[Für später sichern](uebergabe.md)
+
 Ein Prompt ist ein Auftrag an die KI. Kopiere den passenden Auftrag und ersetze
 die Platzhalter.
 
