@@ -7,6 +7,21 @@ cd "$project_dir"
 # shellcheck source=scripts/validation.sh
 source scripts/validation.sh
 
+if (( $# > 1 )); then echo "Nur eine Option erlaubt." >&2; exit 2; fi
+if [[ ${1:-} == --help ]]; then
+  cat <<'HELP'
+./scripts/check.sh [Option]
+Ohne Option das initialisierte Projekt prüfen.
+--minimal         Struktur und Beispiele vor der Einrichtung
+--structure-only  Grundstruktur und Skriptsyntax
+--template        Vorlage mit Regressionstests
+--secrets         Lokale Historie und Dateien mit Gitleaks
+--help            Diese Übersicht
+Erfolg 0. Bei Fehlern gilt der Status des fehlgeschlagenen Befehls.
+Secret-Check: 1 Treffer, 2 technische Fehler. Ungültige Optionen: 2.
+HELP
+  exit 0
+fi
 structure_ready
 
 if [[ ${1:-} != --secrets ]] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
@@ -16,17 +31,7 @@ fi
 
 case "${1:-}" in
   --secrets)
-    command -v gitleaks >/dev/null || { echo "Gitleaks fehlt. Keine Prüfung durchgeführt." >&2; exit 2; }
-    result=0
-    for scope in git dir; do
-      if gitleaks "$scope" --redact . >/dev/null 2>&1; then
-        echo "[OK] Gitleaks $scope"
-      else
-        echo "Gitleaks $scope: Treffer oder Prüffehler (Status $?)." >&2
-        result=1
-      fi
-    done
-    exit "$result"
+    exec bash scripts/secrets.sh
     ;;
   --template)
     exec ./scripts/template-check.sh
@@ -85,4 +90,4 @@ fi
 
 readme_ready || { echo "Vorlagen-Badges ersetzen." >&2; exit 2; }
 evidence_ready || { echo "Gegenprobe in docs/PRUEFNACHWEIS.md dokumentieren." >&2; exit 2; }
-./scripts/project-check.sh
+bash -e -o pipefail ./scripts/project-check.sh

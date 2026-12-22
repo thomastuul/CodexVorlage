@@ -30,16 +30,23 @@ Prüfung auf GitHub (CI) und die Projektdokumentation richtest du später ein.
 
 ## Voraussetzungen und optionale Prüfungen
 
-Starte mit `./scripts/doctor.sh --requirements`. Bash, dirname und grep
-sind die Basis. Git und Ruby mit YAML werden für die Vorlagenpflege
-benötigt. Die Testkopien verwenden unter anderem mktemp, sed und sha256sum.
-Für GitHub bleibt Ruby erforderlich. Im lokalen Projektmodus entfällt es.
+Nutze `./scripts/doctor.sh --requirements` zum Prüfen der Werkzeuge.
+Bash, dirname, grep und cksum sind die Basis. Git und Ruby mit YAML
+sind für GitHub und die Vorlagenpflege erforderlich. Die Tests benötigen
+zusätzlich Standardwerkzeuge wie sed, cat, mktemp und sha256sum.
+Der lokale Projektcheck benötigt weder Git noch Ruby.
 
-Mit `./scripts/check.sh --secrets` prüft ein bereits installiertes Gitleaks
-die Git-Historie und separat das aktuelle Verzeichnis. Verwende eine Version
-mit den Unterbefehlen git und dir. Der lokale Aufruf unterdrückt Funddetails
-und installiert nichts. Status 1 bedeutet Treffer oder Prüffehler, Status 2
-ein fehlendes Werkzeug. Beachte die Ausschlüsse der Scannerkonfiguration.
+Mit `./scripts/check.sh --secrets` prüft ein installiertes Gitleaks die
+lokale Git-Historie und separat das Arbeitsverzeichnis. Unterstützt werden
+git und dir sowie die ältere detect-Schnittstelle. Der Aufruf installiert
+nichts und unterdrückt Funddetails. Status 1 bedeutet Treffer, Status 2
+eine unvollständige Prüfung, etwa bei fehlender Historie. Beachte lokale
+Scannerregeln und Ausschlüsse. Die Vorlagenprüfung testet bei vorhandenem
+Scanner synthetische Daten in einem temporären Repository.
+
+`./scripts/check.sh --help` und `./scripts/doctor.sh --help` erklären
+Optionen und Rückgabecodes. Verwende jeweils eine Option. Für technische
+Details zur Betriebsart nutze `./scripts/doctor.sh --verbose`.
 
 ## Prüfungen
 

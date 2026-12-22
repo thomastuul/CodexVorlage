@@ -4,8 +4,8 @@ source "$(dirname "$0")/helpers.sh"
 check_workflow() {
   local expected_check="$1" expected_doctor="$2" check=0 doctor=0 output
   {
-    printf '%s\n' 'on: [push, pull_request]' 'jobs:' '  verify:' '    runs-on: ubuntu-latest'
-    sed 's/^/    /'
+    sed '/^      - name: Verify/,$d' "$root/.github/workflows/ci.yml"
+    sed '1d; s/^/    /'
   } > .github/workflows/ci.yml
   output="$(./scripts/check.sh 2>diagnose.log)" || check=$?
   ./scripts/doctor.sh >/dev/null 2>&1 || doctor=$?
@@ -89,3 +89,14 @@ for change in 's/run: /working-directory: other\n        run: /' 's/jobs:/defaul
   sed "$change" "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
   expect 1 ruby scripts/ci-check.rb --template
 done
+
+for option in 'ref: master' 'path: other' 'repository: other/project'; do
+  sed "/fetch-depth: 0/a\          $option" "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+  expect 1 ruby scripts/ci-check.rb --template
+done
+sed 's/fetch-depth: 0/fetch-depth: 1/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+expect 1 ruby scripts/ci-check.rb --template
+sed 's/git diff --check/echo/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+expect 1 ruby scripts/ci-check.rb --template
+sed -i 's/check.sh --template/check.sh/' .github/workflows/ci.yml
+expect 1 ruby scripts/ci-check.rb --project

@@ -7,6 +7,10 @@ cd "$project_dir"
 source scripts/validation.sh
 ./scripts/check.sh --minimal
 
+if [[ -e .local-only ]]; then
+  echo "Lokale Vorbereitung statt Vorlage. Workflow und Betriebsart prüfen." >&2
+  exit 2
+fi
 requirements --template
 ruby scripts/docs-check.rb
 
@@ -41,7 +45,7 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
 done
 workflow_ready --template
 ./docs/examples/minimal/test.sh
-for suite in tests/{ci-check,doctor,documentation,initialization,project-check,template-check}.sh; do
+for suite in tests/{ci-check,doctor,documentation,end-to-end,initialization,secrets,project-check,template-check}.sh; do
   bash "$suite"
 done
 

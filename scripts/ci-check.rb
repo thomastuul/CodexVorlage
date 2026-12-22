@@ -24,6 +24,12 @@ begin
   safe_permissions = workflow["permissions"] == {"contents"=>"read"} &&
       !job.key?("permissions") && job["timeout-minutes"] == 10
   checkout = steps.select { |s| s["uses"].to_s.start_with?("actions/checkout@") }
+  abort "Genau ein Checkout erforderlich" unless checkout.length == 1
+  options = checkout.first.fetch("with", {})
+  abort "Checkout muss den Ereignisstand im Projektstamm laden" if
+    %w[ref repository path sparse-checkout].any? { |key| options.key?(key) }
+  abort "Vollständige Historie erforderlich" unless options["fetch-depth"].to_s == "0"
+  abort "Checkout ist optional" unless mandatory?(checkout.first)
   safe_checkout = !checkout.empty? && checkout.all? { |s|
       mandatory?(s) && s["uses"].match?(/\Aactions\/checkout@[a-f0-9]{40}\z/) &&
         s.dig("with", "persist-credentials") == false
@@ -33,7 +39,15 @@ begin
     abort message if template
     warn "WARNUNG: #{message}"
   end
-  valid = steps.any? do |step|
+  remaining = steps.drop(steps.index(checkout.first) + 1)
+  diff = remaining.index do |step|
+    mandatory?(step) && [nil, "bash"].include?(step["shell"]) &&
+      !step.key?("working-directory") && step.dig("env", "BASE").to_s.include?("github.event.before") &&
+      step["run"].to_s.strip.lines.last.to_s.strip == 'git diff --check "$BASE" HEAD'
+  end
+  abort "Änderungsprüfung nach Checkout fehlt" unless diff
+  remaining = remaining.drop(diff + 1)
+  valid = remaining.any? do |step|
     next false unless mandatory?(step) && step["run"].is_a?(String)
     next false unless [nil, "bash"].include?(step["shell"]) && !step.key?("working-directory")
     lines = step["run"].lines.map { |line| line.sub(/\s+#.*/, "").strip }.reject(&:empty?)

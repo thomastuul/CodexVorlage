@@ -5,7 +5,31 @@ project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$project_dir"
 
 source scripts/validation.sh
-if [[ ${1:-} == --requirements ]]; then requirements --project; exit; fi
+if (( $# > 1 )); then echo "Nur eine Option erlaubt." >&2; exit 2; fi
+case "${1:-}" in
+  --help)
+    cat <<'HELP'
+./scripts/doctor.sh [Option]
+Ohne Option Einrichtung prüfen, ohne Projektcode auszuführen.
+--requirements  Verfügbare Werkzeuge prüfen
+--verbose       Technische Details zur Betriebsart anzeigen
+--help          Diese Übersicht
+0 vollständig, 1 offene Punkte, 2 ungültige Verwendung.
+HELP
+    exit 0 ;;
+  --requirements) requirements --project; exit ;;
+  --verbose|"") ;;
+  *) echo "Ungültige Option. Nutze --help." >&2; exit 2 ;;
+esac
+verbose=${1:-}
+diagnose_workflow() {
+  local detail result=0
+  detail=$(workflow_ready "$1" 2>&1) || result=$?
+  if [[ -n "$detail" && ( $verbose == --verbose || $result == 0 ) ]]; then
+    echo "$detail" >&2
+  fi
+  return "$result"
+}
 open_items=0
 next=""
 report_open() {
@@ -35,13 +59,16 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
   fi
 done
 
-if [[ -f .local-only ]] && workflow_ready --project; then
+if [[ -f .local-only ]] && diagnose_workflow --project; then
   report_done "Lokaler Betrieb ohne GitHub."
 elif [[ -f .local-only ]]; then
   report_open "Lokalen Modus oder GitHub wählen."
 elif [[ ! -f ".github/workflows/ci.yml" ]]; then
   report_open ".github/workflows/ci.yml fehlt."
-elif workflow_ready --project; then
+elif [[ -e .template-state ]] && workflow_ready --template >/dev/null 2>&1; then
+  report_done "Vorlagenworkflow eingerichtet."
+  report_open "Betriebsart wählen und Projektprüfung einrichten."
+elif diagnose_workflow --project; then
   report_done "CI enthält den vorgesehenen Prüfschritt."
 else
   report_open "Betriebsart wählen und Workflowprofil prüfen."
@@ -58,7 +85,7 @@ else
   report_done "$project_check ist vorhanden, ausführbar und wirkt angepasst."
 fi
 
-evidence_ready || report_open "Positiv- und Negativtest in docs/PRUEFNACHWEIS.md belegen."
+evidence_ready || report_open "Aktuelle Prüfsumme, Positiv- und Negativtest in docs/PRUEFNACHWEIS.md belegen."
 if [[ -f README.md ]] && ! readme_ready; then
   report_open "README-Badges auf das Zielprojekt umstellen oder weglassen."
 fi
@@ -72,6 +99,7 @@ if [[ -e .template-state ]]; then
     echo "Projektstatus: In Vorbereitung"
   else
     echo "Projektstatus: Vorlage"
+    next="Starte das Interview aus prompts/gefuehrte-initialisierung.md."
   fi
 elif (( open_items )); then
   echo "Projektstatus: Unvollständig"

@@ -2,6 +2,9 @@
 # shellcheck source=tests/helpers.sh
 source "$(dirname "$0")/helpers.sh"
 touch .template-state
+touch .local-only
+expect 2 ./scripts/check.sh --template
+mv .local-only local.saved
 mkdir examples
 echo 'if then' > examples/error.sh
 expect 2 ./scripts/check.sh --minimal

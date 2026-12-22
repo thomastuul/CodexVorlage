@@ -61,3 +61,6 @@ tests/project-check.sh
 tests/initialization.sh
 tests/documentation.sh
 tests/template-check.sh
+scripts/secrets.sh
+tests/secrets.sh
+tests/end-to-end.sh

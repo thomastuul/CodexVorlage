@@ -16,3 +16,9 @@ mkdir -p .codex/skills/demo
 echo .codex/skills/demo/SKILL.md > scripts/template-files.txt
 printf '%s\n' --- 'name: falscher-name' 'description: Beispiel' --- > .codex/skills/demo/SKILL.md
 expect 1 ruby scripts/docs-check.rb
+git init -q
+git add AGENTS.md
+echo AGENTS.md > scripts/template-files.txt
+expect 0 ruby scripts/docs-check.rb
+git add README.md
+expect 1 ruby scripts/docs-check.rb
