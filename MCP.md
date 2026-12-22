@@ -1,5 +1,9 @@
 # Häufig eingesetzte MCP-Server in der Softwareentwicklung
 
+Prüfe je Client die verfügbaren
+Werkzeuge, Datenfreigaben und Zugriffsrechte. Die Codex-Konfiguration gilt
+nur für Codex. Die [Einrichtung](docs/ASSISTENTEN.md) aktiviert keine Server.
+
 Eine allgemein anerkannte Rangliste zur Nutzung von MCP-Servern gibt es nicht.
 Die folgende Auswahl umfasst jedoch typische Integrationen, die in
 Softwareentwicklungsprojekten häufig nützlich sind. Welche davon sinnvoll sind,

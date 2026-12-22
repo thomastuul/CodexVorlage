@@ -89,7 +89,7 @@ evidence_ready || report_open "Aktuelle Prüfsumme, Positiv- und Negativtest in 
 if [[ -f README.md ]] && ! readme_ready; then
   report_open "README-Badges auf das Zielprojekt umstellen oder weglassen."
 fi
-if git remote get-url origin 2>/dev/null | grep -Eiq "[:/]thomastuul/CodexVorlage(\.git)?$"; then
+if git remote get-url origin 2>/dev/null | grep -Eiq "[:/]thomastuul/(KI-Projektvorlage|CodexVorlage)(\.git)?$"; then
   echo "[Hinweis] origin verweist auf die Originalvorlage. Ziel vor Veröffentlichung prüfen."
 fi
 

@@ -9,6 +9,10 @@ ersten Versuch `./scripts/check.sh --minimal`. Die Vorlagenpflege verwendet
 
 ## 2. In Vorbereitung
 
+Berücksichtige die [Assistentenauswahl](ASSISTENTEN.md). Zeige die Vorschau
+vor der Bestätigung und richte danach nur bestätigte Assistenten ein. Bei
+offener Auswahl bleibt die Einrichtung unverändert.
+
 Kläre Zweck, Nutzer, ersten Ablauf, Nicht-Ziele, Werkzeuge, Daten und
 Erfolgskriterien. Bestätige den Umfang vor der Umsetzung. Solange eine
 Entscheidung echte Tests verhindert, behalte `.template-state` und beschreibe

@@ -8,6 +8,10 @@ if File.exist?(".git")
   abort "In Vorlagenliste ergänzen: #{missing.join(', ')}" unless missing.empty?
 end
 files.each do |file|
+  if file == ".agents/skills"
+    abort "Ungültiger Skill-Link: #{file}" unless File.symlink?(file) && File.readlink(file) == "../skills" && File.directory?(file)
+    next
+  end
   abort "Fehlt oder leer: #{file}" unless File.file?(file) && (file.end_with?(".gitkeep") || File.size?(file))
   next unless file.end_with?(".md")
   body = File.read(file)

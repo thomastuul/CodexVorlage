@@ -43,7 +43,7 @@ structure_ready() {
 }
 
 readme_ready() {
-  ! grep -Eq 'type-project%20template|!\[[^]]*\]\([^)]*thomastuul/CodexVorlage' README.md
+  ! grep -Eq 'type-project%20template|!\[[^]]*\]\([^)]*thomastuul/(KI-Projektvorlage|CodexVorlage)' README.md
 }
 
 evidence_ready() {
