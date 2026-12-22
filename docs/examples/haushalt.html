@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="de">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haushaltsbuch</title>
+  <style>
+    body {
+      background: #101e38;
+      color: white;
+      font: 18px system-ui;
+      margin: 10vh auto;
+      max-width: 28rem;
+      padding: 1rem;
+    }
+    output {
+      display: block;
+      color: #52e5c4;
+      font-size: 3rem;
+      margin-bottom: 2rem;
+    }
+    input,
+    button {
+      padding: 0.75rem;
+      border-radius: 0.4rem;
+      border: none;
+      font: inherit;
+      margin: 0.3rem 0;
+    }
+    button {
+      background: #52e5c4;
+      cursor: pointer;
+    }
+  </style>
+  <h1>Haushaltsbuch</h1>
+  Ausgaben insgesamt
+  <output id="summe">0,00 €</output>
+  <form>
+    <label
+      >Betrag in Euro<br /><input
+        required
+        inputmode="decimal"
+        pattern="[0-9]{1,6}([,.][0-9]{1,2})?"
+        placeholder="12,50"
+    /></label>
+    <button>Eintragen</button>
+  </form>
+  <p>Nur für diese Sitzung. Beim Neuladen beginnt die Summe bei null.</p>
+  <ol></ol>
+  <script>
+    let cents = 0;
+    const euro = new Intl.NumberFormat("de-DE", {
+      style: "currency",
+      currency: "EUR",
+    });
+    document.querySelector("form").onsubmit = (event) => {
+      event.preventDefault();
+      const input = document.querySelector("input");
+      const amount = Math.round(Number(input.value.replace(",", ".")) * 100);
+      if (!amount) return;
+      cents += amount;
+      document.querySelector("output").textContent = euro.format(cents / 100);
+      const item = document.createElement("li");
+      item.textContent = euro.format(amount / 100);
+      document.querySelector("ol").append(item);
+      input.value = "";
+      input.focus();
+    };
+  </script>
+</html>
