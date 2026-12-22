@@ -1,17 +1,18 @@
 # Initialisierung aus der Vorlage
 
-Diese Auftragsschablonen helfen dabei, ein frisch kopiertes Repository mit Codex
+Diese Auftragsschablonen helfen dabei, ein frisch kopiertes Repository mit KI-Unterstützung
 kontrolliert an ein konkretes Projekt anzupassen. Kopiere den passenden
-Textblock in deine Codex-Anfrage und ersetze die Platzhalter `[…]` durch echte
+Textblock in deine Anfrage und ersetze die Platzhalter `[…]` durch echte
 Angaben. Unbekannte Punkte dürfen als „noch offen“ markiert werden.
 
 ## 1. Gesamte Vorlage initialisieren
 
 ```text
 Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-Codex-Projektvorlage für folgendes
+KI-Projektvorlage für folgendes
 Projekt:
 
+KI-Assistenten (Mehrfachauswahl oder offen): […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
@@ -99,7 +100,7 @@ Punkte, geänderte Dateien, Prüfergebnisse und verbleibende Risiken.
 ## 5. Minimalauftrag bei noch unklarer Werkzeugwahl
 
 ```text
-Hilf mir, diese Codex-Projektvorlage für ein neues Projekt vorzubereiten, ohne
+Hilf mir, diese KI-Projektvorlage für ein neues Projekt vorzubereiten, ohne
 sie schon vollständig zu initialisieren.
 
 Bekannt ist:

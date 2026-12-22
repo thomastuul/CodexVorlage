@@ -45,7 +45,7 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
 done
 workflow_ready --template
 ./docs/examples/minimal/test.sh
-for suite in tests/{ci-check,doctor,documentation,end-to-end,initialization,secrets,project-check,template-check}.sh; do
+for suite in tests/{assistants,ci-check,doctor,documentation,end-to-end,initialization,secrets,project-check,template-check}.sh; do
   bash "$suite"
 done
 

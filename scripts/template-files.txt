@@ -15,6 +15,7 @@ MCP.md
 README.md
 SCHNELLSTART.md
 docs/ARCHITECTURE.md
+docs/ASSISTENTEN.md
 docs/CHECKLISTS.md
 docs/INITIALISIERUNG.md
 docs/PROJECT_PLAN.md
@@ -39,6 +40,7 @@ prompts/strukturpflege.md
 prompts/uebergabe.md
 prompts/uebernahme.md
 prompts/veroeffentlichung.md
+scripts/assistants.sh
 scripts/check.sh
 scripts/ci-check.rb
 scripts/ci-diff.sh
@@ -61,6 +63,7 @@ skills/sicherheitspruefung/SKILL.md
 skills/testplanung/SKILL.md
 src/.gitkeep
 tests/.gitkeep
+tests/assistants.sh
 tests/ci-check.sh
 tests/doctor.sh
 tests/documentation.sh

@@ -6,7 +6,7 @@ before=$(sha256sum docs/* scripts/*)
 expect 0 ./scripts/doctor.sh
 expect 0 ./scripts/check.sh
 [[ "$before" == "$(sha256sum docs/* scripts/*)" ]]
-echo 'Quelle https://github.com/thomastuul/CodexVorlage' > README.md
+echo 'Quelle https://github.com/thomastuul/KI-Projektvorlage' > README.md
 expect 0 ./scripts/doctor.sh
 expect 0 ./scripts/check.sh
 mv README.md saved

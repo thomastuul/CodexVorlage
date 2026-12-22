@@ -1,19 +1,24 @@
-# Schnellstart mit Codex
+# Schnellstart mit KI-Assistenten
 
-Öffne eine eigene Kopie der Vorlage in Codex. Für ein neues Projekt beginne
+Öffne eine eigene Kopie der Vorlage im KI-Assistenten deiner Wahl.
+Für ein neues Projekt beginne
 mit dem Interview oder wähle weiter unten einen Projektauftrag und ersetze
 die Platzhalter `[…]`. Für einen ersten Versuch reicht der
 [Minimal-Modus](#minimal-modus).
 
+[Assistenten einrichten](docs/ASSISTENTEN.md) erklärt die Mehrfachauswahl
+und den Einstieg mit Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor,
+OpenCode oder einem lokalen Modell.
+
 ## Geführter Einstieg
 
 Dieser Weg eignet sich, wenn Projektumfang oder technische Entscheidungen noch
-nicht vollständig feststehen. Codex stellt die Fragen in kleinen Gruppen,
+nicht vollständig feststehen. Der Assistent stellt die Fragen in kleinen Gruppen,
 erläutert bei Bedarf Auswahlmöglichkeiten und fasst den geplanten Umfang
 zusammen. Bis zu deiner Bestätigung werden keine Dateien geändert.
 
 ```text
-Hilf mir interaktiv, dieses Repository aus der Codex-Projektvorlage zu
+Hilf mir interaktiv, dieses Repository aus der KI-Projektvorlage zu
 initialisieren.
 
 Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort
@@ -31,7 +36,7 @@ Zusammenfassung ausdrücklich bestätigt habe.
 ## Minimal-Modus
 
 Du kannst eine Idee lokal ausprobieren, bevor du dich für ein Buildsystem
-oder Testwerkzeug entscheidest. Sende zum Beispiel diesen Auftrag an Codex:
+oder Testwerkzeug entscheidest. Sende zum Beispiel diesen Auftrag an deinen Assistenten:
 
 ```text
 Zeige mir im Minimal-Modus, wie ein kleines Bash-Skript einen Namen begrüßt.
@@ -150,7 +155,7 @@ Beachte Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen.
 ## Wenn die Werkzeugwahl noch unklar ist
 
 ```text
-Hilf mir, diese Codex-Projektvorlage für ein neues Projekt vorzubereiten, ohne
+Hilf mir, diese KI-Projektvorlage für ein neues Projekt vorzubereiten, ohne
 sie schon vollständig zu initialisieren.
 
 Projektidee: […]
@@ -171,7 +176,7 @@ außer ich bestätige den vorgeschlagenen Umfang.
 Die Anforderung lautet, Ada zu begrüßen und fehlende Namen mit Code 2
 abzuweisen. Das [Bash-Beispiel](docs/examples/minimal/gruss.sh) und der
 [Verhaltenstest](docs/examples/minimal/test.sh) zeigen eine mögliche
-Codex-Umsetzung. Starte im Projektstamm mit Bash.
+Umsetzung. Starte im Projektstamm mit Bash.
 
 ```bash
 ./docs/examples/minimal/gruss.sh Ada

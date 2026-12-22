@@ -3,7 +3,7 @@
 ## Ziel
 
 Pflege dieses Repository als kleines, verständliches Projekt mit kontrollierten
-Codex-Arbeitsabläufen. Korrektheit, Nachvollziehbarkeit und kleine Diffs haben
+KI-Arbeitsabläufen. Korrektheit, Nachvollziehbarkeit und kleine Diffs haben
 Vorrang vor zusätzlichen Funktionen.
 
 ## Orientierung
@@ -14,7 +14,9 @@ Vorrang vor zusätzlichen Funktionen.
   Alternative
 - Architektur und Entscheidungen: `docs/`
 - wiederverwendbare Arbeitsabläufe: [Katalog](skills/README.md)
-- manuelle Auftragsschablonen: `prompts/`
+
+Lies für passende Aufträge die dort verlinkte Anleitung, auch ohne
+automatische Skill-Erkennung. Manuelle Auftragsschablonen liegen in `prompts/`.
 
 ## Arbeitsweise
 
