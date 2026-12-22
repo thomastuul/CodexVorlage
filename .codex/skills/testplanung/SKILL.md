@@ -5,6 +5,16 @@ description: Entwirft aus Nutzerverträgen und Ausfallfolgen einen kompakten, pr
 
 # Testplanung
 
+## Zweck und Einsatz
+
+Beobachtbare Verhaltenstests nach Risiko planen.
+
+## Benötigte Angaben
+
+Nutzerablauf, Grenzwerte und Ausfallfolgen.
+
+## Arbeitsablauf
+
 1. Nutzervertrag, wichtige Aufrufer und bestehende Prüfungen erfassen.
 2. Ergebnisse und Zustände benennen, die außerhalb der Komponente sichtbar sein
    müssen.
@@ -18,3 +28,16 @@ description: Entwirft aus Nutzerverträgen und Ausfallfolgen einen kompakten, pr
 Für jeden Fall Zweck, Ausgangslage, Handlung und sichtbares Ergebnis angeben.
 Abdeckungswerte dürfen bei der Suche helfen, belegen aber ohne aussagekräftige
 Erwartung keine Verhaltenssicherheit.
+
+## Prüfkriterien
+
+Jeder Test benötigt ein beobachtbares Ergebnis und einen klaren Fehlerfall.
+
+## Grenzen und Abbruch
+
+Bei unklarem Vertrag Rückfrage statt erfundener Erwartung. Ohne Auftrag
+keine Implementierung.
+
+## Ergebnis
+
+Priorisierte Fälle und verbleibende Lücken.

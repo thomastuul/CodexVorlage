@@ -5,6 +5,16 @@ description: Bewertet lokale Änderungen auf nachweisbare Vertragsverletzungen, 
 
 # Änderungsprüfung
 
+## Zweck und Einsatz
+
+Lokale Änderungen auf Vertragsverletzungen und Datenrisiken prüfen.
+
+## Benötigte Angaben
+
+Auftrag, Vergleichsbasis und betroffene Nutzerverträge.
+
+## Arbeitsablauf
+
 1. Projektregeln, Arbeitsbaumstatus und den tatsächlich zu prüfenden
    Änderungssatz erfassen.
 2. Für jede betroffene Schnittstelle den bisherigen und den beabsichtigten
@@ -24,3 +34,16 @@ Zuerst Probleme mit der größten Nutzer- oder Sicherheitsfolge nennen. Jeder
 Eintrag enthält Priorität, Ort, beobachtbare Folge, Nachweis und eine begrenzte
 Korrekturmöglichkeit. Ohne bestätigten Treffer ausdrücklich ein leeres Ergebnis
 melden und verbleibende Prüflücken nennen. Bei der Prüfung keine Dateien bearbeiten.
+
+## Prüfkriterien
+
+Prüfe den gesamten vereinbarten Umfang einschließlich neuer Dateien.
+
+## Grenzen und Abbruch
+
+Nur lesen. Bei unklarer Basis den geprüften Umfang einschränken und
+benennen.
+
+## Ergebnis
+
+Priorisierte Funde und Grenzen der Prüfung.

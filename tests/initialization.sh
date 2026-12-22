@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# shellcheck source=tests/helpers.sh
+source "$(dirname "$0")/helpers.sh"
+expect 2 ./scripts/check.sh
+touch .local-only
+expect 0 ./scripts/check.sh
+touch .github/workflows/other.yaml
+expect 2 ./scripts/check.sh
+mv .github/workflows/other.yaml saved
+mv docs/PRUEFNACHWEIS.md proof
+expect 2 ./scripts/check.sh
+expect 1 ./scripts/doctor.sh
+echo "Positiv: Fall Code 0" > docs/PRUEFNACHWEIS.md
+echo "Negativ: Fall Code 0" >> docs/PRUEFNACHWEIS.md
+expect 2 ./scripts/check.sh
+mv proof docs/PRUEFNACHWEIS.md
+touch .template-state
+expect 2 ./scripts/check.sh
+mv .template-state marker
+expect 0 ./scripts/check.sh
+mkdir bin
+for tool in bash dirname grep; do ln -s "$(command -v "$tool")" "bin/$tool"; done
+PATH="$PWD/bin" expect 0 ./scripts/check.sh
+PATH="$PWD/bin" expect 2 ./scripts/check.sh --secrets
+mv .local-only local.saved
+PATH="$PWD/bin" expect 2 ./scripts/check.sh
+PATH="$PWD/bin" expect 1 ./scripts/doctor.sh --requirements
+mv local.saved .local-only
+git init -q
+printf "TESTDETAIL  \n" >> README.md
+git add README.md
+cat > bin/gitleaks <<'MOCK'
+#!/usr/bin/env bash
+echo "$*" >> calls
+echo "TESTDETAIL" >&2
+[[ $1 == dir ]]
+MOCK
+chmod +x bin/gitleaks
+status=0
+output=$(PATH="$PWD/bin:$PATH" ./scripts/check.sh --secrets 2>&1) || status=$?
+[[ $status == 1 && $output != *TESTDETAIL* ]]
+[[ $(<calls) == $'git --redact .\ndir --redact .' ]]

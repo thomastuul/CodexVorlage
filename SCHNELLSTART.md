@@ -55,9 +55,9 @@ Die folgenden Aufträge helfen dir dabei.
 ## C++-Projekt
 
 ```text
-Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-Codex-Projektvorlage für ein C++-Projekt.
-
+Initialisiere mein C++-Projekt gemäß docs/INITIALISIERUNG.md.
+Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
@@ -66,27 +66,19 @@ C++-Standard: […]
 Buildsystem: CMake oder noch offen: […]
 Testframework: Catch2, GoogleTest oder noch offen: […]
 Lint- und Formatwerkzeuge: clang-tidy, clang-format oder noch offen: […]
-Betrieb lokal oder GitHub und CI-Anforderungen: Linux, weitere Plattformen
-oder noch offen: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
-Passe nur die für die Initialisierung nötigen Dateien an. Richte
-scripts/project-check.sh so ein, dass es echte projektbezogene Prüfungen
-ausführt
-und ohne passende Werkzeugentscheidung nicht fälschlich grün wird. Bei offenen
-Pflichtentscheidungen stoppe mit Marker. Sonst entferne
-.template-state erst als letzten Schritt. Führe danach ./scripts/doctor.sh und
-./scripts/check.sh aus und berichte geänderte Dateien, Prüfergebnisse und offene
-Entscheidungen.
+Verwende nur gewählte Werkzeuge. Ohne echte Tests bleibt der Marker.
+Beachte Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen.
 ```
 
 ## Java-Projekt
 
 ```text
-Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-Codex-Projektvorlage für ein Java-Projekt.
-
+Initialisiere mein Java-Projekt gemäß docs/INITIALISIERUNG.md.
+Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
@@ -96,26 +88,19 @@ Buildsystem: Maven, Gradle oder noch offen: […]
 Testframework: JUnit oder noch offen: […]
 Lint- und Formatwerkzeuge: Checkstyle, Spotless, Error Prone oder noch offen:
 […]
-Betrieb lokal oder GitHub und CI-Anforderungen: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
-Passe README.md, AGENTS.md, docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md,
-scripts/project-check.sh und .github/workflows/ci.yml nur so weit an, wie es für
-die Initialisierung nötig ist. Erfinde keine Frameworks wie Spring, wenn sie
-nicht
-angegeben sind. Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst
-entferne .template-state erst als letzten Schritt. Führe danach
-./scripts/doctor.sh und ./scripts/check.sh aus.
+Füge keine unbestätigten Frameworks wie Spring hinzu.
+Beachte Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen.
 ```
 
 ## Webentwicklungs-Projekt
 
 ```text
-Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-Codex-Projektvorlage für ein
-Webentwicklungs-Projekt.
-
+Initialisiere mein Webentwicklungs-Projekt gemäß docs/INITIALISIERUNG.md.
+Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
@@ -130,23 +115,17 @@ Browser- oder API-Prüfungen: […]
 Externe Systeme, Authentifizierung oder sensible Daten: […]
 Nicht-Ziele: […]
 
-Initialisiere die Vorlage kontrolliert. Dokumentiere Vertrauensgrenzen,
-öffentliche Schnittstellen und sensible Daten in docs/ARCHITECTURE.md. Richte
-scripts/project-check.sh mit echten Prüfungen ein. Wenn Framework oder
-Testwerkzeug
-noch offen sind, markiere diese Punkte als offene Entscheidung statt Dateien
-dafür
-anzulegen. Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst entferne
-.template-state erst als letzten Schritt und führe danach
-./scripts/doctor.sh sowie ./scripts/check.sh aus.
+Dokumentiere Vertrauensgrenzen, Schnittstellen und sensible Daten in
+docs/ARCHITECTURE.md. Lege für offene Werkzeugfragen keine Dateien an.
+Beachte Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen.
 ```
 
 ## Videoprojekt
 
 ```text
-Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
-Codex-Projektvorlage für ein Videoprojekt.
-
+Initialisiere mein Videoprojekt gemäß docs/INITIALISIERUNG.md.
+Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Zielsysteme, CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
 Projektname: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigste Nutzungssituation: […]
@@ -162,15 +141,10 @@ Umgang mit großen Mediendateien und Artefakten: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
-Passe die Vorlage an dieses Videoprojekt an, ohne Beispielmedien oder große
-Binärdateien anzulegen. Dokumentiere Eingaben, Ausgaben, Artefakte und Grenzen
-in
-docs/ARCHITECTURE.md und docs/PROJECT_PLAN.md. Richte scripts/project-check.sh
-mit
-kleinen, reproduzierbaren Prüfungen ein, die ohne große Mediendateien laufen.
-Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst entferne
-.template-state erst als letzten Schritt. Führe danach ./scripts/doctor.sh
-und ./scripts/check.sh aus.
+Erzeuge keine Beispielmedien oder großen Binärdateien. Dokumentiere
+Ein- und Ausgaben sowie Artefakte in Architektur und Projektplan.
+Prüfe mit kleinen reproduzierbaren Fällen ohne große Mediendateien.
+Beachte Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen.
 ```
 
 ## Wenn die Werkzeugwahl noch unklar ist
