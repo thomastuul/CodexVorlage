@@ -22,12 +22,12 @@ Anleitung, Zielplattform und Projektzustand.
 
 ## Prüfkriterien
 
-Vergleiche Beispiele, Voraussetzungen, Links, Statuscodes und Fehlertexte.
-Prüfe auch ob die Anleitung in einer frischen Kopie funktioniert.
+Vergleiche Beispiele, Voraussetzungen, Links, Statuscodes und Fehlertexte. Prüfe
+auch ob die Anleitung in einer frischen Kopie funktioniert.
 
 ## Grenzen und Abbruch
 
-Keine schreibenden Beispiele im Arbeitsbaum ausführen. Ungeprüfte
+Keine schreibenden Beispiele in der Arbeitskopie ausführen. Ungeprüfte
 Plattformen offenlassen.
 
 ## Ergebnis

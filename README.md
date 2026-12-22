@@ -6,47 +6,61 @@ Dein KI-Assistent fragt nach, bevor er programmiert. Gemeinsam haltet ihr Ziele,
 Entscheidungen und Tests im Projekt fest. So kann auch ein anderer Assistent im
 nächsten Chat die Arbeit fortsetzen.
 
-[Projekt starten](#projekt-starten) · [Beispiele](#beispiele) ·
-[Dokumentation](docs/README.md) · [Glossar](docs/GLOSSAR.md) ·
-[English](docs/English.md)
+**Noch nie programmiert?** Beschreibe deine Idee in eigenen Worten. Du kannst
+direkt mit einem Beispiel beginnen. Die Wahl der Werkzeuge darf warten.
 
-![Vom Interview über den Projektplan und die Umsetzung zum Test](docs/assets/ablauf.svg)
+[Schritt für Schritt zum ersten eigenen Programm](EINSTEIGER.md) ·
+[Hilfe](docs/HILFE.md) · [Glossar](docs/GLOSSAR.md) · [English](docs/English.md)
 
-Für Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor, OpenCode und lokale
-Modelle. [Assistenten einrichten](docs/ASSISTENTEN.md)
+## Was möchtest du tun?
 
-## Projekt starten
+1. [Ein Beispiel ausprobieren](#beispiele) – im Browser, ohne Terminal.
+2. [Mein erstes Projekt starten](#projekt-starten) – mit einem geführten
+   Gespräch.
+3. [Bestehendes Projekt übernehmen](prompts/uebernahme.md) – zuerst nur
+   vergleichen.
 
-1. Erstelle über **Use this template** ein Repository (Projektordner mit
-   Versionsverwaltung) oder arbeite in einer lokalen Kopie.
-2. Öffne die Kopie in deinem KI-Assistenten und sende diesen Auftrag.
-
-```text
-Lies prompts/gefuehrte-initialisierung.md und führe mich durch das Interview.
-Erkläre mir die Optionen und akzeptiere „noch offen“ als Antwort. Fasse den
-Plan zusammen und ändere erst nach meiner ausdrücklichen Bestätigung Dateien.
-```
-
-Prüfe den Plan und entscheide, was umgesetzt werden soll.
-
-**Eingesetzte Technologien schon bekannt?** Im [Schnellstart](SCHNELLSTART.md)
-findest du Aufträge für C++, Java, Web und Video sowie einen Minimal-Modus.
+![Drei Wege zum Einstieg](docs/assets/einstieg.svg)
 
 ## Beispiele
 
-> **Du** · Ich möchte meine Ausgaben erfassen.
->
-> **KI** · Was möchtest du direkt nach dem ersten Eintrag sehen?
->
-> **Du** · Die Gesamtsumme. Speichern kann später kommen.
+**Haushaltsbuch** –
+[Entpacke deine Kopie](EINSTEIGER.md#1-hol-dir-eine-eigene-kopie). Öffne
+`docs/examples/haushalt.html` per Doppelklick im Browser. Gib `12,50` und `0,10`
+nacheinander ein und klicke jeweils auf **Eintragen**. Siehst du **12,60 €**?
+Beim Neuladen beginnt die Summe wieder bei null.
 
-[Haushaltsbuch](docs/examples/README.md#haushaltsbuch) ·
-[Dateien sortieren](docs/examples/README.md#dateien-sortieren) ·
-[Aufgaben über eine Schnittstelle (API) abrufen](docs/examples/README.md#aufgaben-api)
+[Erweitere das Haushaltsbuch mit einer KI](docs/ERSTES-PROJEKT.md) ·
+[Weitere Beispiele](docs/examples/README.md)
 
-[Ausführbares Bash-Beispiel](SCHNELLSTART.md#direkt-ausprobieren) zum
-Ausprobieren. Du siehst, wie ein erfolgreicher Test aussieht und wie der Test
-auf eine absichtlich falsche Erwartung reagiert.
+## Projekt starten
+
+Öffne [deine Kopie](EINSTEIGER.md) im [KI-Assistenten](docs/ASSISTENTEN.md).
+Kopiere den Auftrag in den Chat und ergänze deine Idee.
+
+```text
+Lies prompts/einsteiger.md und führe mich durch das Interview.
+Stelle jeweils eine Frage und akzeptiere „noch offen“.
+Fasse den Plan zusammen. Ändere erst nach meiner ausdrücklichen
+Bestätigung Dateien. Meine Idee ist […]
+```
+
+Prüfe, was du anschließend ausprobieren kannst und was mit deinen Daten
+passiert.
+
+![Vom Interview über den Projektplan und die Umsetzung zum Test](docs/assets/ablauf.svg)
+
+## Für erfahrene Benutzer
+
+**Eingesetzte Technologien schon bekannt?** Der [Schnellstart](SCHNELLSTART.md)
+enthält Aufträge für C++, Java, Web und Video sowie den Minimal-Modus und ein
+[Bash-Beispiel](SCHNELLSTART.md#direkt-ausprobieren).
+
+[Dokumentation](docs/README.md) · [Erweiterungen](ERWEITERUNGEN.md) ·
+[MCP](MCP.md) · [GitHub und Versionswechsel](docs/RELEASE.md)
+
+Für Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor, OpenCode und lokale
+Modelle. [Assistenten einrichten](docs/ASSISTENTEN.md)
 
 ## Checkliste zur Projekteinrichtung
 
@@ -61,11 +75,12 @@ vorhanden ist, bricht dieser Aufruf absichtlich ab.
 
 ## Grenzen und Sicherheit
 
-Die Vorlage enthält keine fertige Anwendung. Die Skripte benötigen Bash. Teile
-keine Geheimnisse oder personenbezogenen Daten mit dem Assistenten. Die lokale
-Codex-Konfiguration deaktiviert Netzwerkzugriffe in der abgeschirmten
-Arbeitsumgebung (Sandbox). Änderungen an externen Systemen erfordern einen
-ausdrücklichen Auftrag.
+Die Vorlage enthält Beispiele.
+[So schützt du deine Daten](EINSTEIGER.md#was-darf-ich-weitergeben). Die Skripte
+benötigen Bash. Teile keine Geheimnisse oder personenbezogenen Daten mit dem
+Assistenten. Die lokale Codex-Konfiguration deaktiviert Netzwerkzugriffe in der
+abgeschirmten Arbeitsumgebung (Sandbox). Änderungen an externen Systemen
+erfordern einen ausdrücklichen Auftrag.
 
 [Häufige Fragen](docs/README.md#häufige-fragen) · [Mitmachen](CONTRIBUTING.md) ·
 [Änderungen](CHANGELOG.md) · [Umstieg auf eine neue Version](docs/RELEASE.md)

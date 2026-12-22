@@ -10,6 +10,13 @@ for mode in local github; do
   done < "$root/scripts/template-files.txt"
   [[ -L .agents/skills && .agents/skills -ef skills ]]
   expect 1 ./scripts/doctor.sh
+  expect 1 ./scripts/doctor.sh --verbose
+  overview=$(./scripts/doctor.sh || true)
+  details=$(./scripts/doctor.sh --verbose || true)
+  [[ $overview == *"EINSTEIGER.md"* && $overview == *"Projektstatus: Vorlage"* ]]
+  [[ $details == *"docs/PRUEFNACHWEIS.md"* && $details != *"Willkommen"* ]]
+  [[ $(grep -c '^\[ \]' <<< "$overview") == 7 ]]
+  [[ $(grep -c '^\[OFFEN\]' <<< "$details") == 7 ]]
   if [[ $mode == local ]]; then
     mv .github/workflows/ci.yml docs/ci.yml.example
     touch .local-only

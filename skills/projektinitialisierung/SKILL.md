@@ -11,8 +11,8 @@ Neue Projekte anhand des geführten Interviews vorbereiten.
 
 ## Benötigte Angaben
 
-Projektkopie, Zielgruppe, erster Ablauf und Arbeitsweise (lokal oder über eine
-Plattform).
+Kopie der Vorlage, Zielgruppe, erster Ablauf und Arbeitsweise (lokal oder über
+eine Plattform).
 
 ## Arbeitsablauf
 
@@ -23,8 +23,8 @@ Plattform).
 
 ## Prüfkriterien
 
-Prüfe Status und Zieladresse. Verlange einen erfolgreichen Normalfall und einen
-gezielt scheiternden Test samt Nachweis.
+Prüfe Status und Adresse des Zielrepositorys. Verlange einen erfolgreichen
+Normalfall und einen gezielt scheiternden Test samt Nachweis.
 
 ## Grenzen und Abbruch
 
@@ -33,4 +33,7 @@ beider Testfälle fehlen, behalte `.template-state`.
 
 ## Ergebnis
 
-Entscheidungen, Status, Testergebnisse und nächste Handlung.
+Trenne die Aufgaben des Benutzers von denen der KI. Berichte Entscheidungen,
+Status, Testergebnisse und nächste Schritte. Bei nutzbaren Anwendungen erstelle
+oder aktualisiere `BEDIENUNG.md` nach den Projektregeln und erkläre den ersten
+eigenen Test.

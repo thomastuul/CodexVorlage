@@ -1,10 +1,17 @@
 # KI-Projektvorlage
 
-[Deutsch](../README.md) · [Examples](examples/README.md) · [Guide](README.md)
+[Beginner walkthrough in German](../EINSTEIGER.md) · [Deutsch](../README.md) ·
+[Examples](examples/README.md) · [Guide](README.md)
 
 Turn an idea into a project with a written plan, shared instructions and
-repeatable checks. Keep decisions in the repository so another assistant
-can pick up where you left off.
+repeatable checks. Keep decisions in the repository so another assistant can
+pick up where you left off.
+
+## Try the example
+
+Open `docs/examples/haushalt.html` from your extracted copy in a browser. Enter
+`12.50` and `0.10` separately using **Eintragen**. The total should be **12,60
+€**. Reloading clears all entries.
 
 ## Start a project
 
@@ -13,7 +20,7 @@ this prompt. The source guides and script output are in German.
 
 ```text
 Read prompts/gefuehrte-initialisierung.md and interview me in English.
-Ask about my users, the first useful workflow and how to verify it.
+Ask one question at a time about my users, the first task and how to test it.
 Explain options, accept undecided answers and summarize the plan.
 Wait for my explicit approval before editing any files.
 ```
@@ -33,9 +40,9 @@ Run from the root with Bash and Unix tools.
 ```
 
 The example checks a greeting and a missing name. The minimal check covers
-structure and syntax. Template checks require Git and Ruby with YAML.
-Configure real project checks before completing setup. The full
-`./scripts/check.sh` stops while `.template-state` exists.
+structure and syntax. Template checks require Git and Ruby with YAML. Configure
+real project checks before completing setup. The full `./scripts/check.sh` stops
+while `.template-state` exists.
 
 ## Continue in another session
 
@@ -45,6 +52,6 @@ Summarize completed work, unresolved questions and the next test.
 Wait for approval before making changes.
 ```
 
-Keep sensitive data out of prompts and logs. Review tool permissions.
-External writes require explicit authorization. See the [license](../LICENSE)
-and [contribution guide](../CONTRIBUTING.md).
+Keep sensitive data out of prompts and logs. Review tool permissions. External
+writes require explicit authorization. See the [license](../LICENSE) and
+[contribution guide](../CONTRIBUTING.md).

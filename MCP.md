@@ -1,5 +1,9 @@
 # Häufig eingesetzte MCP-Server in der Softwareentwicklung
 
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](EINSTEIGER.md#4-prüfe-den-plan)
+
 Prüfe je Client die verfügbaren Werkzeuge, Datenfreigaben und Zugriffsrechte.
 Die Codex-Konfiguration gilt nur für Codex. Die
 [Einrichtung](docs/ASSISTENTEN.md) aktiviert keine Server.
@@ -34,7 +38,7 @@ hängt von den tatsächlich verwendeten Werkzeugen und Diensten ab.
 - **Zweck:** Ermöglicht die strukturierte Steuerung und Untersuchung eines
   Webbrowsers.
 - **Hilft bei:** End-to-End-Tests, der Prüfung von Weboberflächen, der
-  Reproduktion von Browserfehlern und der Untersuchung interaktiver
+  Nachstellen von Browserfehlern und der Untersuchung interaktiver
   Nutzerabläufe.
 - **Relevant, wenn:** Das Projekt eine Weboberfläche, browsergestützte
   Nutzerabläufe, HTTP-APIs mit UI-Bezug oder ein Administrationsfrontend hat;

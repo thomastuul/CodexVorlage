@@ -1,12 +1,20 @@
 # Vom Muster zum eigenen Projekt
 
+> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
+> Schritte deinem Assistenten übertragen.
+> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+
 ![Von der Vorlage über die Diagnose zum geprüften Projekt](assets/initialisierung.svg)
 
 ## 1. Vorlage
 
-Arbeite in einer eigenen Kopie. Prüfe die Arbeitskopie, den Entwicklungszweig
-(Branch) und die Zieladresse von `origin` lokal. Ändere die Adresse des
-entfernten Repositorys nur mit Auftrag. Verwende für einen ersten Versuch
+Arbeite in einer eigenen Kopie. Bei einem ZIP ohne Git-Historie gibt es noch
+keinen Branch und kein `origin`. Halte das fest und kläre vor Git-Schritten, ob
+eine Versionsverwaltung eingerichtet werden soll. Prüfe bei einem vorhandenen
+[Git-Projekt](GLOSSAR.md#änderungen-gemeinsam-bearbeiten) den aktuellen Stand.
+Prüfe dabei die Arbeitskopie, den Entwicklungszweig (Branch) und die Adresse des
+entfernten Repositorys `origin` lokal. Ändere die Adresse des entfernten
+Repositorys nur mit Auftrag. Verwende für einen ersten Versuch
 `./scripts/check.sh --minimal`. Für die Weiterentwicklung der Vorlage brauchst
 du `./scripts/check.sh --template` mit Git und Ruby samt
 YAML-Standardbibliothek.
@@ -25,7 +33,7 @@ Kläre Zweck, Nutzer, ersten Ablauf, bewusst ausgeschlossene Aufgaben, Werkzeuge
 Daten und Erfolgskriterien. Lass den Umfang vor der Umsetzung bestätigen.
 Solange eine Entscheidung echte Tests verhindert, behalte `.template-state` und
 beschreibe den nächsten Schritt. Die Diagnose erkennt die Vorbereitung unter
-anderem an ausgefüllten Dokumenten, Projektcheck oder `.local-only`.
+anderem an ausgefüllten Dokumenten, Projektprüfung oder `.local-only`.
 
 ![Lokale Prüfungen und GitHub Actions im Vergleich](assets/betriebsart.svg)
 
@@ -34,9 +42,9 @@ anderem an ausgefüllten Dokumenten, Projektcheck oder `.local-only`.
    Architektur und Projektplan durch konkrete Inhalte.
 2. Wähle den Betrieb. Lokal verschiebst du die mitgelieferte
    `.github/workflows/ci.yml` nach `docs/ci.yml.example` ohne etwas zu
-   überschreiben und legst im Projektstamm die Datei `.local-only` an. GitHub
-   verwendet die aktive Workflowdatei ohne `.local-only`. Im lokalen Modus
-   dürfen keine YAML-Workflows aktiv bleiben. Für optionale GitHub Actions
+   überschreiben und legst im obersten Projektordner die Datei `.local-only` an.
+   GitHub verwendet die aktive Workflowdatei ohne `.local-only`. Im lokalen
+   Modus dürfen keine YAML-Workflows aktiv bleiben. Für optionale GitHub Actions
    verwende das GitHub-Profil. Andere Plattformen verwenden zunächst lokale
    Prüfungen.
 3. Für GitHub benötigst du Ruby mit YAML-Unterstützung lokal und im Runner.
@@ -53,8 +61,8 @@ anderem an ausgefüllten Dokumenten, Projektcheck oder `.local-only`.
    direkte Aufrufe, keine Wrapper. Die statische Prüfung ersetzt keinen
    erfolgreichen CI-Lauf.
 4. Richte eine ausführbare Bash-Datei `scripts/project-check.sh` mit echten
-   Prüfungen ein. Verwende `set -euo pipefail` und reiche Fehler weiter. Der
-   Projektcheck startet das Skript mit Bash, errexit und pipefail. Teste es
+   Prüfungen ein. Verwende `set -euo pipefail` und reiche Fehler weiter. Die
+   Projektprüfung startet das Skript mit Bash, errexit und pipefail. Teste es
    direkt mit einem gültigen Fall und in einer isolierten Kopie mit einer
    gezielt verletzten Erwartung. Nur der zweite Aufruf darf scheitern. Auch ein
    formal korrekter Test kann Fehler übersehen. Prüfe deshalb, ob er den
@@ -77,8 +85,8 @@ anderem an ausgefüllten Dokumenten, Projektcheck oder `.local-only`.
    ausschließlich dem Erkennen veralteter Nachweise.
 
 5. Führe `./scripts/doctor.sh` aus. Kläre offene Punkte bis auf die noch
-   vorhandene Datei `.template-state`. Prüfe auch die Zieladresse, bevor du
-   veröffentlichst.
+   vorhandene Datei `.template-state`. Prüfe auch die Adresse des
+   Zielrepositorys, bevor du veröffentlichst.
 
 ## 3. Abschluss
 

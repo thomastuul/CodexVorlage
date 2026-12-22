@@ -3,7 +3,7 @@ name: aenderungspruefung
 description:
   Bewertet lokale Änderungen auf nachweisbare Abweichungen vom zugesicherten
   Verhalten, Datenrisiken, unbehandelte Fehler und fehlende Verhaltensprüfungen.
-  Verwenden für Prüfungen von Arbeitsbaum oder lokalem Diff ohne
+  Verwenden für Prüfungen der Arbeitskopie oder lokalem Diff ohne
   Dateiänderungen.
 ---
 
@@ -20,7 +20,7 @@ Auftrag, Vergleichsbasis und zugesichertes Verhalten.
 
 ## Arbeitsablauf
 
-1. Projektregeln, Arbeitsbaumstatus und die zusammengehörigen Änderungen
+1. Projektregeln, Stand der Arbeitskopie und die zusammengehörigen Änderungen
    erfassen.
 2. Für jede betroffene Schnittstelle das bisherige und das künftig zugesicherte
    Verhalten bestimmen.
