@@ -21,10 +21,11 @@ Plan zusammen und ändere erst nach meiner ausdrücklichen Bestätigung Dateien.
 
 Codex fragt zuerst nach Zweck, Zielgruppe und dem ersten nutzbaren Ablauf.
 Wenn du deine Werkzeuge schon kennst, findest du im
-[Schnellstart](SCHNELLSTART.md) ausgefüllte Aufträge für C++, Java, Web und Video.
+[Schnellstart](SCHNELLSTART.md) Auftragsschablonen für C++, Java, Web und Video.
 
 **Nur ausprobieren?** Im [Minimal-Modus](SCHNELLSTART.md#minimal-modus)
-kannst du mit einem lokalen Beispiel beginnen. Projektprüfungen, die automatische
+kannst du mit einem lokalen Beispiel beginnen. Projektprüfungen, die
+automatische
 Prüfung auf GitHub (CI) und die Projektdokumentation richtest du später ein.
 
 ## Prüfungen
@@ -35,27 +36,18 @@ Starte die Befehle im Hauptverzeichnis deiner Kopie.
   Arbeitsbaum und die Bash-Syntax der Prüfskripte und von `examples/*.sh`.
 - `./scripts/check.sh --template` prüft die Vorlage samt CI-Konfiguration.
   Diesen Befehl nutzt die mitgelieferte CI.
-- `./scripts/check.sh --structure-only` genügt für reine Dokumentationsänderungen.
+- `./scripts/check.sh --structure-only` genügt für reine
+  Dokumentationsänderungen.
 - `./scripts/doctor.sh` zeigt offene Einrichtungsschritte an und ändert nichts.
 - `./scripts/check.sh` führt die Projektprüfung aus. Solange `.template-state`
   vorhanden ist, bricht sie absichtlich ab.
 
 ## Initialisierungscheckliste
 
-Wenn du die Kopie selbst einrichtest, gehe diese Schritte einmal durch.
-
-1. Lege Projektname, Zweck, Laufzeit, Werkzeuge und Abhängigkeiten fest.
-   Passe die README und die Pfade für Code, Tests und Beispiele in
-   [AGENTS.md](AGENTS.md) an.
-2. Ersetze die Platzhalter `[…]` in [Architektur](docs/ARCHITECTURE.md) und
-   [Projektplan](docs/PROJECT_PLAN.md). Ein [Muster](docs/examples/PROJECT_PLAN.example.md)
-   zeigt den möglichen Umfang.
-3. Richte den [Projektcheck](#projektcheck) ein.
-4. Ergänze die benötigten Werkzeuge in [ci.yml](.github/workflows/ci.yml)
-   und ersetze dort `./scripts/check.sh --template` durch `./scripts/check.sh`.
-5. Führe `./scripts/doctor.sh` aus. Wenn nur noch `.template-state` offen ist,
-   entferne diese Datei. Führe anschließend `./scripts/doctor.sh` und
-   `./scripts/check.sh` aus. Beide müssen erfolgreich sein.
+Folge dem [verbindlichen Ablauf](docs/INITIALISIERUNG.md).
+Wähle lokalen Betrieb oder GitHub. Für GitHub und die Vorlagenprüfung
+benötigst du zusätzlich Git und Ruby mit YAML-Unterstützung.
+Der lokale Projektmodus benötigt keine GitHub-Konfiguration.
 
 ### Projektcheck
 
@@ -82,6 +74,12 @@ your-format-check-command
 
 ## Mit Codex arbeiten
 
+Entferne vor dem Teilen von Logs und Prompts Schlüssel, Tokens, Passwörter,
+personenbezogene Angaben und Kundendaten. Optional kannst du vor der
+Veröffentlichung einen lokal installierten Secret-Scanner einbinden, etwa
+`gitleaks git --redact .` für die Git-Historie. Prüfe neue Dateien separat.
+Ein [ausführbares Beispiel](SCHNELLSTART.md#direkt-ausprobieren) zeigt den Einstieg.
+
 [AGENTS.md](AGENTS.md) enthält die dauerhaften Regeln.
 Für einzelne Aufträge kopierst du den passenden Textblock aus
 [prompts/](prompts/) und ersetzt die Platzhalter in deiner Anfrage.
@@ -90,6 +88,11 @@ Die Vorlagen selbst bleiben wiederverwendbar.
 - [Initialisierung in Teilschritten](prompts/initialisierung.md)
 - [Neue Funktion](prompts/funktionsauftrag.md)
 - [Fehleranalyse](prompts/fehleranalyse.md)
+- [Fehlerbehebung](prompts/fehlerbehebung.md)
+- [Bestand](prompts/bestand.md) und [Übernahme](prompts/uebernahme.md)
+- [Architektur](prompts/architektur.md) und [Sicherheit](prompts/sicherheit.md)
+- [Dokumentation](prompts/dokumentation.md) und [Abhängigkeiten](prompts/abhaengigkeiten.md)
+- [Übergabe](prompts/uebergabe.md) und [Veröffentlichung](prompts/veroeffentlichung.md)
 - [Strukturpflege](prompts/strukturpflege.md)
 - [Prüfung ohne Änderungen](prompts/pruefung.md)
 

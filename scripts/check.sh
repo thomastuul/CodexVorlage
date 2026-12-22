@@ -4,6 +4,9 @@ set -euo pipefail
 project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$project_dir"
 
+# shellcheck source=scripts/validation.sh
+source scripts/validation.sh
+
 required_paths=(
   AGENTS.md
   README.md
@@ -21,6 +24,7 @@ done
 
 if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   git diff --check
+  git diff --cached --check
 fi
 
 case "${1:-}" in
@@ -28,7 +32,7 @@ case "${1:-}" in
     exec ./scripts/template-check.sh
     ;;
   --minimal|--structure-only)
-    for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh; do
+    for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh scripts/validation.sh; do
       if [[ -f "$script" ]]; then
         bash -n "$script"
       fi
@@ -63,28 +67,20 @@ if [[ -e ".template-state" ]]; then
 fi
 
 for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
-  if grep -Fq '[…]' "$document"; then
-    echo "Nicht ersetzte Vorlagenplatzhalter in $document." >&2
+  if ! document_ready "$document"; then
+    echo "$document fehlt, ist leer, unlesbar oder enthält Platzhalter." >&2
     exit 2
   fi
 done
 
-if [[ ! -f .github/workflows/ci.yml ]] || ! awk -f scripts/ci-check.awk .github/workflows/ci.yml; then
-  echo "Die CI muss ./scripts/check.sh ohne Modus aufrufen." >&2
+if ! workflow_ready --project; then
+  echo "CI-Konfiguration prüfen." >&2
   exit 2
 fi
 
-project_check="scripts/project-check.sh"
-if [[ ! -f "$project_check" ]]; then
-  echo "Keine projektspezifische Prüfung konfiguriert." >&2
-  echo "Lege $project_check mit Build-, Test-, Lint- und Formatprüfungen an." >&2
+if ! project_ready; then
+  echo "scripts/project-check.sh fehlt oder ist keine angepasste ausführbare Bash-Prüfung." >&2
   exit 2
 fi
 
-if [[ ! -x "$project_check" ]]; then
-  echo "$project_check ist nicht ausführbar." >&2
-  echo "Setze das Ausführungsrecht, zum Beispiel mit: chmod +x $project_check" >&2
-  exit 2
-fi
-
-"./$project_check"
+./scripts/project-check.sh

@@ -16,6 +16,15 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
+          fetch-depth: 0
+      - name: Änderungen prüfen
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [[ "$BASE" =~ ^0+$ ]]; then
+            BASE=$(git hash-object -t tree /dev/null)
+          fi
+          git diff --check "$BASE" HEAD
       # Hier die für das Projekt benötigte Laufzeit und Werkzeuge einrichten.
       - name: Verify
         run: ./scripts/check.sh --template

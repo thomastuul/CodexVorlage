@@ -8,7 +8,8 @@ Angaben. Unbekannte Punkte dürfen als „noch offen“ markiert werden.
 ## 1. Gesamte Vorlage initialisieren
 
 ```text
-Initialisiere dieses Repository aus der Codex-Projektvorlage für folgendes
+Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
+Codex-Projektvorlage für folgendes
 Projekt:
 
 Projektname: […]
@@ -19,7 +20,7 @@ Sprache/Laufzeit: […]
 Buildsystem oder Paketmanager: […]
 Testframework: […]
 Lint- und Formatwerkzeuge: […]
-CI-Anforderungen: […]
+Betrieb lokal oder GitHub und CI-Anforderungen: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
@@ -29,11 +30,12 @@ Passe nur die für die Initialisierung nötigen Dateien an:
 - docs/ARCHITECTURE.md
 - docs/PROJECT_PLAN.md
 - scripts/project-check.sh
-- .github/workflows/ci.yml
+- .github/workflows/ci.yml oder .local-only und docs/ci.yml.example
 - gegebenenfalls .gitignore und .env.example
 
 Erfinde keine Projektarchitektur, Abhängigkeiten oder Prüfwerkzeuge, die aus den
-Angaben nicht folgen. Markiere offene Entscheidungen ausdrücklich. Entferne
+Angaben nicht folgen. Markiere offene Entscheidungen ausdrücklich. Bei offenen
+Pflichtentscheidungen stoppe mit Marker. Sonst entferne
 .template-state erst als letzten Initialisierungsschritt. Führe danach
 ./scripts/doctor.sh und ./scripts/check.sh aus. Berichte geänderte Dateien,
 Prüfergebnisse und verbleibende offene Punkte.
@@ -53,7 +55,8 @@ Verwendete Werkzeuge:
 
 Der Check darf nicht nur erfolgreich enden, sondern muss echte projektbezogene
 Prüfungen ausführen. Nutze Bash mit set -euo pipefail, halte die Befehle knapp
-und nachvollziehbar und führe keine externen Schreibaktionen aus. Mache die Datei
+und nachvollziehbar und führe keine externen Schreibaktionen aus. Mache die
+Datei
 ausführbar. Führe danach ./scripts/doctor.sh und ./scripts/check.sh aus und
 berichte die Ergebnisse.
 ```
@@ -90,9 +93,11 @@ Führe aus:
 - ./scripts/doctor.sh
 - ./scripts/check.sh
 
-Wenn etwas fehlschlägt, behebe nur die Initialisierungsprobleme. Entferne
-.template-state nur dann, wenn alle fachlichen Platzhalter ersetzt, die CI auf
-./scripts/check.sh umgestellt und scripts/project-check.sh mit echten Prüfungen
+Wenn etwas fehlschlägt, behebe nur die Initialisierungsprobleme. Bei offenen
+Pflichtentscheidungen stoppe mit Marker. Sonst entferne
+.template-state nur dann, wenn alle fachlichen Platzhalter ersetzt, der
+gewählte Betriebsmodus eingerichtet und scripts/project-check.sh mit echten
+Prüfungen
 angelegt wurde. Berichte anschließend:
 - offene oder erledigte Initialisierungsschritte
 - geänderte Dateien

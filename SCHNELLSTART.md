@@ -16,7 +16,8 @@ zusammen. Bis zu deiner Bestätigung werden keine Dateien geändert.
 Hilf mir interaktiv, dieses Repository aus der Codex-Projektvorlage zu
 initialisieren.
 
-Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort beschriebenen
+Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort
+beschriebenen
 Vorgehensweise. Prüfe zunächst den Vorlagenzustand und stelle mir danach die
 nötigen Fragen in kleinen, thematisch zusammengehörigen Gruppen. Akzeptiere
 „noch offen“ als Antwort und erkläre technische Auswahlmöglichkeiten kurz, wenn
@@ -54,7 +55,8 @@ Die folgenden Aufträge helfen dir dabei.
 ## C++-Projekt
 
 ```text
-Initialisiere dieses Repository aus der Codex-Projektvorlage für ein C++-Projekt.
+Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
+Codex-Projektvorlage für ein C++-Projekt.
 
 Projektname: […]
 Zweck in einem Satz: […]
@@ -64,13 +66,16 @@ C++-Standard: […]
 Buildsystem: CMake oder noch offen: […]
 Testframework: Catch2, GoogleTest oder noch offen: […]
 Lint- und Formatwerkzeuge: clang-tidy, clang-format oder noch offen: […]
-CI-Anforderungen: Linux, weitere Plattformen oder noch offen: […]
+Betrieb lokal oder GitHub und CI-Anforderungen: Linux, weitere Plattformen
+oder noch offen: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
 Passe nur die für die Initialisierung nötigen Dateien an. Richte
-scripts/project-check.sh so ein, dass es echte projektbezogene Prüfungen ausführt
-und ohne passende Werkzeugentscheidung nicht fälschlich grün wird. Entferne
+scripts/project-check.sh so ein, dass es echte projektbezogene Prüfungen
+ausführt
+und ohne passende Werkzeugentscheidung nicht fälschlich grün wird. Bei offenen
+Pflichtentscheidungen stoppe mit Marker. Sonst entferne
 .template-state erst als letzten Schritt. Führe danach ./scripts/doctor.sh und
 ./scripts/check.sh aus und berichte geänderte Dateien, Prüfergebnisse und offene
 Entscheidungen.
@@ -79,7 +84,8 @@ Entscheidungen.
 ## Java-Projekt
 
 ```text
-Initialisiere dieses Repository aus der Codex-Projektvorlage für ein Java-Projekt.
+Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
+Codex-Projektvorlage für ein Java-Projekt.
 
 Projektname: […]
 Zweck in einem Satz: […]
@@ -88,22 +94,26 @@ Erster eigenständig nutzbarer Ablauf: […]
 Java-Version: […]
 Buildsystem: Maven, Gradle oder noch offen: […]
 Testframework: JUnit oder noch offen: […]
-Lint- und Formatwerkzeuge: Checkstyle, Spotless, Error Prone oder noch offen: […]
-CI-Anforderungen: […]
+Lint- und Formatwerkzeuge: Checkstyle, Spotless, Error Prone oder noch offen:
+[…]
+Betrieb lokal oder GitHub und CI-Anforderungen: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
 Passe README.md, AGENTS.md, docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md,
 scripts/project-check.sh und .github/workflows/ci.yml nur so weit an, wie es für
-die Initialisierung nötig ist. Erfinde keine Frameworks wie Spring, wenn sie nicht
-angegeben sind. Entferne .template-state erst als letzten Schritt. Führe danach
+die Initialisierung nötig ist. Erfinde keine Frameworks wie Spring, wenn sie
+nicht
+angegeben sind. Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst
+entferne .template-state erst als letzten Schritt. Führe danach
 ./scripts/doctor.sh und ./scripts/check.sh aus.
 ```
 
 ## Webentwicklungs-Projekt
 
 ```text
-Initialisiere dieses Repository aus der Codex-Projektvorlage für ein
+Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
+Codex-Projektvorlage für ein
 Webentwicklungs-Projekt.
 
 Projektname: […]
@@ -122,16 +132,20 @@ Nicht-Ziele: […]
 
 Initialisiere die Vorlage kontrolliert. Dokumentiere Vertrauensgrenzen,
 öffentliche Schnittstellen und sensible Daten in docs/ARCHITECTURE.md. Richte
-scripts/project-check.sh mit echten Prüfungen ein. Wenn Framework oder Testwerkzeug
-noch offen sind, markiere diese Punkte als offene Entscheidung statt Dateien dafür
-anzulegen. Entferne .template-state erst als letzten Schritt und führe danach
+scripts/project-check.sh mit echten Prüfungen ein. Wenn Framework oder
+Testwerkzeug
+noch offen sind, markiere diese Punkte als offene Entscheidung statt Dateien
+dafür
+anzulegen. Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst entferne
+.template-state erst als letzten Schritt und führe danach
 ./scripts/doctor.sh sowie ./scripts/check.sh aus.
 ```
 
 ## Videoprojekt
 
 ```text
-Initialisiere dieses Repository aus der Codex-Projektvorlage für ein Videoprojekt.
+Folge docs/INITIALISIERUNG.md. Initialisiere dieses Repository aus der
+Codex-Projektvorlage für ein Videoprojekt.
 
 Projektname: […]
 Zweck in einem Satz: […]
@@ -149,10 +163,13 @@ Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
 Passe die Vorlage an dieses Videoprojekt an, ohne Beispielmedien oder große
-Binärdateien anzulegen. Dokumentiere Eingaben, Ausgaben, Artefakte und Grenzen in
-docs/ARCHITECTURE.md und docs/PROJECT_PLAN.md. Richte scripts/project-check.sh mit
+Binärdateien anzulegen. Dokumentiere Eingaben, Ausgaben, Artefakte und Grenzen
+in
+docs/ARCHITECTURE.md und docs/PROJECT_PLAN.md. Richte scripts/project-check.sh
+mit
 kleinen, reproduzierbaren Prüfungen ein, die ohne große Mediendateien laufen.
-Entferne .template-state erst als letzten Schritt. Führe danach ./scripts/doctor.sh
+Bei offenen Pflichtentscheidungen stoppe mit Marker. Sonst entferne
+.template-state erst als letzten Schritt. Führe danach ./scripts/doctor.sh
 und ./scripts/check.sh aus.
 ```
 
@@ -174,3 +191,24 @@ Initialisierungsreihenfolge vor und nenne die Entscheidungen, die vor dem
 Entfernen von .template-state getroffen werden müssen. Bearbeite keine Dateien,
 außer ich bestätige den vorgeschlagenen Umfang.
 ```
+
+## Direkt ausprobieren
+
+Die Anforderung lautet, Ada zu begrüßen und fehlende Namen mit Code 2
+abzuweisen. Das [Bash-Beispiel](docs/examples/minimal/gruss.sh) und der
+[Verhaltenstest](docs/examples/minimal/test.sh) zeigen eine mögliche
+Codex-Umsetzung. Starte im Projektstamm mit Bash.
+
+```bash
+./docs/examples/minimal/gruss.sh Ada
+./docs/examples/minimal/test.sh
+```
+
+Du erhältst „Hallo, Ada!“ und „Beide Fälle erfolgreich.“ Probiere separat
+eine falsche Erwartung aus. Dieser Test muss mit Code 1 scheitern.
+
+```bash
+./docs/examples/minimal/test.sh "Hallo, Max!"
+```
+
+Die komplette Vorlage prüfst du mit `./scripts/check.sh --template`.
