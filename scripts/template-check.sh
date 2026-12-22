@@ -29,8 +29,8 @@ if [[ -e docs/templates/ISSUE.md || -e docs/templates/PULL_REQUEST.md ]]; then
   exit 1
 fi
 
-if [[ -e .codex/skills/code-review || -e .codex/skills/debugging ]]; then
-  echo "Codex-Arbeitsabläufe verwenden noch englische Verzeichnisnamen." >&2
+if [[ -e skills/code-review || -e skills/debugging ]]; then
+  echo "Arbeitsabläufe verwenden noch englische Verzeichnisnamen." >&2
   exit 1
 fi
 

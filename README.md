@@ -118,7 +118,7 @@ Die Vorlagen selbst bleiben wiederverwendbar.
 - [Prüfung ohne Änderungen](prompts/pruefung.md)
 
 Weitere Hilfen findest du in den [Checklisten](docs/CHECKLISTS.md), den
-[Codex-Arbeitsabläufen](.codex/skills/), den [Erweiterungen](ERWEITERUNGEN.md)
+[Arbeitsabläufen](skills/README.md), den [Erweiterungen](ERWEITERUNGEN.md)
 und den [Hinweisen zu MCP](MCP.md).
 
 ## Grenzen

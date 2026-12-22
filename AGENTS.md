@@ -13,7 +13,7 @@ Vorrang vor zusätzlichen Funktionen.
 - ausführbare Beispiele: `examples/` oder die dokumentierte, sprachübliche
   Alternative
 - Architektur und Entscheidungen: `docs/`
-- wiederverwendbare Codex-Arbeitsabläufe: `.codex/skills/`
+- wiederverwendbare Arbeitsabläufe: [Katalog](skills/README.md)
 - manuelle Auftragsschablonen: `prompts/`
 
 ## Arbeitsweise

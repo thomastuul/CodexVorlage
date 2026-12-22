@@ -6,8 +6,9 @@ for mode in local github; do
   cd "$project/Projekt für $mode"
   while IFS= read -r file; do
     mkdir -p "$(dirname "$file")"
-    cp "$root/$file" "$file"
+    cp -P "$root/$file" "$file"
   done < "$root/scripts/template-files.txt"
+  [[ -L .agents/skills && .agents/skills -ef skills ]]
   expect 1 ./scripts/doctor.sh
   if [[ $mode == local ]]; then
     mv .github/workflows/ci.yml docs/ci.yml.example
