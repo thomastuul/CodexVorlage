@@ -47,6 +47,20 @@ automatische Skill-Erkennung. Manuelle Auftragsschablonen liegen in `prompts/`.
   benötigen einen ausdrücklichen Auftrag.
 - Automatisierte Abläufe erhalten zunächst einen Modus ohne externe Änderungen.
 
+## Diagramme in der Dokumentation
+
+Erstelle alle Diagramme in der Dokumentation einschließlich der README mit
+Beautiful Mermaid. Verwende für jedes Diagramm beide kontrastverstärkten
+GitHub-Farbthemen. Die jeweils dritte Farbe gilt für `line`, `accent`,
+`muted` und `border`.
+
+- **GitHub Light** – Hintergrund `#ffffff`, Text `#1f2328`, Akzent `#0557ad`
+- **GitHub Dark** – Hintergrund `#0d1117`, Text `#e6edf3`, Akzent `#71bbff`
+
+Verwende GitHub Light als Standard und wechsle bei
+`prefers-color-scheme: dark` automatisch zu GitHub Dark. Prüfe die
+Lesbarkeit in beiden Ansichten.
+
 ## Arbeitsgrenzen
 
 - Analysen, Diagnosen und Reviews bleiben lesend bis zum Umsetzungsauftrag.
