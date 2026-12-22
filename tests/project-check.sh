@@ -33,3 +33,8 @@ record_sum
 expect 1 ./scripts/check.sh
 expect 2 ./scripts/check.sh --structure-only --secrets
 expect 2 ./scripts/doctor.sh --requirements extra
+for content in 'printf "OK"' $'set +e\nfalse\necho fertig'; do
+  printf '%s\n' "$content" > "$script"
+  record_sum
+  expect 2 ./scripts/check.sh
+done

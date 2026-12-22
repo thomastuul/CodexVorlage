@@ -28,6 +28,8 @@ kannst du mit einem lokalen Beispiel beginnen. Projektprüfungen, die
 automatische
 Prüfung auf GitHub (CI) und die Projektdokumentation richtest du später ein.
 
+[Änderungsprotokoll](CHANGELOG.md) · [Versionierung und Migration](docs/RELEASE.md)
+
 ## Voraussetzungen und optionale Prüfungen
 
 Nutze `./scripts/doctor.sh --requirements` zum Prüfen der Werkzeuge.

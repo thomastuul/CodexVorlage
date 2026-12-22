@@ -12,19 +12,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      # actions/checkout v4.2.2
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
           fetch-depth: 0
       - name: Änderungen prüfen
         env:
-          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: |
-          if [[ "$BASE" =~ ^0+$ ]]; then
-            BASE=$(git hash-object -t tree /dev/null)
-          fi
-          git diff --check "$BASE" HEAD
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: bash scripts/ci-diff.sh
       # Hier die für das Projekt benötigte Laufzeit und Werkzeuge einrichten.
       - name: Verify
         run: ./scripts/check.sh --template
+
+  scanner:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Gitleaks-Abnahme der Vorlage
+        run: bash scripts/ci-scanner.sh

@@ -2,8 +2,8 @@
 # shellcheck source=tests/helpers.sh
 source "$(dirname "$0")/helpers.sh"
 for mode in local github; do
-  mkdir "$project/$mode"
-  cd "$project/$mode"
+  mkdir "$project/Projekt für $mode"
+  cd "$project/Projekt für $mode"
   while IFS= read -r file; do
     mkdir -p "$(dirname "$file")"
     cp "$root/$file" "$file"
@@ -16,7 +16,16 @@ for mode in local github; do
     sed -i 's/check.sh --template/check.sh/' .github/workflows/ci.yml
   fi
   echo Gruß > README.md
-  echo Bash > docs/ARCHITECTURE.md
+  echo "Bestehende Architektur" > docs/ARCHITECTURE.md
+  # Unterbrechung vor dem Projektplan und Wiederaufnahme aus einem anderen Verzeichnis.
+  before=$(sha256sum README.md docs/ARCHITECTURE.md)
+  (
+    cd docs
+    expect 1 ../scripts/doctor.sh
+    expect 2 ../scripts/check.sh
+    expect 0 ../scripts/check.sh --minimal
+  )
+  [[ "$before" == "$(sha256sum README.md docs/ARCHITECTURE.md)" ]]
   echo Begrüßung > docs/PROJECT_PLAN.md
   printf '%s\n' '#!/usr/bin/env bash' 'set -euo pipefail' './docs/examples/minimal/test.sh' > scripts/project-check.sh
   chmod +x scripts/project-check.sh
@@ -29,7 +38,10 @@ for mode in local github; do
   printf '%s\n' 'Positiv: Gruß Code 0' 'Negativ: falscher Gruß Code 1' > docs/PRUEFNACHWEIS.md
   record_sum
   mv .template-state original-marker
+  chmod a-w . docs README.md docs/ARCHITECTURE.md
   expect 0 ./scripts/doctor.sh
+  [[ "$before" == "$(sha256sum README.md docs/ARCHITECTURE.md)" ]]
+  chmod u+w . docs README.md docs/ARCHITECTURE.md
   expect 0 ./scripts/check.sh
   sed -i 's/Hallo/Huhu/' "$example"
   expect 1 ./scripts/check.sh

@@ -26,7 +26,7 @@ steps:
     run: ./scripts/check.sh
 YAML
 
-check_workflow 0 0 <<'YAML'
+check_workflow 2 1 <<'YAML'
 steps:
   - run: ./scripts/check.sh --minimal
   - run: "./scripts/check.sh" # Vollcheck
@@ -96,7 +96,36 @@ for option in 'ref: master' 'path: other' 'repository: other/project'; do
 done
 sed 's/fetch-depth: 0/fetch-depth: 1/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
 expect 1 ruby scripts/ci-check.rb --template
-sed 's/git diff --check/echo/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+sed 's/ci-diff.sh/missing.sh/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
 expect 1 ruby scripts/ci-check.rb --template
 sed -i 's/check.sh --template/check.sh/' .github/workflows/ci.yml
 expect 1 ruby scripts/ci-check.rb --project
+
+for field in PR_BASE PUSH_BEFORE; do
+  sed "/$field:/d" "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+  expect 1 ruby scripts/ci-check.rb --template
+done
+check_workflow 2 1 <<'YAML'
+steps:
+  - run: |
+      ./scripts/check.sh --template
+      ./scripts/check.sh
+YAML
+
+git init -q -b fixture
+git config core.hooksPath /dev/null
+git config user.name Fixture
+git config user.email test@example.invalid
+git config commit.gpgsign false
+git add README.md
+git commit -qm Basis
+base=$(git rev-parse HEAD)
+printf 'Fehler  \n' >> README.md
+git commit -qam Fehler
+diff_script="$root/scripts/ci-diff.sh"
+GITHUB_EVENT_NAME=pull_request PR_BASE="$base" PUSH_BEFORE=$(git rev-parse HEAD) expect 2 bash "$diff_script"
+GITHUB_EVENT_NAME=push PUSH_BEFORE="$base" expect 2 bash "$diff_script"
+GITHUB_EVENT_NAME=push PUSH_BEFORE=$(printf '%040d' 0) expect 2 bash "$diff_script"
+GITHUB_EVENT_NAME=push PUSH_BEFORE=$(git rev-parse HEAD) expect 0 bash "$diff_script"
+sed 's/ci-scanner.sh/skip.sh/' "$root/.github/workflows/ci.yml" > .github/workflows/ci.yml
+expect 1 ruby scripts/ci-check.rb --template

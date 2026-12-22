@@ -93,19 +93,15 @@ if git remote get-url origin 2>/dev/null | grep -Eiq "[:/]thomastuul/CodexVorlag
   echo "[Hinweis] origin verweist auf die Originalvorlage. Ziel vor Veröffentlichung prüfen."
 fi
 
-if [[ -e .template-state ]]; then
-  if [[ -f scripts/project-check.sh || -f .local-only || -f docs/PRUEFNACHWEIS.md ]] ||
-     document_ready docs/ARCHITECTURE.md || document_ready docs/PROJECT_PLAN.md || readme_ready; then
-    echo "Projektstatus: In Vorbereitung"
-  else
+case $(project_state "$open_items") in
+  invalid) echo "Projektstatus: Ungültig (lokaler Marker und GitHub-Workflow)" ;;
+  preparing) echo "Projektstatus: In Vorbereitung" ;;
+  template)
     echo "Projektstatus: Vorlage"
-    next="Starte das Interview aus prompts/gefuehrte-initialisierung.md."
-  fi
-elif (( open_items )); then
-  echo "Projektstatus: Unvollständig"
-else
-  echo "Projektstatus: Initialisiert (Strukturprüfung)"
-fi
+    next="Starte das Interview aus prompts/gefuehrte-initialisierung.md." ;;
+  incomplete) echo "Projektstatus: Unvollständig" ;;
+  initialized) echo "Projektstatus: Initialisiert (Strukturprüfung)" ;;
+esac
 
 if [[ "$open_items" -eq 0 ]]; then
   echo "Initialisierung wirkt vollständig. Führe jetzt ./scripts/check.sh aus."
