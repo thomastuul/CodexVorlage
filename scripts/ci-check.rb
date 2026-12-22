@@ -39,21 +39,39 @@ begin
     abort message if template
     warn "WARNUNG: #{message}"
   end
+  if template
+    scanner = workflow.fetch("jobs").fetch("scanner")
+    scan_steps = scanner.fetch("steps")
+    abort "Scanner-Abnahme fehlt" unless mandatory?(scanner) && scanner["runs-on"] == "ubuntu-latest" &&
+      !scanner.key?("permissions") && scan_steps.size == 2 && scan_steps.all? { |s| mandatory?(s) } &&
+      scan_steps.first["uses"] == checkout.first["uses"] &&
+      scan_steps.first["with"] == {"persist-credentials" => false} &&
+      scan_steps.last["run"] == "bash scripts/ci-scanner.sh" &&
+      !scan_steps.last.key?("shell") && !scanner.key?("defaults")
+  end
   remaining = steps.drop(steps.index(checkout.first) + 1)
   diff = remaining.index do |step|
     mandatory?(step) && [nil, "bash"].include?(step["shell"]) &&
-      !step.key?("working-directory") && step.dig("env", "BASE").to_s.include?("github.event.before") &&
-      step["run"].to_s.strip.lines.last.to_s.strip == 'git diff --check "$BASE" HEAD'
+      !step.key?("working-directory") && step.dig("env", "PR_BASE") == '${{ github.event.pull_request.base.sha }}' &&
+      step.dig("env", "PUSH_BEFORE") == '${{ github.event.before }}' &&
+      step["run"].to_s.strip == "bash scripts/ci-diff.sh"
   end
   abort "Änderungsprüfung nach Checkout fehlt" unless diff
   remaining = remaining.drop(diff + 1)
+  allowed = [expected, "./scripts/check.sh --structure-only", "./scripts/check.sh --secrets"]
+  allowed << "./scripts/check.sh --minimal" if template
+  steps.each do |step|
+    step["run"].to_s.each_line do |line|
+      command = line.sub(/\s+#.*/, "").strip
+      next unless command.match?(%r{\A\./scripts/check\.sh(?:\s|$)})
+      abort "Prüfmodus passt nicht zum Projektzustand" unless allowed.include?(command)
+    end
+  end
   valid = remaining.any? do |step|
     next false unless mandatory?(step) && step["run"].is_a?(String)
     next false unless [nil, "bash"].include?(step["shell"]) && !step.key?("working-directory")
     lines = step["run"].lines.map { |line| line.sub(/\s+#.*/, "").strip }.reject(&:empty?)
-    lines.include?(expected) && lines.all? { |line|
-      line.match?(/\A\.\/scripts\/check\.sh(?: --(?:template|minimal|structure-only))?\z/)
-    }
+    lines.include?(expected) && (lines - allowed).empty?
   end
   abort "Pflichtschritt fehlt: #{expected}" unless valid
 rescue StandardError => error

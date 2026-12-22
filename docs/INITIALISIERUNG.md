@@ -29,7 +29,8 @@ Dokumenten, Projektcheck oder lokalem Marker.
    Behalte die Ereignisse push und pull_request und den verpflichtenden
    Job verify. Behalte genau einen Checkout mit vollständiger Historie
    (fetch-depth 0) vor der Prüfung. Lasse ref, repository, path und
-   sparse-checkout ungesetzt. Erhalte die Git-Diff-Prüfung mit BASE zwischen
+   sparse-checkout ungesetzt. Behalte den Aufruf von `bash scripts/ci-diff.sh`
+   mit PR_BASE und PUSH_BEFORE zwischen
    Checkout und Verify. Ersetze den Verify-Befehl durch
    `./scripts/check.sh` in einem eigenen unbedingten run-Schritt ohne
    Fehlertoleranz. Verwende ungefilterte Ereignisse, keine run-Defaults
@@ -47,7 +48,7 @@ Dokumenten, Projektcheck oder lokalem Marker.
    Bei ausbleibendem Fehler stoppe mit Marker und korrigiere den Test.
    Erstelle erst nach erfolgreicher Gegenprobe `docs/PRUEFNACHWEIS.md`.
    Beschreibe je Zeile den tatsächlichen Aufruf, Fall und Rückgabecode.
-   Ersetze 1 durch den tatsächlichen Fehlercode.
+   Ersetze 1 durch den tatsächlichen Fehlercode von 1 bis 255.
    Die automatische Kontrolle prüft die Form, nicht die Wahrheit der Angaben.
 
    ```text
@@ -70,5 +71,6 @@ Entferne den Marker erst nach erfolgreicher Gegenprobe und Freigabe.
 Führe `./scripts/doctor.sh` und `./scripts/check.sh` erneut aus.
 Nur bei Erfolg beider Befehle ist die Einrichtung abgeschlossen.
 Ohne Marker und mit offenen Punkten lautet der Status „Unvollständig“.
+Ein lokaler Marker mit aktiven Workflows ergibt „Ungültig“.
 Bei Fehlern berichte den konkreten Hinderungsgrund und setze die
 Einrichtung fort. Ein fehlender Marker allein belegt keinen Erfolg.

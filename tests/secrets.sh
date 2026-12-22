@@ -1,7 +1,11 @@
 #!/usr/bin/env bash
 # shellcheck source=tests/helpers.sh
 source "$(dirname "$0")/helpers.sh"
-command -v gitleaks >/dev/null || { echo "Optionaler Gitleaks-Test entfällt."; exit 0; }
+if ! command -v gitleaks >/dev/null; then
+  if [[ ${REQUIRE_GITLEAKS:-0} == 1 ]]; then echo "Gitleaks fehlt." >&2; exit 1; fi
+  echo "Optionaler Gitleaks-Test entfällt."
+  exit 0
+fi
 git init -q -b fixture
 git config core.hooksPath /dev/null
 git config user.name Test

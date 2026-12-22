@@ -13,18 +13,16 @@ document_ready() {
 
 project_ready() {
   local script=scripts/project-check.sh
-  local inert='^[[:space:]]*(#.*|(set([[:space:]][^;&|]*)?|echo([[:space:]][^;&|]*)?|true|:|exit([[:space:]]+0)?)[[:space:]]*(#.*)?)?[[:space:]]*$'
+  local inert='^[[:space:]]*(#.*|(set([[:space:]][^;&|]*)?|(echo|printf)([[:space:]][^;&|]*)?|true|:|exit([[:space:]]+0)?)[[:space:]]*(#.*)?)?[[:space:]]*$'
   [[ -x "$script" ]] && has_content "$script" && bash -n "$script" &&
+    ! grep -Eq '^[[:space:]]*set[[:space:]]+([+][a-zA-Z]*e|[+]o[[:space:]]+(errexit|pipefail))([[:space:];]|$)' "$script" &&
     grep -Ev "$inert" "$script" | grep '[^[:space:]]' >/dev/null &&
     ! grep -Fq 'Keine projektspezifische Prüfung konfiguriert.' "$script"
 }
 
 workflow_ready() {
   if [[ -f .local-only && $1 == --project ]]; then
-    local workflow
-    for workflow in .github/workflows/{*,.*}.{yml,yaml}; do
-      [[ ! -f "$workflow" ]] || { echo "Aktiver Workflow: $workflow" >&2; return 1; }
-    done
+    [[ $(project_state 0) != invalid ]] || { echo "Lokaler Marker und Workflow widersprechen sich." >&2; return 1; }
     return 0
   fi
   command -v ruby >/dev/null || { echo "Ruby mit YAML fehlt." >&2; return 1; }
@@ -49,18 +47,49 @@ readme_ready() {
 }
 
 evidence_ready() {
-  local file=docs/PRUEFNACHWEIS.md
-  local line positive=0 negative=0 fingerprint=0 sum
-  document_ready "$file" && [[ -f scripts/project-check.sh ]] || return 1
+  local file=docs/PRUEFNACHWEIS.md line sum number=0 positive=0 negative=0 fingerprint=0
+  [[ -f "$file" && -r "$file" && -f scripts/project-check.sh ]] || return 1
   sum=$(cksum < scripts/project-check.sh) || return 1
   while IFS= read -r line || [[ -n "$line" ]]; do
+    ((++number))
+    line="${line#"${line%%[![:space:]]*}"}"
+    line="${line%"${line##*[![:space:]]}"}"
     case "$line" in
-      Positiv:*) [[ $line =~ ^Positiv:\ +[^[:space:]].*\ Code\ 0$ ]] || return 1; ((++positive)) ;;
-      Negativ:*) [[ $line =~ ^Negativ:\ +[^[:space:]].*\ Code\ [1-9][0-9]*$ ]] || return 1; ((++negative)) ;;
-      Prüfsumme:*) [[ "$line" == "Prüfsumme: $sum" ]] || return 1; ((++fingerprint)) ;;
+      *'[…]'*) ;;
+      Positiv:*)
+        if (( ++positive == 1 )) && [[ $line =~ ^Positiv:\ +[^[:space:]].*\ Code\ 0$ ]]; then continue; fi ;;
+      Negativ:*)
+        if (( ++negative == 1 )) && [[ $line =~ ^Negativ:\ +[^[:space:]].*\ Code\ ([1-9][0-9]{0,2})$ ]] &&
+          (( BASH_REMATCH[1] <= 255 )); then continue; fi ;;
+      Prüfsumme:*)
+        if (( ++fingerprint == 1 )) && [[ "$line" == "Prüfsumme: $sum" ]]; then continue; fi ;;
+      *) continue ;;
     esac
+    echo "$file:$number – Eintrag ungültig, doppelt oder veraltet." >&2
+    return 1
   done < "$file"
   (( positive == 1 && negative == 1 && fingerprint == 1 ))
+}
+
+project_state() {
+  local workflow
+  if [[ -e .local-only ]]; then
+    for workflow in .github/workflows/{*,.*}.{yml,yaml}; do
+      if [[ -f "$workflow" ]]; then echo invalid; return; fi
+    done
+  fi
+  if [[ -e .template-state ]]; then
+    if [[ -e .local-only || -f scripts/project-check.sh || -f docs/PRUEFNACHWEIS.md ]] ||
+       document_ready docs/ARCHITECTURE.md || document_ready docs/PROJECT_PLAN.md || readme_ready; then
+      echo preparing
+    else
+      echo template
+    fi
+  elif (( $1 )); then
+    echo incomplete
+  else
+    echo initialized
+  fi
 }
 
 requirements() {

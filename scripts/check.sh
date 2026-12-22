@@ -23,6 +23,11 @@ HELP
   exit 0
 fi
 structure_ready
+state=$(project_state 0)
+if [[ $state == invalid && ${1:-} != --secrets ]]; then
+  echo "Lokaler Marker und GitHub-Workflow widersprechen sich." >&2
+  exit 2
+fi
 
 if [[ ${1:-} != --secrets ]] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   git diff --check
@@ -43,7 +48,7 @@ case "${1:-}" in
       fi
     done
     if [[ "$1" == --minimal ]]; then
-      if [[ ! -f .template-state ]]; then
+      if [[ $state != template && $state != preparing ]]; then
         echo "Projekt bereits ohne Vorlagenmarker. Nutze ./scripts/check.sh." >&2
         exit 2
       fi
@@ -65,7 +70,7 @@ case "${1:-}" in
     ;;
 esac
 
-if [[ -e ".template-state" ]]; then
+if [[ $state == template || $state == preparing ]]; then
   echo "Die Projektvorlage wurde noch nicht initialisiert." >&2
   echo "Arbeite die Initialisierungscheckliste in README.md ab." >&2
   exit 2
