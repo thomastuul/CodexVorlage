@@ -1,5 +1,7 @@
 # KI-Projektvorlage
 
+[Project website and live demo](https://thomastuul.github.io/KI-Projektvorlage/?lang=en)
+
 [Beginner walkthrough in German](../EINSTEIGER.md) · [Deutsch](../README.md) ·
 [Examples](examples/README.md) · [Guide](README.md)
 
