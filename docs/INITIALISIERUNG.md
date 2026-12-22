@@ -1,5 +1,7 @@
 # Vom Muster zum eigenen Projekt
 
+![Von der Vorlage über die Diagnose zum geprüften Projekt](assets/initialisierung.svg)
+
 ## 1. Vorlage
 
 Arbeite in einer eigenen Kopie. Prüfe Arbeitsbaum, Branch und Ziel von
@@ -18,6 +20,8 @@ Erfolgskriterien. Bestätige den Umfang vor der Umsetzung. Solange eine
 Entscheidung echte Tests verhindert, behalte `.template-state` und beschreibe
 den nächsten Schritt. Die Diagnose erkennt die Vorbereitung unter anderem an ausgefüllten
 Dokumenten, Projektcheck oder lokalem Marker.
+
+![Lokale Prüfungen und GitHub Actions im Vergleich](assets/betriebsart.svg)
 
 1. Passe README, Badges, Links, Projektregeln und Pfade an. Erhalte
    Herkunft und Lizenzhinweise. Ersetze beide Dokumentvorlagen in `docs/`

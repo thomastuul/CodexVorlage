@@ -25,7 +25,13 @@ docs/PRUEFUNGEN.md
 docs/README.md
 docs/RELEASE.md
 docs/assets/ablauf.svg
+docs/assets/assistenten.svg
+docs/assets/betriebsart.svg
+docs/assets/einstieg.svg
+docs/assets/initialisierung.svg
 docs/assets/logo.svg
+docs/assets/projektbestandteile.svg
+docs/assets/pruefungen.svg
 docs/assets/social.svg
 docs/decisions/README.md
 docs/examples/PROJECT_PLAN.example.md

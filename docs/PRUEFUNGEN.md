@@ -24,6 +24,10 @@ Details zur Betriebsart nutze `./scripts/doctor.sh --verbose`.
 
 Starte die Befehle im Hauptverzeichnis deiner Kopie.
 
+Die Grafik kürzt die Befehle um den Pfad `./scripts/` ab.
+
+![Passender Befehl für jedes Prüfziel](assets/pruefungen.svg)
+
 - `./scripts/check.sh --minimal` prüft die Grundstruktur, den Git-Diff im
   Arbeitsbaum und die Bash-Syntax der Prüfskripte und von `examples/*.sh`.
 - `./scripts/check.sh --template` prüft die Vorlage samt CI-Konfiguration.

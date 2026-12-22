@@ -10,6 +10,8 @@ die Platzhalter `[…]`. Für einen ersten Versuch reicht der
 und den Einstieg mit Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor,
 OpenCode oder einem lokalen Modell.
 
+![Minimal-Modus, Interview oder Projektauftrag wählen](docs/assets/einstieg.svg)
+
 ## Geführter Einstieg
 
 Dieser Weg eignet sich, wenn Projektumfang oder technische Entscheidungen noch
