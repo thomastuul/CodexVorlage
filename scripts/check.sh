@@ -11,10 +11,10 @@ if (( $# > 1 )); then echo "Nur eine Option erlaubt." >&2; exit 2; fi
 if [[ ${1:-} == --help ]]; then
   cat <<'HELP'
 ./scripts/check.sh [Option]
-Ohne Option das initialisierte Projekt prüfen.
+Ohne Option das eingerichtete Projekt prüfen.
 --minimal         Struktur und Beispiele vor der Einrichtung
 --structure-only  Grundstruktur und Skriptsyntax
---template        Vorlage mit Regressionstests
+--template        Vorlage prüfen und auf bereits behobene Fehler testen
 --secrets         Lokale Historie und Dateien mit Gitleaks
 --help            Diese Übersicht
 Erfolg 0. Bei Fehlern gilt der Status des fehlgeschlagenen Befehls.
@@ -25,7 +25,7 @@ fi
 structure_ready
 state=$(project_state 0)
 if [[ $state == invalid && ${1:-} != --secrets ]]; then
-  echo "Lokaler Marker und GitHub-Workflow widersprechen sich." >&2
+  echo ".local-only und GitHub-Workflow widersprechen sich." >&2
   exit 2
 fi
 
@@ -49,7 +49,7 @@ case "${1:-}" in
     done
     if [[ "$1" == --minimal ]]; then
       if [[ $state != template && $state != preparing ]]; then
-        echo "Projekt bereits ohne Vorlagenmarker. Nutze ./scripts/check.sh." >&2
+        echo ".template-state fehlt bereits. Nutze ./scripts/check.sh." >&2
         exit 2
       fi
       for example in examples/*.sh; do
@@ -71,8 +71,8 @@ case "${1:-}" in
 esac
 
 if [[ $state == template || $state == preparing ]]; then
-  echo "Die Projektvorlage wurde noch nicht initialisiert." >&2
-  echo "Arbeite die Initialisierungscheckliste in README.md ab." >&2
+  echo "Das Projekt ist noch nicht fertig eingerichtet." >&2
+  echo "Arbeite die Checkliste zur Projekteinrichtung in README.md ab." >&2
   exit 2
 fi
 
@@ -93,6 +93,6 @@ if ! project_ready; then
   exit 2
 fi
 
-readme_ready || { echo "Vorlagen-Badges ersetzen." >&2; exit 2; }
-evidence_ready || { echo "Gegenprobe in docs/PRUEFNACHWEIS.md dokumentieren." >&2; exit 2; }
+readme_ready || { echo "Statusanzeigen der Vorlage ersetzen." >&2; exit 2; }
+evidence_ready || { echo "Normalfall und absichtlich fehlerhaften Fall in docs/PRUEFNACHWEIS.md dokumentieren." >&2; exit 2; }
 bash -e -o pipefail ./scripts/project-check.sh

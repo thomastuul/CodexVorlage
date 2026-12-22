@@ -22,7 +22,7 @@ project_ready() {
 
 workflow_ready() {
   if [[ -f .local-only && $1 == --project ]]; then
-    [[ $(project_state 0) != invalid ]] || { echo "Lokaler Marker und Workflow widersprechen sich." >&2; return 1; }
+    [[ $(project_state 0) != invalid ]] || { echo ".local-only und Workflow widersprechen sich." >&2; return 1; }
     return 0
   fi
   command -v ruby >/dev/null || { echo "Ruby mit YAML fehlt." >&2; return 1; }

@@ -12,7 +12,7 @@ case "${1:-}" in
 ./scripts/doctor.sh [Option]
 Ohne Option Einrichtung prüfen, ohne Projektcode auszuführen.
 --requirements  Verfügbare Werkzeuge prüfen
---verbose       Technische Details zur Betriebsart anzeigen
+--verbose       Technische Details zur gewählten Arbeitsweise anzeigen
 --help          Diese Übersicht
 0 vollständig, 1 offene Punkte, 2 ungültige Verwendung.
 HELP
@@ -66,12 +66,12 @@ elif [[ -f .local-only ]]; then
 elif [[ ! -f ".github/workflows/ci.yml" ]]; then
   report_open ".github/workflows/ci.yml fehlt."
 elif [[ -e .template-state ]] && workflow_ready --template >/dev/null 2>&1; then
-  report_done "Vorlagenworkflow eingerichtet."
-  report_open "Betriebsart wählen und Projektprüfung einrichten."
+  report_done "Automatische Prüfungen der Vorlage eingerichtet."
+  report_open "Lokale Prüfungen oder GitHub wählen und Projektprüfung einrichten."
 elif diagnose_workflow --project; then
   report_done "CI enthält den vorgesehenen Prüfschritt."
 else
-  report_open "Betriebsart wählen und Workflowprofil prüfen."
+  report_open "Lokale Prüfungen oder GitHub wählen und Einstellungen für automatische Prüfungen prüfen."
 fi
 
 project_check="scripts/project-check.sh"
@@ -87,14 +87,14 @@ fi
 
 evidence_ready || report_open "Aktuelle Prüfsumme, Positiv- und Negativtest in docs/PRUEFNACHWEIS.md belegen."
 if [[ -f README.md ]] && ! readme_ready; then
-  report_open "README-Badges auf das Zielprojekt umstellen oder weglassen."
+  report_open "README-Statusanzeigen auf das Zielprojekt umstellen oder weglassen."
 fi
 if git remote get-url origin 2>/dev/null | grep -Eiq "[:/]thomastuul/(KI-Projektvorlage|CodexVorlage)(\.git)?$"; then
   echo "[Hinweis] origin verweist auf die Originalvorlage. Ziel vor Veröffentlichung prüfen."
 fi
 
 case $(project_state "$open_items") in
-  invalid) echo "Projektstatus: Ungültig (lokaler Marker und GitHub-Workflow)" ;;
+  invalid) echo "Projektstatus: Ungültig (.local-only und GitHub-Workflow)" ;;
   preparing) echo "Projektstatus: In Vorbereitung" ;;
   template)
     echo "Projektstatus: Vorlage"
@@ -104,11 +104,11 @@ case $(project_state "$open_items") in
 esac
 
 if [[ "$open_items" -eq 0 ]]; then
-  echo "Initialisierung wirkt vollständig. Führe jetzt ./scripts/check.sh aus."
+  echo "Das Projekt scheint vollständig eingerichtet. Führe jetzt ./scripts/check.sh aus."
   exit 0
 fi
 
-echo "Nächster Schritt: ${next:-Nach bestätigter Gegenprobe Vorlagenmarker entfernen.}"
+echo "Nächster Schritt: ${next:-Nach Prüfung beider Testfälle und Freigabe .template-state entfernen.}"
 echo "Anleitung: docs/INITIALISIERUNG.md und prompts/initialisierung.md"
-echo "$open_items Initialisierungsschritt(e) offen. Dieses Skript hat keine Dateien geändert."
+echo "Noch offen sind $open_items Schritte zur Einrichtung. Dieses Skript hat keine Dateien geändert."
 exit 1

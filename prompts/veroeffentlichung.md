@@ -1,6 +1,7 @@
 # Veröffentlichung
 
 ```text
-Prüfe mit git-abschluss Ziel, Änderungssatz, Tests, Freigaben und Rückweg.
-Entwirf Versionshinweise. Keine Veröffentlichung oder Git-Schreibaktionen.
+Prüfe mit git-abschluss Ziel, geplante Änderungen, Tests, Freigaben und die
+Möglichkeit, Änderungen rückgängig zu machen.
+Entwirf Versionshinweise. Veröffentliche nichts und ändere nichts in Git.
 ```

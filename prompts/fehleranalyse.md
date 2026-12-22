@@ -5,10 +5,11 @@ Beobachtetes Problem: […]
 Erwarteter Nutzerablauf: […]
 Kleinster bekannter Auslöser: […]
 Anonymisierte Ausgabe, bereinigte Logs oder Fehlermeldung: […]
-Laufzeit und Umgebung: […]
+Ausführungsumgebung und Betriebssystem: […]
 Betroffener Bereich: […]
 Bereits geprüfte Erklärungen: […]
 
-Untersuche den Fall rein lesend. Trenne Beobachtung, Gegenprobe und Vermutung.
-Beschreibe Ursache, Regressionstest und Korrekturvorschlag. Ändere nichts.
+Untersuche den Fall rein lesend. Trenne Beobachtung, Überprüfung der
+vermuteten Ursache und Vermutung. Beschreibe Ursache, Korrekturvorschlag und
+einen Test, der ein erneutes Auftreten des Fehlers erkennt. Ändere nichts.
 ```

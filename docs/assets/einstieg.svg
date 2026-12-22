@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 444.05199999999996 313.1" width="444.05199999999996" height="313.1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 537.3539999999999 457.1" width="537.3539999999999" height="457.1">
 <title>Welcher Einstieg passt zu mir?</title>
 <metadata>Beautiful Mermaid 1.1.3 · GitHub Light / Dark
 <![CDATA[flowchart TD
     A["Nur ausprobieren?"] -->|Ja| B["Minimal-Modus"]
-    A -->|Nein| C["Technik und Umfang<br/>schon klar?"]
+    A -->|Nein| C["Technologien und Umfang<br/>schon klar?"]
     C -->|Nein| D["Geführtes Interview"]
     C -->|Ja| E["Projektauftrag<br/>C++, Java, Web oder Video"]]]></metadata>
 <style>
@@ -36,46 +36,46 @@
     <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
   </marker>
 </defs>
-<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="130.83708333333334,48.900000000000006 130.83708333333334,79.80000000000004 77.06450000000001,79.80000000000004 77.06450000000001,129.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="182.61141666666668,48.900000000000006 182.61141666666668,62.900000000000006 236.38400000000001,62.900000000000006 236.38400000000001,129.65" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="209.63233333333335,183.45 209.63233333333335,189.00000000000006 140.60750000000002,189.00000000000006 140.60750000000002,247.30000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="263.1356666666667,183.45 263.1356666666667,189 332.1605,189 332.1605,247.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="173.98808333333335,76.9 173.98808333333335,129.80000000000007 105.06450000000001,129.80000000000007 105.06450000000001,201.65000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="A" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="225.7624166666667,76.9 225.7624166666667,112.9 294.68600000000004,112.9 294.68600000000004,201.65000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Nein" points="262.50033333333334,255.45000000000005 262.50033333333334,283.00000000000006 191.90950000000004,283.00000000000006 191.90950000000004,363.30000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
+<polyline class="edge" data-from="C" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="Ja" points="326.87166666666667,255.45000000000005 326.87166666666667,283 397.4625,283 397.4625,363.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
 <g class="edge-label" data-from="A" data-to="B" data-label="Ja">
-  <rect x="61.56450000000002" y="86.80000000000004" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="76.92350000000002" y="101.95000000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
+  <rect x="89.56450000000001" y="136.80000000000007" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="104.92350000000002" y="151.95000000000007" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
 </g>
 <g class="edge-label" data-from="A" data-to="C" data-label="Nein">
-  <rect x="216.38400000000001" y="69.9" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="235.901" y="85.05000000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
+  <rect x="274.68600000000004" y="119.9" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="294.20300000000003" y="135.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
 </g>
 <g class="edge-label" data-from="C" data-to="D" data-label="Nein">
-  <rect x="120.60750000000002" y="196.00000000000006" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="140.1245" y="211.15000000000006" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
+  <rect x="171.90950000000004" y="290.00000000000006" width="39.034000000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="191.42650000000003" y="305.15000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Nein</text>
 </g>
 <g class="edge-label" data-from="C" data-to="E" data-label="Ja">
-  <rect x="316.6605" y="196" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="332.0195" y="211.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
+  <rect x="381.9625" y="290" width="30.718000000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
+  <text x="397.32149999999996" y="305.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">Ja</text>
 </g>
 <g class="node" data-id="A" data-label="Nur ausprobieren?" data-shape="rectangle">
-  <rect x="79.06275000000002" y="12" width="155.32299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="156.72425" y="30.450000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Nur ausprobieren?</text>
+  <rect x="122.21375000000003" y="40" width="155.32299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="199.87525000000002" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Nur ausprobieren?</text>
 </g>
 <g class="node" data-id="B" data-label="Minimal-Modus" data-shape="rectangle">
-  <rect x="12" y="129.65" width="130.12900000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="77.06450000000001" y="148.10000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Minimal-Modus</text>
+  <rect x="40" y="201.65000000000003" width="130.12900000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="105.06450000000001" y="220.10000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Minimal-Modus</text>
 </g>
-<g class="node" data-id="C" data-label="Technik und Umfang
+<g class="node" data-id="C" data-label="Technologien und Umfang
 schon klar?" data-shape="rectangle">
-  <rect x="156.12900000000002" y="129.65" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="236.38400000000001" y="156.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="236.38400000000001" dy="-3.9000000000000012">Technik und Umfang</tspan><tspan x="236.38400000000001" dy="16.900000000000002">schon klar?</tspan></text>
+  <rect x="198.12900000000002" y="201.65000000000003" width="193.114" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="294.68600000000004" y="228.55000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="294.68600000000004" dy="-3.9000000000000012">Technologien und Umfang</tspan><tspan x="294.68600000000004" dy="16.900000000000002">schon klar?</tspan></text>
 </g>
 <g class="node" data-id="D" data-label="Geführtes Interview" data-shape="rectangle">
-  <rect x="62.946000000000026" y="247.30000000000007" width="155.32299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="140.60750000000002" y="265.75000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Geführtes Interview</text>
+  <rect x="114.24800000000003" y="363.30000000000007" width="155.32299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="191.90950000000004" y="381.75000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Geführtes Interview</text>
 </g>
 <g class="node" data-id="E" data-label="Projektauftrag
 C++, Java, Web oder Video" data-shape="rectangle">
-  <rect x="232.269" y="247.3" width="199.783" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="332.1605" y="274.2" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="332.1605" dy="-3.9000000000000012">Projektauftrag</tspan><tspan x="332.1605" dy="16.900000000000002">C++, Java, Web oder Video</tspan></text>
+  <rect x="297.571" y="363.3" width="199.783" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
+  <text x="397.46250000000003" y="390.2" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="397.46250000000003" dy="-3.9000000000000012">Projektauftrag</tspan><tspan x="397.46250000000003" dy="16.900000000000002">C++, Java, Web oder Video</tspan></text>
 </g>
 </svg>

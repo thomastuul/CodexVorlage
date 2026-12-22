@@ -1,6 +1,9 @@
 ---
 name: fehleranalyse
-description: Untersucht reproduzierbare Fehlfunktionen, grenzt Ursachen mit Gegenproben ein und beschreibt einen Regressionstest. Verwenden, wenn ein konkretes Istproblem lesend diagnostiziert werden soll.
+description:
+  Untersucht reproduzierbare Fehlfunktionen, grenzt Ursachen mit gezielten Tests
+  ein und beschreibt einen Test, der ein erneutes Auftreten des Fehlers erkennt.
+  Verwenden, wenn ein konkretes Istproblem lesend diagnostiziert werden soll.
 ---
 
 # Fehleranalyse
@@ -17,7 +20,7 @@ Sollverhalten und kleinster bekannter Auslöser.
 
 ## Eingangslage
 
-- beobachtbare Fehlfunktion und erwarteter Nutzervertrag
+- beobachtbare Fehlfunktion und erwartetes Verhalten
 - kleinster bekannter Auslöser samt Umgebung
 - verfügbare Logs, Ausgaben und Eingaben
 - betroffener Änderungsbereich, soweit bekannt
@@ -27,11 +30,12 @@ ohne die Antwort keine sichere oder realistische Untersuchung möglich ist.
 
 ## Untersuchung
 
-1. Projektregeln, betroffene Verträge und vorhandene Prüfungen erfassen.
+1. Projektregeln, zugesichertes Verhalten und vorhandene Prüfungen erfassen.
 2. Einen kleinen Fall herstellen, der die Fehlfunktion zuverlässig zeigt.
 3. Beobachtung, mögliche Erklärung und Gegenbeleg in getrennten Notizen führen.
-4. Jede Erklärung mit genau einer geeigneten Gegenprobe eingrenzen.
-5. Beschreibe einen Regressionstest, die kleinste Korrektur und Restrisiken.
+4. Jede vermutete Ursache mit genau einem geeigneten Test überprüfen.
+5. Beschreibe die kleinste Korrektur, verbleibende Risiken und einen Test, der
+   ein erneutes Auftreten des Fehlers erkennt.
 6. Ändere keine Dateien oder Dienste. Für die Umsetzung ist ein separater
    Auftrag erforderlich.
 

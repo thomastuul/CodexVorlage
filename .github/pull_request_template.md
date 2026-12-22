@@ -4,17 +4,17 @@
 
 […]
 
-## Umfang und Nicht-Ziele
+## Was gehört zum Auftrag und was bleibt ausgeschlossen?
 
 […]
 
 ## Testnachweis
 
 ```text
-# Bei Pflege der noch nicht initialisierten Vorlage:
+# Bei Pflege der noch nicht eingerichteten Vorlage:
 ./scripts/check.sh --template
 
-# Im initialisierten Projekt:
+# Im eingerichteten Projekt:
 ./scripts/check.sh
 
 # Alternativ bei reinen Dokumentationsänderungen:
@@ -29,7 +29,7 @@
 ## Checkliste
 
 - [ ] Diff selbst gelesen
-- [ ] Akzeptanzkriterien erfüllt
+- [ ] Kriterien für die erfolgreiche Umsetzung erfüllt
 - [ ] Tests für Normal-, Rand- und Fehlerfälle geprüft
 - [ ] Dokumentation entspricht dem tatsächlichen Verhalten
 - [ ] Keine Secrets oder privaten Daten enthalten

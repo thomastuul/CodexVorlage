@@ -4,14 +4,16 @@
 Gewünschte Veränderung im Nutzerablauf: […]
 Heutiger Zustand: […]
 Betroffene Rollen: […]
-Beobachtbarer Erfolgsnachweis: […]
-Unveränderliche Leitplanken: […]
+Woran erkennst du den Erfolg? […]
+Was darf sich nicht ändern? […]
 Bekannter technischer Kontext: […]
-Prüfweg: ./scripts/check.sh
+So wird die Änderung geprüft: ./scripts/check.sh
 
-Untersuche zuerst den bestehenden Ablauf und schlage den kleinsten eigenständig
-nutzbaren Lieferabschnitt vor. Ordne jeder geplanten Änderung einen sichtbaren
-Nachweis zu. Wenn eine offene Annahme Umfang oder Vertrag wesentlich verändert,
-halte vor der Umsetzung an; andernfalls bearbeite nur den festgelegten Abschnitt.
-Berichte abschließend geänderte Verträge, Prüfergebnisse und offene Folgen.
+Untersuche zuerst, wie die Funktion bisher arbeitet. Schlage anschließend die
+kleinste Erweiterung vor, die bereits für sich genommen einen praktischen
+Nutzen bietet. Ordne jeder geplanten Änderung einen sichtbaren Nachweis zu.
+Wenn eine ungeklärte Annahme den Umfang oder das zugesicherte Verhalten
+wesentlich verändert, halte vor der Umsetzung an. Andernfalls bearbeite nur
+den festgelegten Abschnitt. Berichte abschließend Änderungen am zugesicherten
+Verhalten, Prüfergebnisse und offene Folgen.
 ```

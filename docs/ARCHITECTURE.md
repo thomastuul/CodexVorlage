@@ -4,25 +4,29 @@
 
 - Nutzer und wichtigste Anwendungsfälle: […]
 - Ein- und Ausgaben: […]
-- externe Systeme und Vertrauensgrenzen: […]
+- externe Systeme und Übergänge zwischen Bereichen mit unterschiedlichen
+  Sicherheitsanforderungen: […]
 
 ## Komponenten
 
-| Komponente | Verantwortung | Öffentlicher Vertrag |
-| --- | --- | --- |
-| […] | […] | […] |
+Beschreibe für jede öffentliche Schnittstelle, worauf sich andere Programme
+verlassen können.
+
+| Komponente | Verantwortung | Zugesichertes Verhalten nach außen |
+| ---------- | ------------- | ---------------------------------- |
+| […]        | […]           | […]                                |
 
 ## Daten und Zustände
 
 - dauerhaft gespeicherte Daten: […]
 - sensible oder personenbezogene Daten: […]
-- wichtige Zustandsübergänge und Invarianten: […]
+- Wie ändern sich die Daten und welche Regeln müssen immer gelten? […]
 
 ## Entscheidungen und Grenzen
 
-- gewählte Sprache, Laufzeit und Buildsystem: […]
+- gewählte Sprache, Ausführungsumgebung und Buildsystem: […]
 - bewusst eingegangene Abhängigkeiten: […]
-- Nicht-Ziele und bekannte Grenzen: […]
+- Ausgeschlossene Funktionen und bekannte Grenzen: […]
 
 Dokumentiere nur die tatsächlich implementierte Architektur. Größere
 Entscheidungen erhalten bei Bedarf ein separates Entscheidungsprotokoll unter
