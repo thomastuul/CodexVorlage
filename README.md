@@ -2,6 +2,8 @@
 
 **Von der ersten Idee zum geprüften Softwareprojekt.**
 
+[Projektwebseite mit Live-Demo](https://thomastuul.github.io/KI-Projektvorlage/)
+
 Dein KI-Assistent fragt nach, bevor er programmiert. Gemeinsam haltet ihr Ziele,
 Entscheidungen und Tests im Projekt fest. So kann auch ein anderer Assistent im
 nächsten Chat die Arbeit fortsetzen.
