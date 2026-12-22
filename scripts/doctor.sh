@@ -5,17 +5,9 @@ project_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$project_dir"
 
 source scripts/validation.sh
+if [[ ${1:-} == --requirements ]]; then requirements --project; exit; fi
 open_items=0
 next=""
-if [[ ! -e .template-state ]]; then
-  echo "Projektmodus"
-elif [[ -f scripts/project-check.sh || -f .local-only ]]; then
-  echo "In Vorbereitung"
-else
-  echo "Vorlagenmodus"
-fi
-echo "Verbliebene Vorlagenbestandteile und Einrichtung"
-
 report_open() {
   printf "[OFFEN] %s\n" "$1"
   if [[ -z "$next" && "$1" != .template-state* ]]; then next="$1"; fi
@@ -26,6 +18,7 @@ report_done() {
   echo "[OK] $1"
 }
 
+structure_ready || report_open "Grundstruktur wiederherstellen."
 if [[ -e ".template-state" ]]; then
   report_open ".template-state ist noch vorhanden; erst nach allen anderen Schritten entfernen."
 else
@@ -36,7 +29,7 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
   if [[ ! -f "$document" ]]; then
     report_open "$document fehlt."
   elif ! document_ready "$document"; then
-    report_open "$document ist leer, unlesbar oder enthält Platzhalter."
+    report_open "$document lesbar anlegen und Platzhalter ausfüllen (prompts/initialisierung.md, Abschnitt 3)."
   else
     report_done "$document enthält keine Vorlagenplatzhalter […]."
   fi
@@ -51,7 +44,7 @@ elif [[ ! -f ".github/workflows/ci.yml" ]]; then
 elif workflow_ready --project; then
   report_done "CI enthält den vorgesehenen Prüfschritt."
 else
-  report_open "CI auf ./scripts/check.sh ohne Modus umstellen."
+  report_open "Betriebsart wählen und Workflowprofil prüfen."
 fi
 
 project_check="scripts/project-check.sh"
@@ -65,11 +58,25 @@ else
   report_done "$project_check ist vorhanden, ausführbar und wirkt angepasst."
 fi
 
-if grep -Eq "thomastuul/CodexVorlage|type-project%20template" README.md; then
+evidence_ready || report_open "Positiv- und Negativtest in docs/PRUEFNACHWEIS.md belegen."
+if [[ -f README.md ]] && ! readme_ready; then
   report_open "README-Badges auf das Zielprojekt umstellen oder weglassen."
 fi
 if git remote get-url origin 2>/dev/null | grep -Eiq "[:/]thomastuul/CodexVorlage(\.git)?$"; then
   echo "[Hinweis] origin verweist auf die Originalvorlage. Ziel vor Veröffentlichung prüfen."
+fi
+
+if [[ -e .template-state ]]; then
+  if [[ -f scripts/project-check.sh || -f .local-only || -f docs/PRUEFNACHWEIS.md ]] ||
+     document_ready docs/ARCHITECTURE.md || document_ready docs/PROJECT_PLAN.md || readme_ready; then
+    echo "Projektstatus: In Vorbereitung"
+  else
+    echo "Projektstatus: Vorlage"
+  fi
+elif (( open_items )); then
+  echo "Projektstatus: Unvollständig"
+else
+  echo "Projektstatus: Initialisiert (Strukturprüfung)"
 fi
 
 if [[ "$open_items" -eq 0 ]]; then

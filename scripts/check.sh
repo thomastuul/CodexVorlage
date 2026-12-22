@@ -7,27 +7,27 @@ cd "$project_dir"
 # shellcheck source=scripts/validation.sh
 source scripts/validation.sh
 
-required_paths=(
-  AGENTS.md
-  README.md
-  docs
-  prompts
-  scripts
-)
+structure_ready
 
-for path in "${required_paths[@]}"; do
-  if [[ ! -e "$path" ]]; then
-    echo "Fehlender Vorlagenbestandteil: $path" >&2
-    exit 1
-  fi
-done
-
-if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+if [[ ${1:-} != --secrets ]] && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   git diff --check
   git diff --cached --check
 fi
 
 case "${1:-}" in
+  --secrets)
+    command -v gitleaks >/dev/null || { echo "Gitleaks fehlt. Keine Prüfung durchgeführt." >&2; exit 2; }
+    result=0
+    for scope in git dir; do
+      if gitleaks "$scope" --redact . >/dev/null 2>&1; then
+        echo "[OK] Gitleaks $scope"
+      else
+        echo "Gitleaks $scope: Treffer oder Prüffehler (Status $?)." >&2
+        result=1
+      fi
+    done
+    exit "$result"
+    ;;
   --template)
     exec ./scripts/template-check.sh
     ;;
@@ -55,7 +55,7 @@ case "${1:-}" in
     ;;
   *)
     echo "Unbekannte Option: $1" >&2
-    echo "Verwendung: $0 [--minimal|--template|--structure-only]" >&2
+    echo "Verwendung: $0 [--minimal|--template|--structure-only|--secrets]" >&2
     exit 2
     ;;
 esac
@@ -83,4 +83,6 @@ if ! project_ready; then
   exit 2
 fi
 
+readme_ready || { echo "Vorlagen-Badges ersetzen." >&2; exit 2; }
+evidence_ready || { echo "Gegenprobe in docs/PRUEFNACHWEIS.md dokumentieren." >&2; exit 2; }
 ./scripts/project-check.sh

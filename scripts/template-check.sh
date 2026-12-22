@@ -7,44 +7,10 @@ cd "$project_dir"
 source scripts/validation.sh
 ./scripts/check.sh --minimal
 
-template_paths=(
-  .codex/config.toml
-  .codex/skills/aenderungspruefung/SKILL.md
-  .codex/skills/fehleranalyse/SKILL.md
-  .codex/skills/testplanung/SKILL.md
-  .github/ISSUE_TEMPLATE/issue.md
-  .github/pull_request_template.md
-  .github/workflows/ci.yml
-  .template-state
-  AUTOR.md
-  docs/decisions/README.md
-  docs/examples/PROJECT_PLAN.example.md
-  ERWEITERUNGEN.md
-  examples
-  prompts/fehleranalyse.md
-  prompts/funktionsauftrag.md
-  prompts/gefuehrte-initialisierung.md
-  prompts/initialisierung.md
-  prompts/pruefung.md
-  prompts/strukturpflege.md
-  SCHNELLSTART.md
-  scripts/ci-check.rb
-  docs/ARCHITECTURE.md
-  docs/PROJECT_PLAN.md
-  scripts/doctor.sh
-  scripts/project-check.sh.example
-  src
-  tests
-)
+requirements --template
+ruby scripts/docs-check.rb
 
-for path in "${template_paths[@]}"; do
-  if [[ ! -e "$path" ]]; then
-    echo "Fehlender Vorlagenbestandteil: $path" >&2
-    exit 1
-  fi
-done
-
-for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh; do
+for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh docs/examples/minimal/*.sh; do
   if [[ ! -x "$script" ]]; then
     echo "$script ist nicht ausführbar." >&2
     exit 1
@@ -75,6 +41,8 @@ for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
 done
 workflow_ready --template
 ./docs/examples/minimal/test.sh
-bash tests/ci-check.sh
+for suite in tests/{ci-check,doctor,documentation,initialization,project-check,template-check}.sh; do
+  bash "$suite"
+done
 
 echo "Vorlagenprüfung erfolgreich."

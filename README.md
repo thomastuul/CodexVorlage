@@ -28,6 +28,19 @@ kannst du mit einem lokalen Beispiel beginnen. Projektprüfungen, die
 automatische
 Prüfung auf GitHub (CI) und die Projektdokumentation richtest du später ein.
 
+## Voraussetzungen und optionale Prüfungen
+
+Starte mit `./scripts/doctor.sh --requirements`. Bash, dirname und grep
+sind die Basis. Git und Ruby mit YAML werden für die Vorlagenpflege
+benötigt. Die Testkopien verwenden unter anderem mktemp, sed und sha256sum.
+Für GitHub bleibt Ruby erforderlich. Im lokalen Projektmodus entfällt es.
+
+Mit `./scripts/check.sh --secrets` prüft ein bereits installiertes Gitleaks
+die Git-Historie und separat das aktuelle Verzeichnis. Verwende eine Version
+mit den Unterbefehlen git und dir. Der lokale Aufruf unterdrückt Funddetails
+und installiert nichts. Status 1 bedeutet Treffer oder Prüffehler, Status 2
+ein fehlendes Werkzeug. Beachte die Ausschlüsse der Scannerkonfiguration.
+
 ## Prüfungen
 
 Starte die Befehle im Hauptverzeichnis deiner Kopie.
@@ -76,8 +89,7 @@ your-format-check-command
 
 Entferne vor dem Teilen von Logs und Prompts Schlüssel, Tokens, Passwörter,
 personenbezogene Angaben und Kundendaten. Optional kannst du vor der
-Veröffentlichung einen lokal installierten Secret-Scanner einbinden, etwa
-`gitleaks git --redact .` für die Git-Historie. Prüfe neue Dateien separat.
+Veröffentlichung den lokalen Secret-Check verwenden.
 Ein [ausführbares Beispiel](SCHNELLSTART.md#direkt-ausprobieren) zeigt den Einstieg.
 
 [AGENTS.md](AGENTS.md) enthält die dauerhaften Regeln.

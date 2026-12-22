@@ -26,9 +26,10 @@ Kläre danach, soweit für das Projekt relevant:
 - Buildsystem oder Paketmanager
 - Teststrategie und Testwerkzeuge
 - Lint- und Formatwerkzeuge
-- Betrieb lokal oder GitHub, CI-Anforderungen und unterstützte Plattformen
+- Betrieb lokal, GitHub, andere Plattform oder noch offen
+- CI-Anforderungen und unterstützte Plattformen
 - Ein- und Ausgaben sowie öffentliche Schnittstellen
-- externe Systeme und Vertrauensgrenzen
+- externe Systeme, erlaubte Netzwerkzugriffe und Vertrauensgrenzen
 - dauerhaft gespeicherte, sensible oder personenbezogene Daten
 - beobachtbare Erfolgskriterien
 
@@ -47,11 +48,7 @@ Fasse nach dem Interview zusammen:
 
 Ändere bis zu meiner ausdrücklichen Bestätigung keine Dateien. Initialisiere die
 Vorlage anschließend entsprechend der bestätigten Zusammenfassung und mit dem
-kleinsten nötigen Änderungssatz. Richte scripts/project-check.sh mit echten
-projektbezogenen Prüfungen ein. Bei offenen Pflichtentscheidungen stoppe mit
-Marker. Sonst entferne .template-state erst als letzten
-Schritt. Führe danach ./scripts/doctor.sh und ./scripts/check.sh aus und
-berichte
-geänderte Dateien, Prüfergebnisse sowie verbleibende offene Entscheidungen und
-Risiken.
+kleinsten nötigen Änderungssatz. Folge docs/INITIALISIERUNG.md einschließlich
+Gegenprobe und Freigabe. Stoppe bei offenen Pflichtentscheidungen mit Marker.
+Berichte Änderungen, Prüfergebnisse, offene Entscheidungen und Risiken.
 ```

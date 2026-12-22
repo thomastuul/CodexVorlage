@@ -20,7 +20,8 @@ Sprache/Laufzeit: […]
 Buildsystem oder Paketmanager: […]
 Testframework: […]
 Lint- und Formatwerkzeuge: […]
-Betrieb lokal oder GitHub und CI-Anforderungen: […]
+Betrieb (lokal, GitHub, andere Plattform, offen): […]
+Zielsysteme, CI und erlaubte Netzwerkzugriffe: […]
 Externe Systeme oder sensible Daten: […]
 Nicht-Ziele: […]
 
@@ -29,7 +30,7 @@ Passe nur die für die Initialisierung nötigen Dateien an:
 - AGENTS.md
 - docs/ARCHITECTURE.md
 - docs/PROJECT_PLAN.md
-- scripts/project-check.sh
+- scripts/project-check.sh und docs/PRUEFNACHWEIS.md
 - .github/workflows/ci.yml oder .local-only und docs/ci.yml.example
 - gegebenenfalls .gitignore und .env.example
 
@@ -44,7 +45,7 @@ Prüfergebnisse und verbleibende offene Punkte.
 ## 2. Projektcheck einrichten
 
 ```text
-Richte scripts/project-check.sh für dieses Projekt ein.
+Folge docs/INITIALISIERUNG.md für die Projektprüfung.
 
 Verwendete Werkzeuge:
 - Build: […]
@@ -57,8 +58,9 @@ Der Check darf nicht nur erfolgreich enden, sondern muss echte projektbezogene
 Prüfungen ausführen. Nutze Bash mit set -euo pipefail, halte die Befehle knapp
 und nachvollziehbar und führe keine externen Schreibaktionen aus. Mache die
 Datei
-ausführbar. Führe danach ./scripts/doctor.sh und ./scripts/check.sh aus und
-berichte die Ergebnisse.
+ausführbar. Prüfe sie direkt einschließlich Gegenprobe und dokumentiere
+beide Ergebnisse. Führe ./scripts/doctor.sh aus. Nutze ./scripts/check.sh
+erst nach abgeschlossener Einrichtung ohne Marker.
 ```
 
 ## 3. Architektur und Projektplan konkretisieren
@@ -89,20 +91,9 @@ ob noch Initialisierungsschritte offen sind.
 ```text
 Prüfe, ob dieses Repository vollständig aus der Vorlage initialisiert wurde.
 
-Führe aus:
-- ./scripts/doctor.sh
-- ./scripts/check.sh
-
-Wenn etwas fehlschlägt, behebe nur die Initialisierungsprobleme. Bei offenen
-Pflichtentscheidungen stoppe mit Marker. Sonst entferne
-.template-state nur dann, wenn alle fachlichen Platzhalter ersetzt, der
-gewählte Betriebsmodus eingerichtet und scripts/project-check.sh mit echten
-Prüfungen
-angelegt wurde. Berichte anschließend:
-- offene oder erledigte Initialisierungsschritte
-- geänderte Dateien
-- Prüfergebnisse
-- verbleibende Risiken oder offene Entscheidungen
+Folge docs/INITIALISIERUNG.md ab der Diagnose. Behebe ausschließlich
+Einrichtungsprobleme. Beachte Gegenprobe und Freigabe. Berichte offene
+Punkte, geänderte Dateien, Prüfergebnisse und verbleibende Risiken.
 ```
 
 ## 5. Minimalauftrag bei noch unklarer Werkzeugwahl

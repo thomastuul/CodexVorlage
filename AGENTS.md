@@ -74,13 +74,11 @@ Vorrang vor zusätzlichen Funktionen.
 
 ## Verifikation
 
-- Vorlagenpflege einschließlich Skripten und CI: `./scripts/check.sh
---template`.
+- Vorlagenpflege mit Skripten und CI: `./scripts/check.sh --template`.
 - Lokale Versuche mit Marker: `./scripts/check.sh --minimal` und Beispielaufruf.
 - Einrichtung: [Initialisierungsablauf](docs/INITIALISIERUNG.md).
 - Initialisiertes Projekt einschließlich Skripten und CI: `./scripts/check.sh`.
-- Reine Dokumentation ohne Verhaltensänderung: `./scripts/check.sh
---structure-only`.
+- Nur Dokumentation: `./scripts/check.sh --structure-only`.
 
 Die projektspezifischen Build-, Test-, Lint- und Formatprüfungen werden in
 `scripts/project-check.sh` gebündelt. Änderungen an öffentlichem Verhalten
