@@ -28,7 +28,7 @@ Plan zusammen und ändere erst nach meiner ausdrücklichen Bestätigung Dateien.
 
 Prüfe den Plan und entscheide, was umgesetzt werden soll.
 
-**Du kennst deinen Technikstapel schon?** Im [Schnellstart](SCHNELLSTART.md)
+**Eingesetzte Technologien schon bekannt?** Im [Schnellstart](SCHNELLSTART.md)
 findest du Aufträge für C++, Java, Web und Video sowie einen Minimal-Modus.
 
 ## Beispiele
