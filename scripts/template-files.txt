@@ -35,6 +35,8 @@ docs/assets/ablauf.svg
 docs/assets/assistenten.svg
 docs/assets/aufgaben-ki.svg
 docs/assets/betriebsart.svg
+docs/assets/chatwechsel-en.svg
+docs/assets/chatwechsel.svg
 docs/assets/einstieg.svg
 docs/assets/haushalt.png
 docs/assets/hilfe.svg

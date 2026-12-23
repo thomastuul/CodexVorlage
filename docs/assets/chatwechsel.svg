@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 184" font-family="system-ui,sans-serif">
+  <rect width="900" height="184" rx="18" fill="#0b1425"/>
+  <path d="M225 90h48l-9-9m9 9-9 9M589 90h48l-9-9m9 9-9 9" stroke="#69e5c4" stroke-width="3" fill="none"/>
+  <path d="M294 40h106l16 16h151v90H294Z" fill="#163545" stroke="#69e5c4" stroke-width="2"/>
+  <text x="116" y="91" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">Erster Chat</text>
+  <text x="116" y="121" text-anchor="middle" fill="#ccdaef" font-size="16">Idee und Plan</text>
+  <text x="431" y="91" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">Projektordner</text>
+  <text x="431" y="121" text-anchor="middle" fill="#ccdaef" font-size="16">Ziele · Entscheidungen · Tests</text>
+  <text x="766" y="91" text-anchor="middle" fill="#fff" font-size="24" font-weight="700">Nächster Chat</text>
+  <text x="766" y="121" text-anchor="middle" fill="#ccdaef" font-size="16">Stand prüfen und fortsetzen</text>
+</svg>

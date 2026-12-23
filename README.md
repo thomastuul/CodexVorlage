@@ -1,18 +1,32 @@
 # KI-Projektvorlage
 
-**Von der ersten Idee zum geprüften Softwareprojekt.**
+**Neuer Chat. Gleiches Projekt.**
 
-[Projektwebseite mit Live-Demo](https://thomastuul.github.io/KI-Projektvorlage/)
+Plane mit KI eine Videoreihe, schreibe ein Buch oder entwickle Software.
+Auch bei umfangreichen Projekten behältst du den Überblick. Ziele,
+Entscheidungen und nächste Schritte stehen im Projektordner – über viele
+Chats und KI-Assistenten hinweg.
 
-Dein KI-Assistent fragt nach, bevor er programmiert. Gemeinsam haltet ihr Ziele,
-Entscheidungen und Tests im Projekt fest. So kann auch ein anderer Assistent im
-nächsten Chat die Arbeit fortsetzen.
+**Kostenlos und Open Source** · Für KI-Dienste können Kosten anfallen.
 
-**Noch nie programmiert?** Beschreibe deine Idee in eigenen Worten. Du kannst
-direkt mit einem Beispiel beginnen. Die Wahl der Werkzeuge darf warten.
+[**Projektwebseite**](https://thomastuul.github.io/KI-Projektvorlage/) ·
+[Eigenes Projekt starten](#projekt-starten) · [English](docs/English.md)
 
-[Schritt für Schritt zum ersten eigenen Programm](EINSTEIGER.md) ·
-[Hilfe](docs/HILFE.md) · [Glossar](docs/GLOSSAR.md) · [English](docs/English.md)
+## Was macht diese Vorlage besonders?
+
+- **Einfach anfangen.** Beschreibe deine Idee in eigenen Worten.
+- **In deinem Tempo planen.** Lass Entscheidungen offen, bis du mehr weißt.
+- **Selbst entscheiden.** Der Startauftrag fordert die KI auf, vor Änderungen
+  auf deine Zustimmung zu warten.
+- **Projektwissen bewahren.** Halte Ziele, Entscheidungen und offene Aufgaben
+  im Projektordner fest.
+- **KI-Assistenten wechseln.** Lass im nächsten Chat die Übergabe lesen,
+  etwa beim Wechsel von Codex zu Claude Code.
+- **Ergebnisse überprüfen.** Prüfe nach jeder Etappe, ob du das vereinbarte
+  Ziel erreicht hast.
+
+[Hilfe](docs/HILFE.md) · [Glossar](docs/GLOSSAR.md) ·
+[Technischer Schnellstart](SCHNELLSTART.md)
 
 ## Was möchtest du tun?
 
@@ -23,17 +37,6 @@ direkt mit einem Beispiel beginnen. Die Wahl der Werkzeuge darf warten.
    vergleichen.
 
 ![Drei Wege zum Einstieg](docs/assets/einstieg.svg)
-
-## Beispiele
-
-**Haushaltsbuch** –
-[Entpacke deine Kopie](EINSTEIGER.md#1-hol-dir-eine-eigene-kopie). Öffne
-`docs/examples/haushalt.html` per Doppelklick im Browser. Gib `12,50` und `0,10`
-nacheinander ein und klicke jeweils auf **Eintragen**. Siehst du **12,60 €**?
-Beim Neuladen beginnt die Summe wieder bei null.
-
-[Erweitere das Haushaltsbuch mit einer KI](docs/ERSTES-PROJEKT.md) ·
-[Weitere Beispiele](docs/examples/README.md)
 
 ## Projekt starten
 
@@ -51,6 +54,49 @@ Prüfe, was du anschließend ausprobieren kannst und was mit deinen Daten
 passiert.
 
 ![Vom Interview über den Projektplan und die Umsetzung zum Test](docs/assets/ablauf.svg)
+
+### Beispielgespräch zur Planung einer Videoreihe
+
+**Du** – Ich möchte sechs Lernvideos zur Fotografie produzieren.
+
+**KI** – Für wen ist die Reihe gedacht?
+
+**Du** – Für Menschen, die ihre erste Kamera gekauft haben.
+
+**KI** – Dann könnten wir mit einer Pilotfolge zum Scharfstellen beginnen.
+Was sollen die Zuschauer danach selbst ausprobieren können?
+
+**Du** – Sie sollen eine Person vor einem unscharfen Hintergrund fotografieren.
+
+Halte dieses Ziel im Projektordner fest. Prüfe nach dem ersten Schnitt, ob
+die Anleitung zum Nachmachen reicht. Übernimm den Aufbau erst danach für
+die übrigen fünf Folgen.
+
+### Neuer Chat oder anderer Assistent?
+
+**Dein Projektwissen gehört in deinen Projektordner.** Lass vor der Pause
+eine [Übergabe speichern](prompts/uebergabe.md). Öffne denselben Ordner im
+nächsten Chat und bitte die KI, die Übergabe zu lesen und mit dem aktuellen
+Stand abzugleichen. Ohne Dateizugriff kannst du den bereinigten Text selbst
+weitergeben.
+
+![Vom ersten Chat über den Projektordner zum nächsten Chat](docs/assets/chatwechsel.svg)
+
+## Beispiele
+
+[Eine Videoreihe planen](SCHNELLSTART.md#videoprojekt) – kläre Zielgruppe,
+Drehbuch und Produktion, bevor du die erste Folge erstellst.
+
+**Mini-Beispiel Haushaltsbuch** – hier übst du nur einen Schritt der
+Projektarbeit. Prüfe, ob das Ergebnis deiner Erwartung entspricht.
+
+[Entpacke deine Kopie](EINSTEIGER.md#1-hol-dir-eine-eigene-kopie). Öffne
+`docs/examples/haushalt.html` per Doppelklick im Browser. Gib `12,50` und `0,10`
+nacheinander ein und klicke jeweils auf **Eintragen**. Siehst du **12,60 €**?
+Beim Neuladen beginnt die Summe wieder bei null.
+
+[Erweitere das Haushaltsbuch mit einer KI](docs/ERSTES-PROJEKT.md) ·
+[Weitere Beispiele](docs/examples/README.md)
 
 ## Für erfahrene Benutzer
 
