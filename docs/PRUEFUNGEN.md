@@ -84,3 +84,16 @@ your-test-command
 your-lint-command
 your-format-check-command
 ```
+
+## Schutz des Vorlagen-Downloads
+
+Bei `./scripts/check.sh --template` werden Dateinamen und ausgewählte
+Signaturen im Arbeitsbaum und im Git-ZIP geprüft. Videodateien, Untertitel
+und typische Statistikskripte gehören nicht zum Vorlagen-Download. Bilder
+sind weiterhin erlaubt. Die Endung `.ts` ist auch bei TypeScript üblich und
+wird wegen ihrer Verwendung für Videodateien geprüft.
+
+Eine notwendige Ausnahme steht mit vollständigem relativen Pfad und
+Begründung in `scripts/download-check-exceptions.json`. Wildcards und leere
+Begründungen sind nicht zulässig. Solche Änderungen müssen sorgfältig geprüft
+werden. Die Regeln erkennen nicht jedes Format oder verschleiertes Skript.
