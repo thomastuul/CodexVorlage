@@ -77,6 +77,7 @@ prompts/uebergabe.md
 prompts/uebernahme.md
 prompts/veroeffentlichung.md
 scripts/assistants.sh
+scripts/check-template-download.py
 scripts/check.sh
 scripts/ci-check.rb
 scripts/ci-diff.sh
