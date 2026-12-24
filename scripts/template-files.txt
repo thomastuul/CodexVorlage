@@ -84,6 +84,7 @@ scripts/ci-diff.sh
 scripts/ci-scanner.sh
 scripts/docs-check.rb
 scripts/doctor.sh
+scripts/download-check-exceptions.json
 scripts/project-check.sh.example
 scripts/secrets.sh
 scripts/template-check.sh
@@ -103,6 +104,7 @@ tests/.gitkeep
 tests/assistants.sh
 tests/ci-check.sh
 tests/doctor.sh
+tests/download-check.py
 tests/documentation.sh
 tests/end-to-end.sh
 tests/helpers.sh
