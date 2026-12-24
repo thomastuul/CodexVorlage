@@ -11,6 +11,16 @@ The template is free and open source. AI services may charge fees.
 [**Website**](https://thomastuul.github.io/KI-Projektvorlage/?lang=en) ·
 [Start a project](#start-a-project) · [Deutsch](../README.md)
 
+[**▶ Watch the video in English · 1:24**][video]
+
+[![In a new chat, the AI asks which project you mean.][preview]][video]
+
+See how to plan a photography series, save your decisions and pick up
+where you left off in a new chat. English subtitles are available.
+
+[video]: https://thomastuul.github.io/KI-Projektvorlage/?lang=en#video
+[preview]: assets/video-en.jpg
+
 ## What makes this template useful?
 
 - **Start small.** Describe your idea in your own words.
