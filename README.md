@@ -160,3 +160,7 @@ bleiben.
 
 [![CI](https://github.com/thomastuul/KI-Projektvorlage/actions/workflows/ci.yml/badge.svg)](https://github.com/thomastuul/KI-Projektvorlage/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/thomastuul/KI-Projektvorlage)](LICENSE)
+
+Die Projektwebseite und ihre Videos werden getrennt von dieser Vorlage gepflegt.
+Der ZIP-Download auf GitHub enthält die Vorlage aus dem Hauptbranch.
+Die Reichweitenanalyse wird separat verwaltet.

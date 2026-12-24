@@ -13,6 +13,7 @@ if [[ -e .local-only ]]; then
 fi
 requirements --template
 ruby scripts/docs-check.rb
+python3 scripts/check-template-download.py
 
 for script in scripts/check.sh scripts/template-check.sh scripts/doctor.sh docs/examples/minimal/*.sh; do
   if [[ ! -x "$script" ]]; then

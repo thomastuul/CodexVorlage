@@ -109,3 +109,7 @@ Wait for approval before making changes.
 Keep sensitive data out of prompts and logs. Review tool permissions. External
 writes require explicit authorization. See the [license](../LICENSE) and
 [contribution guide](../CONTRIBUTING.md).
+
+The project website and its videos are maintained separately from this template.
+The ZIP download on GitHub contains the template from the main branch.
+Reach analytics are maintained separately.
