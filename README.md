@@ -12,6 +12,16 @@ Chats und KI-Assistenten hinweg.
 [**Projektwebseite**](https://thomastuul.github.io/KI-Projektvorlage/) ·
 [Eigenes Projekt starten](#projekt-starten) · [English](docs/English.md)
 
+[**▶ Video ansehen · 1:24 Min.**][video]
+
+[![Im neuen Chat fragt die KI, welches Projekt gemeint ist.][standbild]][video]
+
+Am Beispiel einer Videoreihe siehst du, wie du deinen Plan im Projektordner
+festhältst und im nächsten Chat mit der Übergabe weiterarbeitest.
+
+[video]: https://thomastuul.github.io/KI-Projektvorlage/#video
+[standbild]: docs/assets/video.jpg
+
 ## Was macht diese Vorlage besonders?
 
 - **Einfach anfangen.** Beschreibe deine Idee in eigenen Worten.

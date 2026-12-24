@@ -46,6 +46,7 @@ docs/assets/meine-schritte.svg
 docs/assets/projektbestandteile.svg
 docs/assets/pruefungen.svg
 docs/assets/social.svg
+docs/assets/video.jpg
 docs/decisions/README.md
 docs/examples/PROJECT_PLAN.example.md
 docs/examples/README.md
