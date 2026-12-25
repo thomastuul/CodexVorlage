@@ -1,8 +1,10 @@
 # Übergabe für den nächsten Chat
 
-Diese Vorlage enthält noch keinen Projektstand. Fülle sie mit dem
-[Übergabeauftrag](../prompts/uebergabe.md) aus. Bewahre offene Punkte und fremde
-Notizen. Verwende relative Pfade und erfundene Beispieldaten.
+Dieses Muster enthält noch keinen Projektstand. Die KI führt den Stand nach
+wesentlichen Arbeiten im eigenen Projekt fort. Ersetze die Platzhalter beim
+ersten Eintrag. Bewahre fremde Notizen, offene Aufgaben und den Startauftrag.
+Nutze relative Pfade und lasse vertrauliche Angaben weg. Für mehr Details gibt
+es den [Übergabeauftrag](../prompts/uebergabe.md).
 
 ## Letzter bestätigter Stand
 
@@ -12,7 +14,8 @@ Notizen. Verwende relative Pfade und erfundene Beispieldaten.
 - Start, Beenden und Speicherort der Daten: […]
 - Ausgeführte Prüfungen, Ergebnisse und ausstehende Prüfungen: […]
 - Bekannte Fehler und Risiken: […]
-- Offene Entscheidungen und notwendige Freigaben: […]
+- Getroffene Entscheidungen und ihre Gründe: […]
+- Offene Aufgaben, Entscheidungen und notwendige Freigaben: […]
 - Nächster sinnvoller Schritt: […]
 
 ## Neuer Chat

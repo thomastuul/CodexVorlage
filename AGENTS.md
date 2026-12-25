@@ -63,9 +63,31 @@ Skill-Erkennung. Manuelle Auftragsvorlagen liegen in `prompts/`.
   im Projektordner. Beschreibe die genannten Schritte anhand eines geprüften
   Beispiels. Erhalte vorhandene Inhalte. Unterscheide erwartetes und
   beobachtetes Verhalten.
-- Nutze für beauftragte dauerhafte Übergaben `prompts/uebergabe.md`. Halte den
-  Stand ohne vertrauliche Daten fest. Rein lesende Aufträge bleiben ohne
-  Dateiänderungen.
+
+## Projektstand und Chatwechsel
+
+- Lies zu Sitzungsbeginn den Projektplan in `docs/PROJECT_PLAN.md`, die
+  vorhandene `docs/UEBERGABE.md` und relevante Entscheidungen. Gleiche sie mit
+  den Dateien und gegebenenfalls dem Git-Stand ab. Kennzeichne Widersprüche und
+  ungeprüfte Angaben. Frühere Freigaben gelten nicht automatisch weiter.
+- Aktualisiere in einem eigenen Projekt nach wesentlichen Umsetzungen und vor
+  einer absehbaren Arbeitspause mit offenen Aufgaben selbstständig
+  `docs/UEBERGABE.md`. Halte Änderungen, Entscheidungen, Prüfungen, Risiken und
+  den nächsten Schritt knapp fest. Erhalte offene Punkte, fremde Notizen und den
+  Startauftrag. Lass vertrauliche Angaben weg.
+- Kleine abgeschlossene Änderungen brauchen keine eigene Übergabe. Für eine
+  ausführliche Übergabe nutze auf Wunsch `prompts/uebergabe.md`. Rein lesende
+  Aufträge und ausdrücklich eingeschränkte Dateiumfänge bleiben bindend. Fehlt
+  der Schreibzugriff, gib den Stand als ungespeicherten Text aus. Bei der Pflege
+  der Vorlage selbst bleibt die Übergabedatei ein leeres Muster.
+
+## Herkunft und Veröffentlichung
+
+Trenne bei der Einrichtung gemäß `docs/INITIALISIERUNG.md` die Herkunft und
+Lizenz der Vorlage von den eigenen Inhalten. Übernimm weder Lizenz noch Namen
+automatisch. Prüfe vor einer Veröffentlichung die betroffenen Bestandteile,
+Lizenzbedingungen, Änderungshinweise und bestätigten Namensangaben. Kläre offene
+Rechte vor der Weitergabe.
 
 ## Diagramme in der Dokumentation
 

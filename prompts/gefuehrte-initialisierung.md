@@ -26,6 +26,19 @@ Frage mich in Alltagssprache jeweils nur nach einem noch ungeklärten Punkt.
 - Was darf auf keinen Fall passieren?
 - An welchem Beispiel erkennst du, dass es funktioniert?
 
+Frage auch einzeln:
+- Wie möchtest du dein Projekt nutzen oder weitergeben? Zum Beispiel privat,
+  innerhalb einer Organisation, öffentlich und frei verfügbar, kommerziell
+  oder noch offen. Mehrere Antworten sind möglich.
+- Wer soll als Autor oder Herausgeber genannt werden? Ich selbst, mehrere
+  Personen, eine Organisation, ein Pseudonym oder vorläufig niemand?
+
+Kläre bei gewünschter Nennung die Rolle und den genauen Wortlaut. Erkläre
+geeignete Lizenzmöglichkeiten und frage nach meiner Wahl. Leite aus der
+Nutzung keine Lizenz ab. Offene Angaben hindern die lokale Arbeit nicht.
+Zeige im Plan, wohin die bisherigen Vorlagenhinweise kommen und welche
+Angaben für mein Projekt vorgesehen sind.
+
 Frage danach, welche KI-Assistenten ich verwenden möchte. Erlaube mehrere
 Antworten oder „noch offen“. Folge docs/ASSISTENTEN.md und zeige vor der
 Bestätigung nur die Vorschau. Nenne die geplanten Dateien im Plan.

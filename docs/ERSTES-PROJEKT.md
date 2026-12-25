@@ -117,8 +117,9 @@ kannst du stattdessen einen lokalen
 
 ## 10. Arbeite später weiter
 
-Beauftrage die [Übergabe](../prompts/uebergabe.md). Öffne morgen den
-ursprünglichen Arbeitsordner und starte mit dem
+Öffne morgen den ursprünglichen Arbeitsordner und frage „Wo stehen wir und wie
+geht es weiter?“ Prüfe, ob die KI den [gespeicherten Stand](UEBERGABE.md) mit
+den Dateien vergleicht. Bei Bedarf hilft der
 [Auftrag für den neuen Chat](UEBERGABE.md#neuer-chat). Die nächste Idee könnte
 sein, Ausgaben dauerhaft zu speichern. Entscheide vorher, wer diese Daten lesen
 darf.

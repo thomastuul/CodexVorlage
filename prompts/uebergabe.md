@@ -1,6 +1,8 @@
 # Für den nächsten Chat sichern
 
-Wähle einen der beiden Aufträge. Der erste ändert keine Dateien.
+Nach wesentlichen Arbeiten hält die KI den Projektstand gemäß den Projektregeln
+aktuell. Für eine zusätzliche Zusammenfassung oder eine ausführliche Übergabe
+wähle einen der beiden Aufträge.
 
 ## Nur im Chat
 
@@ -10,14 +12,14 @@ und nächsten Schritt für eine neue Sitzung hier zusammen. Entferne
 vertrauliche Angaben. Ändere keine Dateien.
 ```
 
-## Dauerhaft in meiner Kopie der Vorlage
+## Ausführlich im eigenen Projekt
 
 ```text
 Aktualisiere docs/UEBERGABE.md für den nächsten Chat. Prüfe den tatsächlichen
 Stand und erhalte fremde Notizen und offene Aufgaben. Dokumentiere Ziel,
 Entwicklungszweig, Funktionen, Änderungen, Start, Datenablage, Ergebnisse,
-ungeprüfte Punkte, Fehler, Risiken, offene Entscheidungen und nächsten
-Schritt. Entferne vertrauliche Angaben aus deiner Zusammenfassung.
+ungeprüfte Punkte, Fehler, Risiken, getroffene und offene Entscheidungen sowie
+den nächsten Schritt. Entferne vertrauliche Angaben aus deiner Zusammenfassung.
 Lass den Startauftrag stehen. Veröffentliche nichts. Falls du nicht schreiben
 kannst, gib den bereinigten Text hier aus und sage, dass er ungespeichert ist.
 ```

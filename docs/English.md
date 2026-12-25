@@ -25,9 +25,10 @@ where you left off in a new chat. English subtitles are available.
 
 - **Start small.** Describe your idea in your own words.
 - **Plan at your own pace.** Leave questions open until you can answer them.
-- **Stay in control.** The starter prompt asks the assistant to wait for approval.
+- **Stay in control.** The starter prompt asks the assistant to wait for
+  approval.
 - **Keep a record.** Save decisions and open tasks in your project folder.
-- **Switch assistants.** Ask the next assistant to read your handoff notes.
+- **Switch assistants.** Use the project notes to pick up where you left off.
 - **Check the result.** Review each milestone against your goals.
 
 [Beginner walkthrough in German](../EINSTEIGER.md) ·
@@ -67,10 +68,11 @@ to follow the instructions. Use what you learn to plan the next five episodes.
 
 ### Switching chats or assistants
 
-Ask your assistant to [save a handoff](../prompts/uebergabe.md) before you
-stop. Open the same folder in your next chat and ask the assistant to check
-the notes against the current files. If it cannot read files, share a copy
-of the notes with sensitive information removed.
+Open the same folder and ask “Where are we and what comes next?” Assistants with
+file access that follow the project rules update the notes after major changes
+and check them against the files when a new chat starts. You can also
+[request a detailed handoff](../prompts/uebergabe.md). Without file access,
+share a copy of the notes with sensitive information removed.
 
 ![From the first chat through the project folder to the next chat](assets/chatwechsel-en.svg)
 
@@ -107,8 +109,10 @@ Wait for approval before making changes.
 ```
 
 Keep sensitive data out of prompts and logs. Review tool permissions. External
-writes require explicit authorization. See the [license](../LICENSE) and
-[contribution guide](../CONTRIBUTING.md).
+writes require explicit authorization. See the [template license](../LICENSE)
+and [contribution guide](../CONTRIBUTING.md). During setup, the assistant keeps
+the template license and credits separate. You choose the license and credits
+for your own work and can defer both decisions.
 
 The project website and its videos are maintained separately from this template.
 The ZIP download on GitHub contains the template from the main branch.
