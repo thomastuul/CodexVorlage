@@ -1,12 +1,14 @@
 #!/usr/bin/env bash
 # shellcheck source=tests/helpers.sh
 source "$(dirname "$0")/helpers.sh"
-if ! command -v gitleaks >/dev/null; then
+git init -q -b fixture
+if [[ $(git -C "$root" config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
+  git config --local checks.gitleaksDocker true
+elif ! command -v gitleaks >/dev/null; then
   if [[ ${REQUIRE_GITLEAKS:-0} == 1 ]]; then echo "Gitleaks fehlt." >&2; exit 1; fi
   echo "Optionaler Gitleaks-Test entfällt."
   exit 0
 fi
-git init -q -b fixture
 git config core.hooksPath /dev/null
 git config user.name Test
 git config user.email test@example.invalid
@@ -29,10 +31,13 @@ verify_hit() {
     $output == *"[OK] $2"* ]] || { echo "Scanner-Abnahme fehlgeschlagen: $1" >&2; exit 1; }
 }
 verify_hit Arbeitsverzeichnis Historie
+git switch -qc secondary
 git add sample.txt
 git commit -qm Beispiel
 echo clean > sample.txt
 git commit -qam Bereinigt
+verify_hit Historie Arbeitsverzeichnis
+git switch -q fixture
 verify_hit Historie Arbeitsverzeichnis
 echo 'invalid = [' > .gitleaks.toml
 expect 2 ./scripts/check.sh --secrets

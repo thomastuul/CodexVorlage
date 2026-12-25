@@ -1,5 +1,12 @@
 # Übergabe zur Vorlagenpflege
 
+## Lokale Gitleaks-Prüfung
+
+Auf `codex/gitleaks-docker` ist die Offline-Prüfung für Arbeitsverzeichnis und
+lokale Git-Historie integriert. Der erste Scan mit Gitleaks 8.30.1 ergab keine
+Treffer. Bei neuen Klonen die lokale Docker-Einstellung erneut setzen.
+Vor einer Übernahme den Branch prüfen. Keine Veröffentlichung erfolgt.
+
 ## Stand am 25. Dezember 2026
 
 Ausgangspunkt ist `master` bei `50d4aa8`. [PR 34](https://github.com/thomastuul/KI-Projektvorlage/pull/34)

@@ -34,6 +34,11 @@ if [[ ${1:-} != --secrets ]] && git rev-parse --is-inside-work-tree >/dev/null 2
   git diff --cached --check
 fi
 
+if [[ -z ${1:-} || $1 == --template ]] &&
+   [[ $(git config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
+  bash scripts/secrets.sh
+fi
+
 case "${1:-}" in
   --secrets)
     exec bash scripts/secrets.sh
