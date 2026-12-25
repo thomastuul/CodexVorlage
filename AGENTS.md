@@ -66,6 +66,14 @@ Skill-Erkennung. Manuelle Auftragsvorlagen liegen in `prompts/`.
 
 ## Projektstand und Chatwechsel
 
+- Nur bei der Weiterentwicklung der Vorlage selbst gelten der Plan
+  `docs/entwicklung/PROJEKTPLAN.md` und die Übergabe
+  `docs/entwicklung/UEBERGABE.md`. Lies und pflege sie nach den folgenden
+  Regeln anstelle der beiden Muster. Prüfe Folgen für die Projektseite,
+  Filme und Reichweitenanalyse. Notiere Folgearbeiten ohne private
+  Betriebsangaben. Andere Projekte nur im freigegebenen Umfang ändern.
+  Bei der Einrichtung eines eigenen Projekts gelten die folgenden
+  Standardpfade, auch wenn ein Git-Klon die Pflegenotizen enthält.
 - Lies zu Sitzungsbeginn den Projektplan in `docs/PROJECT_PLAN.md`, die
   vorhandene `docs/UEBERGABE.md` und relevante Entscheidungen. Gleiche sie mit
   den Dateien und gegebenenfalls dem Git-Stand ab. Kennzeichne Widersprüche und
