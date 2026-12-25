@@ -77,9 +77,11 @@ ab. Teile keine Zugangsdaten oder privaten Protokolle.
 
 ### Was passiert bei einem neuen Chat?
 
-Lass den Stand mit dem [Übergabeauftrag](../prompts/uebergabe.md) speichern.
-Nutze später den [Starttext für den neuen Chat](UEBERGABE.md#neuer-chat). Nur
-dokumentierte Informationen stehen verlässlich wieder zur Verfügung.
+Öffne denselben Ordner und frage „Wo stehen wir und wie geht es weiter?“ Die
+Projektregeln sehen vor, dass die KI nach wesentlichen Arbeiten den Stand
+festhält und ihn beim nächsten Start mit den Dateien abgleicht. Falls sie die
+Regeln nicht automatisch liest, nutze den [Starttext](UEBERGABE.md#neuer-chat).
+Eine [ausführliche Übergabe](../prompts/uebergabe.md) ist optional.
 
 ### Welche Systeme kommen infrage?
 

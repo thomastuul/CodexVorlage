@@ -1,5 +1,12 @@
 # Änderungsprotokoll
 
+## Unveröffentlicht
+
+- Die Projektregeln sehen vor, dass die KI nach wesentlichen Arbeiten den
+  Projektstand festhält und bei einem Chatwechsel prüft.
+- Die Einrichtung trennt Vorlagenlizenz und Herkunft von der Lizenz und
+  Namensnennung für eigene Inhalte.
+
 ## v1.0.0 – 22.12.2026
 
 Änderungen gegenüber dem Stand von PR #15 (`f465c4c`).

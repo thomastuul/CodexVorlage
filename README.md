@@ -28,12 +28,12 @@ festhältst und im nächsten Chat mit der Übergabe weiterarbeitest.
 - **In deinem Tempo planen.** Lass Entscheidungen offen, bis du mehr weißt.
 - **Selbst entscheiden.** Der Startauftrag fordert die KI auf, vor Änderungen
   auf deine Zustimmung zu warten.
-- **Projektwissen bewahren.** Halte Ziele, Entscheidungen und offene Aufgaben
-  im Projektordner fest.
-- **KI-Assistenten wechseln.** Lass im nächsten Chat die Übergabe lesen,
-  etwa beim Wechsel von Codex zu Claude Code.
-- **Ergebnisse überprüfen.** Prüfe nach jeder Etappe, ob du das vereinbarte
-  Ziel erreicht hast.
+- **Projektwissen bewahren.** Halte Ziele, Entscheidungen und offene Aufgaben im
+  Projektordner fest.
+- **KI-Assistenten wechseln.** Der gespeicherte Projektstand hilft auch beim
+  Wechsel von Codex zu Claude Code.
+- **Ergebnisse überprüfen.** Prüfe nach jeder Etappe, ob du das vereinbarte Ziel
+  erreicht hast.
 
 [Hilfe](docs/HILFE.md) · [Glossar](docs/GLOSSAR.md) ·
 [Technischer Schnellstart](SCHNELLSTART.md)
@@ -84,11 +84,13 @@ die übrigen fünf Folgen.
 
 ### Neuer Chat oder anderer Assistent?
 
-**Dein Projektwissen gehört in deinen Projektordner.** Lass vor der Pause
-eine [Übergabe speichern](prompts/uebergabe.md). Öffne denselben Ordner im
-nächsten Chat und bitte die KI, die Übergabe zu lesen und mit dem aktuellen
-Stand abzugleichen. Ohne Dateizugriff kannst du den bereinigten Text selbst
-weitergeben.
+Öffne denselben Projektordner und frage **„Wo stehen wir und wie geht es
+weiter?“** Ein Assistent mit Dateizugriff, der die Projektregeln befolgt, liest
+den [Projektstand](docs/UEBERGABE.md) und vergleicht ihn mit den Dateien. Nach
+wesentlichen Arbeiten aktualisiert er den Stand selbstständig.
+
+Eine [ausführliche Übergabe](prompts/uebergabe.md) kannst du zusätzlich
+anfordern. Ohne Dateizugriff gibst du den bereinigten Text selbst weiter.
 
 ![Vom ersten Chat über den Projektordner zum nächsten Chat](docs/assets/chatwechsel.svg)
 
@@ -151,12 +153,11 @@ Die Nutzung der Vorlage legt die Lizenz eines daraus entstehenden Projekts nicht
 fest. Übernommene Bestandteile der Vorlage unterliegen weiterhin der Apache
 License 2.0 und den darin genannten Hinweispflichten.
 
-Ein abgeleitetes Projekt kann eine eigene Lizenz wählen. In diesem Fall sollte
-die Projektlizenz klar von den übernommenen Vorlagenbestandteilen getrennt
-werden, zum Beispiel durch einen zusätzlichen Hinweis in der eigenen README oder
-in einer separaten `NOTICE`-Datei. Du kannst die Hinweise in
-[AUTOR.md](AUTOR.md) ergänzen. Die Herkunft der Vorlage sollte nachvollziehbar
-bleiben.
+Bei der [Einrichtung](docs/INITIALISIERUNG.md) zieht der Lizenztext der Vorlage
+in der Projektkopie nach `LICENSES/KI-Projektvorlage-Apache-2.0.txt` um. Die
+[Angaben zur Herkunft der Vorlage](AUTOR.md) stehen dann in `docs/HERKUNFT.md`.
+Du entscheidest unabhängig davon, welche Lizenz deine eigenen Inhalte erhalten
+und wer genannt wird. Beides kann zunächst offenbleiben.
 
 [![CI](https://github.com/thomastuul/KI-Projektvorlage/actions/workflows/ci.yml/badge.svg)](https://github.com/thomastuul/KI-Projektvorlage/actions/workflows/ci.yml)
 [![License](https://img.shields.io/github/license/thomastuul/KI-Projektvorlage)](LICENSE)

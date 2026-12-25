@@ -17,10 +17,16 @@ for mode in local github; do
   [[ $details == *"docs/PRUEFNACHWEIS.md"* && $details != *"Willkommen"* ]]
   [[ $(grep -c '^\[ \]' <<< "$overview") == 7 ]]
   [[ $(grep -c '^\[OFFEN\]' <<< "$details") == 7 ]]
+  # Beide Projektkopien behalten die Vorlagenhinweise getrennt.
+  mkdir LICENSES
+  mv LICENSE LICENSES/KI-Projektvorlage-Apache-2.0.txt
+  mv AUTOR.md docs/HERKUNFT.md
   if [[ $mode == local ]]; then
     mv .github/workflows/ci.yml docs/ci.yml.example
     touch .local-only
   else
+    echo "Eigene Lizenz für den Test" > LICENSE
+    echo "Herausgeber Beispielteam" > AUTOR.md
     sed -i 's/check.sh --template/check.sh/' .github/workflows/ci.yml
   fi
   echo Gruß > README.md
@@ -51,6 +57,13 @@ for mode in local github; do
   [[ "$before" == "$(sha256sum README.md docs/ARCHITECTURE.md)" ]]
   chmod u+w . docs README.md docs/ARCHITECTURE.md
   expect 0 ./scripts/check.sh
+  cmp "$root/LICENSE" LICENSES/KI-Projektvorlage-Apache-2.0.txt
+  cmp "$root/AUTOR.md" docs/HERKUNFT.md
+  if [[ $mode == local ]]; then
+    [[ ! -e LICENSE && ! -e AUTOR.md ]]
+  else
+    [[ $(<LICENSE) == "Eigene Lizenz für den Test" && $(<AUTOR.md) == "Herausgeber Beispielteam" ]]
+  fi
   sed -i 's/Hallo/Huhu/' "$example"
   expect 1 ./scripts/check.sh
 done

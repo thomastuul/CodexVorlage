@@ -35,11 +35,38 @@ Solange eine Entscheidung echte Tests verhindert, behalte `.template-state` und
 beschreibe den nächsten Schritt. Die Diagnose erkennt die Vorbereitung unter
 anderem an ausgefüllten Dokumenten, Projektprüfung oder `.local-only`.
 
+### Herkunft der Vorlage und eigene Angaben
+
+Kläre Nutzung und Weitergabe, Lizenzwahl und Namensnennung getrennt. Erkläre
+passende Optionen, auch für private und kommerzielle Nutzung. Halte offene
+Fragen im Projektplan fest. Lizenzwahl und Namensnennung dürfen für die lokale
+Einrichtung offenbleiben. Zeige die folgenden Schritte im Plan und führe sie
+erst nach Bestätigung in der Projektkopie aus.
+
+1. Prüfe, ob `LICENSE` und `AUTOR.md` noch die Vorlagenangaben enthalten.
+   Erhalte vorhandene Projektangaben. Überschreibe keine Ziele. Prüfe bei
+   Wiederaufnahme bereits verschobene Dateien und kläre Konflikte zuerst.
+2. Verschiebe die Apache-Lizenz unverändert nach
+   `LICENSES/KI-Projektvorlage-Apache-2.0.txt`. Überführe die bisherigen
+   Herkunftsangaben aus `AUTOR.md` nach `docs/HERKUNFT.md`. Nenne dort die
+   KI-Projektvorlage, ihre Quelle, die übernommenen Bestandteile und den
+   relativen Pfad zum Lizenztext. Ordne die bisherigen Namen ausdrücklich nur
+   der Vorlage zu.
+3. Lege eine eigene `LICENSE` nur für eine ausdrücklich gewählte Projektlizenz
+   an. Bei offener Wahl vermerke in der README „Für die eigenen Inhalte wurde
+   noch keine Lizenz festgelegt.“ Erstelle eine eigene `AUTOR.md` nur auf Wunsch
+   mit bestätigter Rolle und Schreibweise. Übernimm keine Namen aus der Vorlage,
+   dem Betriebssystem oder der Git-Konfiguration.
+4. Verlinke in der Projekt-README die Herkunft und die Vorlagenlizenz getrennt
+   von eigenen Angaben. Entferne irreführende Statusanzeigen der Vorlage. Prüfe
+   auch bestehende Links in weiteren übernommenen Dokumenten.
+
+### Betrieb und Prüfungen
+
 ![Lokale Prüfungen und GitHub Actions im Vergleich](assets/betriebsart.svg)
 
-1. Passe README, Statusanzeigen, Links, Projektregeln und Pfade an. Erhalte
-   Herkunft und Lizenzhinweise. Ersetze beide Dokumentvorlagen in `docs/` für
-   Architektur und Projektplan durch konkrete Inhalte.
+1. Passe README, Projektregeln und Pfade an. Ersetze beide Dokumentvorlagen in
+   `docs/` für Architektur und Projektplan durch konkrete Inhalte.
 2. Wähle den Betrieb. Lokal verschiebst du die mitgelieferte
    `.github/workflows/ci.yml` nach `docs/ci.yml.example` ohne etwas zu
    überschreiben und legst im obersten Projektordner die Datei `.local-only` an.
@@ -97,3 +124,8 @@ bei Erfolg beider Befehle ist die Einrichtung abgeschlossen. Ohne
 `.local-only` mit aktiven Workflows ergibt „Ungültig“. Bei Fehlern berichte den
 konkreten Hinderungsgrund und setze die Einrichtung fort. Das Fehlen von
 `.template-state` allein belegt keinen Erfolg.
+
+Halte den erreichten Stand, die tatsächlichen Prüfergebnisse und offene
+Entscheidungen in `docs/UEBERGABE.md` fest. Prüfe vor jeder Weitergabe mit dem
+[Veröffentlichungsauftrag](../prompts/veroeffentlichung.md), welche Rechte und
+Hinweise für die enthaltenen Dateien gelten.

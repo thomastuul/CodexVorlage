@@ -68,12 +68,25 @@ Daten passiert? Wenn etwas unklar ist, frage nach. Genehmige nur den
 beschriebenen Umfang. Vor dem Abschluss der Einrichtung zeigt dir die KI die
 Testergebnisse und bittet um eine gesonderte Freigabe.
 
+Die KI fragt dich auch, wie du dein Projekt nutzen oder weitergeben möchtest und
+wen sie nennen soll. Du kannst einen Namen, ein Pseudonym oder eine Organisation
+angeben oder die Angabe weglassen. Die KI erklärt dir passende Lizenzen. Du
+kannst darüber später entscheiden.
+
 ## 5. Nutze das Ergebnis
 
 Lass dir zeigen, wo dein Programm liegt, wie du es öffnest, beendest und morgen
 wieder startest. Vergleiche es mit deinem Wunsch. Beschreibe Abweichungen anhand
 eines Beispiels. Im [vollständigen Tutorial](docs/ERSTES-PROJEKT.md) siehst du
 auch, wie du die Arbeit sicherst und später fortsetzt.
+
+### Im nächsten Chat weitermachen
+
+Öffne denselben Ordner und frage **„Wo stehen wir und wie geht es weiter?“**
+Wenn die KI die Projektregeln befolgt und Dateien bearbeiten kann, hält sie nach
+wichtigen Arbeitsschritten den Stand selbstständig fest. Für eine
+[ausführliche Übergabe](prompts/uebergabe.md) kannst du sie extra darum bitten.
+Bei einem abrupten Abbruch können die letzten Schritte fehlen.
 
 ## Welche Dateien sind für mich wichtig?
 
@@ -86,7 +99,7 @@ auch, wie du die Arbeit sicherst und später fortsetzt.
 | `docs/PROJECT_PLAN.md`             | Gemeinsam mit der KI ausfüllen       |
 | `prompts/`                         | Aufträge kopieren                    |
 | `BEDIENUNG.md`                     | Später deine Anwendung starten       |
-| `docs/UEBERGABE.md`                | Den nächsten Chat vorbereiten        |
+| `docs/UEBERGABE.md`                | Gespeicherten Stand nachlesen        |
 | `src/` und `tests/`                | Programm und Tests der KI überlassen |
 | `scripts/` und `skills/`           | Hilfen für die KI                    |
 | `AGENTS.md` und versteckte Dateien | Nur gezielt ändern lassen            |

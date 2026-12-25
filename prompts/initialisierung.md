@@ -13,6 +13,9 @@ ein:
 
 KI-Assistenten (Mehrfachauswahl oder offen): […]
 Projektname: […]
+Nutzung und Weitergabe: […]
+Eigene Lizenz oder noch offen: […]
+Autor oder Herausgeber mit Rolle und gewünschtem Wortlaut oder keine Angabe: […]
 Zweck in einem Satz: […]
 Hauptnutzer und wichtigster Anwendungsfall: […]
 Erste eigenständig nutzbare Funktion: […]
@@ -26,7 +29,10 @@ Externe Systeme oder sensible Daten: […]
 Was ausdrücklich ausgeschlossen ist: […]
 
 Passe nur die für die Projekteinrichtung nötigen Dateien an:
-- README.md
+- README.md, docs/UEBERGABE.md und betroffene Links etwa in docs/English.md
+- Vorlagenhinweise nach docs/HERKUNFT.md und
+  LICENSES/KI-Projektvorlage-Apache-2.0.txt gemäß docs/INITIALISIERUNG.md
+- eigene LICENSE und AUTOR.md nur nach bestätigter Wahl
 - AGENTS.md
 - docs/ARCHITECTURE.md
 - docs/PROJECT_PLAN.md
