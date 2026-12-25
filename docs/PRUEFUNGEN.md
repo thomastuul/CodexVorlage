@@ -19,13 +19,30 @@ und die Weiterentwicklung der Vorlage erforderlich. Die Tests benötigen
 zusätzlich Standardwerkzeuge wie sed, cat, mktemp und sha256sum. Die lokale
 Projektprüfung benötigt weder Git noch Ruby.
 
-Mit `./scripts/check.sh --secrets` prüft ein installiertes Gitleaks die lokale
-Git-Historie und separat das Arbeitsverzeichnis. Unterstützt werden git und dir
-sowie die ältere detect-Schnittstelle. Der Aufruf installiert nichts und
-unterdrückt Funddetails. Status 1 bedeutet Treffer, Status 2 eine unvollständige
-Prüfung, etwa bei fehlender Historie. Beachte lokale Scannerregeln und
-Ausschlüsse. Die Vorlagenprüfung testet bei vorhandenem Scanner erfundene Daten
-in einem temporären Repository.
+## Lokale Prüfung auf Zugangsdaten
+
+Mit `git config --local checks.gitleaksDocker true` aktivierst du für dieses
+Repository das lokale Docker-Image `ki-projekte-gitleaks:8.30.1`. Es benötigt
+Git und Gitleaks 8.30.1 als Einstiegspunkt. Die Einstellung gilt für alle
+Arbeitskopien desselben Git-Repositorys. Ein neuer Klon benötigt sie erneut.
+
+Für die Vorlage führt `./scripts/check.sh --template` den Scan aus.
+Im eingerichteten Projekt führt `./scripts/check.sh` dann
+`./scripts/check.sh --secrets` automatisch mit aus. Der Container liest das
+Projekt ohne Netzwerkzugriff und beendet sich selbst. Fehlt das lokale Image,
+schlägt die Prüfung fehl. Sie lädt nichts nach.
+
+Geprüft werden das Arbeitsverzeichnis und die Historie aller lokal verfügbaren
+Git-Referenzen einschließlich der lokal bekannten Remote-Branches. Ein flacher
+Klon genügt nicht. Die Ausgabe enthält keine Funddetails. Status 0 bedeutet
+keine Treffer nach den verwendeten Regeln, 1 bedeutet Treffer und 2 eine
+unvollständige Prüfung. Ein sauberer Scan schließt übersehene Geheimnisse
+nicht aus.
+
+Ohne lokale Docker-Aktivierung nutzt der Einzelaufruf ein installiertes
+Gitleaks mit `git` und `dir` oder der älteren Schnittstelle `detect`.
+Die Scanner-Abnahme verwendet nur erfundene Daten in einem temporären
+Repository.
 
 `./scripts/check.sh --help` und `./scripts/doctor.sh --help` erklären Optionen
 und die [Rückgabecodes](GLOSSAR.md#prüfen-und-bereitstellen). Verwende jeweils

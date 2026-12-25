@@ -113,7 +113,9 @@ requirements() {
     ruby -ryaml -e 'YAML.safe_load("ok")' 2>/dev/null || { echo "[FEHLT] Ruby YAML"; missing=1; }
   fi
   for tool in shellcheck gitleaks; do
-    if command -v "$tool" >/dev/null; then echo "[OK] $tool"; else echo "[Optional fehlt] $tool"; fi
+    if [[ $tool == gitleaks && $(git config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
+      echo "[Konfiguriert] Gitleaks über Docker"
+    elif command -v "$tool" >/dev/null; then echo "[OK] $tool"; else echo "[Optional fehlt] $tool"; fi
   done
   return "$missing"
 }

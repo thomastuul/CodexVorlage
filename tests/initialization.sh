@@ -45,4 +45,4 @@ chmod +x bin/gitleaks
 status=0
 output=$(PATH="$PWD/bin:$PATH" ./scripts/check.sh --secrets 2>&1) || status=$?
 [[ $status == 1 && $output != *TESTDETAIL* ]]
-[[ $(<calls) == $'git . --redact --exit-code 23\ndir . --redact --exit-code 23' ]]
+[[ $(<calls) == $'git . --log-opts=--all --full-history -m --redact --exit-code 23\ndir . --redact --exit-code 23' ]]
