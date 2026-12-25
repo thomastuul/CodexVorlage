@@ -2,8 +2,30 @@
 
 ## Unveröffentlicht
 
+## v1.1.0 – 25.12.2026
+
+### Neue Funktionen und Beispiele
+
+- Ein geführter Einstieg für Menschen ohne Programmiererfahrung hilft bei
+  der Planung von Software, Büchern und Videoreihen. Ein Haushaltsbuch sowie
+  kleine API- und Sortierbeispiele lassen sich lokal ausprobieren.
+- Die Vorlage unterstützt Codex, Claude Code, Gemini CLI, GitHub Copilot,
+  Cursor und OpenCode. Ein Skript richtet die benötigten Hinweise ein. Die
+  wiederverwendbaren Anleitungen liegen zentral in `skills/`.
+- Die Dokumentation bietet eine englische Einführung, ein Glossar, Diagramme
+  für helle und dunkle Ansichten sowie Links zu Projektseite, Live-Demo und
+  Erklärvideos.
+- Die Vorlagenprüfung vergleicht den Inhalt des Git-Archivs mit der
+  vorgesehenen Dateiliste und prüft auf versehentlich enthaltene Website-Dateien.
+- Die lokale Gitleaks-Prüfung lässt sich auch über Docker ausführen. Sie prüft
+  das Arbeitsverzeichnis und die lokale Git-Historie.
+
+### Projektstand und Lizenz
+
 - Die Projektregeln sehen vor, dass die KI nach wesentlichen Arbeiten den
   Projektstand festhält und bei einem Chatwechsel prüft.
+- Leere Muster für Projektplan und Übergabe gehören zur Vorlage. Die
+  Pflegenotizen des Vorlagenprojekts sind vom Download ausgeschlossen.
 - Die Einrichtung trennt Vorlagenlizenz und Herkunft von der Lizenz und
   Namensnennung für eigene Inhalte.
 
