@@ -1,6 +1,10 @@
 require "yaml"
 
 files = File.readlines("scripts/template-files.txt", chomp: true)
+# Maintenance files are checked in the source tree only. The copy list
+# deliberately excludes them so new projects start with blank templates.
+maintenance = %w[.gitattributes docs/entwicklung/PROJEKTPLAN.md docs/entwicklung/UEBERGABE.md]
+files.concat(maintenance) if maintenance.any? { |file| File.file?(file) }
 if File.exist?(".git")
   tracked = IO.popen(["git", "ls-files", "-z"], &:read).split("\0")
   abort "Git-Dateiliste nicht lesbar" unless $?.success?

@@ -23,6 +23,16 @@ Die Datei `.template-state` zeigt an, dass die Einrichtung noch offen ist. Mit
 `.local-only` wählst du lokale Prüfungen. Ein Workflow ist ein automatischer
 Ablauf, etwa für Tests auf GitHub.
 
+### Entwicklungsnotizen der Vorlage
+
+Bei einer Git-Kopie können unter `docs/entwicklung/` der Projektplan und
+die Übergabe zur Vorlagenpflege liegen. Sie gehören nicht zum eigenen
+Projektstand. Verwende dafür `docs/PROJECT_PLAN.md` und `docs/UEBERGABE.md`.
+Übernimm beim Kopieren nur die Dateien aus `scripts/template-files.txt`.
+Beim Einrichten direkt im Klon kläre die Entfernung der beiden
+Pflegenotizen und der zugehörigen Exportregeln vorab. Lösche keine
+eigenen Inhalte. Git-Archive schließen die beiden Notizen bereits aus.
+
 ## 2. In Vorbereitung
 
 Berücksichtige die [Assistentenauswahl](ASSISTENTEN.md). Zeige die Vorschau vor
