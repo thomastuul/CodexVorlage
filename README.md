@@ -9,7 +9,7 @@ Chats und KI-Assistenten hinweg.
 
 **Kostenlos und Open Source** · Für KI-Dienste können Kosten anfallen.
 
-[**Projektwebseite**](https://thomastuul.github.io/KI-Projektvorlage/) ·
+[**Projektwebseite**](https://ki-projektvorlage.boersenfundament.de/) ·
 [Eigenes Projekt starten](#projekt-starten) · [English](docs/English.md)
 
 [**▶ Video ansehen · 1:24 Min.**][video]
@@ -19,7 +19,7 @@ Chats und KI-Assistenten hinweg.
 Am Beispiel einer Videoreihe siehst du, wie du deinen Plan im Projektordner
 festhältst und im nächsten Chat mit der Übergabe weiterarbeitest.
 
-[video]: https://thomastuul.github.io/KI-Projektvorlage/#video
+[video]: https://ki-projektvorlage.boersenfundament.de/#video
 [standbild]: docs/assets/video.jpg
 
 ## Was macht diese Vorlage besonders?
