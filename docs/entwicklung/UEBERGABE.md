@@ -15,9 +15,9 @@ Behandlung von Lizenz und Autorenschaft. Die Pflegenotizen liegen
 getrennt von den Mustern und sind vom Git-Archiv ausgeschlossen.
 
 Die leeren Muster gehören zum Download. Verwende für die Vorlagenpflege
-nur die beiden Dateien in diesem Ordner. Der Branch `gh-pages` leitet zur
-[Projektseite](https://ki-projektvorlage.boersenfundament.de/) weiter.
-Die Seite und ihre Filme werden getrennt gepflegt.
+nur die beiden Dateien in diesem Ordner. Die
+[Projektseite](https://ki-projektvorlage.boersenfundament.de/) und ihre Filme
+werden getrennt gepflegt. Die frühere GitHub-Pages-Weiterleitung ist abgeschaltet.
 
 ## Prüfen und fortsetzen
 
