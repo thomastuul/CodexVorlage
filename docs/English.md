@@ -8,7 +8,7 @@ project folder, across chats and AI assistants.
 
 The template is free and open source. AI services may charge fees.
 
-[**Website**](https://thomastuul.github.io/KI-Projektvorlage/?lang=en) ·
+[**Website**](https://ki-projektvorlage.boersenfundament.de/?lang=en) ·
 [Start a project](#start-a-project) · [Deutsch](../README.md)
 
 [**▶ Watch the video in English · 1:24**][video]
@@ -18,7 +18,7 @@ The template is free and open source. AI services may charge fees.
 See how to plan a photography series, save your decisions and pick up
 where you left off in a new chat. English subtitles are available.
 
-[video]: https://thomastuul.github.io/KI-Projektvorlage/?lang=en#video
+[video]: https://ki-projektvorlage.boersenfundament.de/?lang=en#video
 [preview]: assets/video-en.jpg
 
 ## What makes this template useful?
