@@ -1,27 +1,27 @@
 # Vom Muster zum eigenen Projekt
 
-> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
-> Schritte deinem Assistenten übertragen.
-> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
-
-![Von der Vorlage über die Diagnose zum geprüften Projekt](assets/initialisierung.svg)
+Diese Anleitung richtet sich an die KI, die eine vollständige Kopie der
+Vorlage einrichtet. Der [Projektablauf](PROJEKTABLAUF.md) erklärt, was ihr
+vorher vereinbart. Für eine einzelne Aufgabe im Chat genügt ein kurzes
+Gespräch. Ein vorhandenes Projekt beginnt mit der
+[Bestandsaufnahme](../prompts/uebernahme.md). Respektiere dort die gewählten
+Teile und die vorhandene Ordnung.
 
 ## 1. Vorlage
 
-Arbeite in einer eigenen Kopie. Bei einem ZIP ohne Git-Historie gibt es noch
-keinen Branch und kein `origin`. Halte das fest und kläre vor Git-Schritten, ob
-eine Versionsverwaltung eingerichtet werden soll. Prüfe bei einem vorhandenen
-[Git-Projekt](GLOSSAR.md#änderungen-gemeinsam-bearbeiten) den aktuellen Stand.
-Prüfe dabei die Arbeitskopie, den Entwicklungszweig (Branch) und die Adresse des
-entfernten Repositorys `origin` lokal. Ändere die Adresse des entfernten
-Repositorys nur mit Auftrag. Verwende für einen ersten Versuch
-`./scripts/check.sh --minimal`. Für die Weiterentwicklung der Vorlage brauchst
-du `./scripts/check.sh --template` mit Git und Ruby samt
-YAML-Standardbibliothek.
+Öffne eine eigene Kopie. Prüfe zuerst lesend den Ordner, die verfügbaren
+Rechte, eigene Inhalte und den aktuellen Stand. Eine ZIP-Kopie ohne eigenes
+Git hat keinen eigenen Branch und kein `origin`. Verwende auch kein zufällig
+übergeordnetes Repository. Kläre vor Git-Schritten, ob Versionsverwaltung
+gewünscht ist. Prüfe bei vorhandenem Git die Arbeitskopie, den Branch und die
+Adresse von `origin` lokal. Ändere das Ziel nur mit Auftrag.
 
-Die Datei `.template-state` zeigt an, dass die Einrichtung noch offen ist. Mit
-`.local-only` wählst du lokale Prüfungen. Ein Workflow ist ein automatischer
-Ablauf, etwa für Tests auf GitHub.
+`.template-state` bedeutet, dass die Einrichtung offen ist. Vereinbare nur
+die benötigten Werkzeuge. Für ein Buch, eine Recherche oder eine Reihe von
+Drehbüchern reicht meist ein **Basisprojekt**. Technische Arbeiten mit
+wiederholbaren Tests verwenden das Profil **mit Projektprüfungen**. Bei
+Mischprojekten zählen die tatsächlichen Prüfaufgaben. Gehe bei einer Pause
+vom vorhandenen Stand aus und erhalte alle bisherigen Ergebnisse.
 
 ### Entwicklungsnotizen der Vorlage
 
@@ -35,15 +35,40 @@ eigenen Inhalte. Git-Archive schließen die beiden Notizen bereits aus.
 
 ## 2. In Vorbereitung
 
-Berücksichtige die [Assistentenauswahl](ASSISTENTEN.md). Zeige die Vorschau vor
-der Bestätigung und richte danach nur bestätigte Assistenten ein. Bei offener
-Auswahl bleibt die Einrichtung unverändert.
+### Gemeinsame Schritte
 
-Kläre Zweck, Nutzer, ersten Ablauf, bewusst ausgeschlossene Aufgaben, Werkzeuge,
-Daten und Erfolgskriterien. Lass den Umfang vor der Umsetzung bestätigen.
-Solange eine Entscheidung echte Tests verhindert, behalte `.template-state` und
-beschreibe den nächsten Schritt. Die Diagnose erkennt die Vorbereitung unter
-anderem an ausgefüllten Dokumenten, Projektprüfung oder `.local-only`.
+1. Stelle Ziel, erstes Ergebnis, Grenzen, Zuständigkeiten und Prüfkriterien
+   vor. Zeige die geplanten Dateien einschließlich der versteckten Dateien,
+   Kosten, Datenwege, Risiken und möglichen Installationen. Kläre auch Nutzung
+   und Weitergabe. Warte vor Änderungen auf die Bestätigung des Umfangs.
+2. Richte nur die [gewählten Assistenten](ASSISTENTEN.md) ein. Zeige vor
+   der Bestätigung eine Vorschau. Ohne Terminal liste die geplanten Verweise
+   im Gespräch auf. Eine offene Auswahl darf die Arbeit nicht verhindern.
+3. Passe README und Arbeitsregeln an. Bewahre gemeinsame Regeln, ersetze
+   veraltete Hinweise auf die Vorlagenpflege. Trage in den
+   [Plan](PROJECT_PLAN.md) mindestens Ziel, erstes Ergebnis und Abnahme ein.
+   Ergänze bei Bedarf Meilensteine, Entscheidungen und offene Aufgaben.
+   Lege nur benötigte Fachordner an. Ersetze in den verwendeten Mustern alle
+   `[…]` durch konkrete Angaben oder „noch offen“. Streiche ungenutzte
+   Musterteile. Erhalte fremde Notizen und Startaufträge.
+4. Fülle vor dem Abschluss die [Übergabe](UEBERGABE.md) aus. Nenne etwa
+   „Stand“ und „Nächster Schritt“ wie in diesem Kurzbeispiel. Die erste
+   Zeile nennt auch vor dem ersten Entwurf einen überprüfbaren Stand.
+
+   ```markdown
+   - Stand: Gliederung für drei Kapitel vereinbart. Das Vorwort ist noch offen.
+   - Nächster Schritt: Für Kapitel eins eine kurze Leseszene entwerfen.
+
+   ## Neuer Chat
+
+   Lies AGENTS.md, docs/PROJECT_PLAN.md und docs/UEBERGABE.md.
+   Gleiche den Stand mit Dateien und Entscheidungen ab. Was ist als Nächstes
+   sinnvoll? Ändere nichts und übernimm keine früheren Freigaben.
+   ```
+
+   Die Skripte erkennen auch `- Status:`, `- Next step:` und `## New chat`.
+   Behalte im Auftrag alle drei Dateipfade. Die Prüfung kontrolliert die Form.
+   Vergleiche den Inhalt selbst mit der tatsächlichen Arbeit.
 
 ### Herkunft der Vorlage und eigene Angaben
 
@@ -73,18 +98,37 @@ erst nach Bestätigung in der Projektkopie aus.
 
 ### Betrieb und Prüfungen
 
-![Lokale Prüfungen und GitHub Actions im Vergleich](assets/betriebsart.svg)
+Wähle genau einen der folgenden Wege. Verschiebe beim lokalen Betrieb
+die mitgelieferte `.github/workflows/ci.yml` nach `docs/ci.yml.example`,
+sofern dort noch keine Datei liegt. In beiden lokalen Varianten darf kein
+YAML-Workflow aktiv bleiben. Bei eigenen Workflows, einer abweichenden
+Prüfung oder belegten Zielen halte an und kläre die Übernahme. Gehe diese
+Schritte auch ohne Terminal im Dateimanager oder mit dem Assistenten durch.
 
-1. Passe README, Projektregeln und Pfade an. Ersetze beide Dokumentvorlagen in
-   `docs/` für Architektur und Projektplan durch konkrete Inhalte.
-2. Wähle den Betrieb. Lokal verschiebst du die mitgelieferte
-   `.github/workflows/ci.yml` nach `docs/ci.yml.example` ohne etwas zu
-   überschreiben und legst im obersten Projektordner die Datei `.local-only` an.
-   GitHub verwendet die aktive Workflowdatei ohne `.local-only`. Im lokalen
-   Modus dürfen keine YAML-Workflows aktiv bleiben. Für optionale GitHub Actions
-   verwende das GitHub-Profil. Andere Plattformen verwenden zunächst lokale
-   Prüfungen.
-3. Für GitHub benötigst du Ruby mit YAML-Unterstützung lokal und im Runner.
+#### Basisprojekt
+
+Lege im obersten Ordner die leere Datei `.basisprojekt` an. Du kannst
+versteckte Dateien im Dateimanager einblenden. Prüfe die genaue Endung.
+Lass `.local-only`, `scripts/project-check.sh` und `docs/PRUEFNACHWEIS.md`
+weg. Ein vorhandenes Prüfverfahren darf dabei nicht verloren gehen.
+Das Architekturmuster bleibt ungenutzt. Es sind keine Skripte erforderlich.
+
+Öffne README, Plan und Übergabe. Folge ihren Verweisen und prüfe mit einem
+neuen Chat oder selbst, ob der nächste Schritt ohne das erste Gespräch klar
+ist. Vergleiche die Antwort mit dem Plan. Eine noch ausstehende fachliche
+Abnahme muss als offen erscheinen. Halte das Ergebnis in der Übergabe fest.
+Weiter zum [Abschluss](#3-abschluss).
+
+#### Mit Projektprüfungen
+
+1. Dokumentiere Aufbau, Datenflüsse und Schnittstellen in `docs/ARCHITECTURE.md`.
+   Kläre offene Werkzeugentscheidungen, die sinnvolle Tests verhindern.
+   Bewahre bis dahin `.template-state`.
+2. **Lokal** gilt die oben beschriebene Verschiebung. Lege `.local-only`
+   ohne `.basisprojekt` an. Für andere Plattformen kannst du mit diesen lokalen
+   Prüfungen beginnen. Gehe direkt zu Schritt 4.
+3. **GitHub** verwendet die aktive Workflowdatei ohne beide lokalen Marker.
+   Git und Ruby mit YAML-Unterstützung sind lokal und im Runner erforderlich.
    Behalte die Ereignisse push und pull_request und den verpflichtenden Job
    verify. Behalte genau einen Checkout mit vollständiger Historie
    (fetch-depth 0) vor der Prüfung. Lasse ref, repository, path und
@@ -127,15 +171,23 @@ erst nach Bestätigung in der Projektkopie aus.
 
 ## 3. Abschluss
 
-Entferne `.template-state` erst nach dem erwarteten Ergebnis beider Tests und
-Freigabe. Führe `./scripts/doctor.sh` und `./scripts/check.sh` erneut aus. Nur
-bei Erfolg beider Befehle ist die Einrichtung abgeschlossen. Ohne
-`.template-state` und mit offenen Punkten lautet der Status „Unvollständig“.
-`.local-only` mit aktiven Workflows ergibt „Ungültig“. Bei Fehlern berichte den
-konkreten Hinderungsgrund und setze die Einrichtung fort. Das Fehlen von
-`.template-state` allein belegt keinen Erfolg.
+Zeige die Ergebnisse der Einrichtung und offene Punkte. Hol die gesonderte
+Freigabe zum Entfernen von `.template-state` ein. Entferne die Datei erst,
+wenn die gemeinsamen Schritte und die Prüfung des gewählten Profils erfolgt
+sind. Eine genehmigte Einrichtung ist keine Abnahme späterer Arbeitsergebnisse.
 
-Halte den erreichten Stand, die tatsächlichen Prüfergebnisse und offene
-Entscheidungen in `docs/UEBERGABE.md` fest. Prüfe vor jeder Weitergabe mit dem
+- **Basisprojekt** – Prüfe die Unterlagen und den Wiedereinstieg wie oben
+  beschrieben. Wenn die Werkzeuge vorhanden sind, kannst du zusätzlich
+  `./scripts/doctor.sh` und `./scripts/check.sh` ausführen.
+- **Mit Projektprüfungen** – Nach beiden erwarteten Testfällen und der
+  Freigabe müssen `./scripts/doctor.sh` und `./scripts/check.sh` erfolgreich
+  sein. Die Diagnose allein führt keine Projekttests aus.
+
+Bei Fehlern bleibt die Einrichtung offen. Melde den Hinderungsgrund und
+setze beim letzten bestätigten Stand fort. Fehlende Unterlagen nach dem
+Entfernen des Markers führen bei der Diagnose zu „Unvollständig“,
+widersprüchliche Profile zu „Ungültig“. Halte die tatsächlichen Ergebnisse,
+ungeprüfte Punkte und den nächsten Schritt in `docs/UEBERGABE.md` fest.
+Prüfe vor jeder Weitergabe mit dem
 [Veröffentlichungsauftrag](../prompts/veroeffentlichung.md), welche Rechte und
 Hinweise für die enthaltenen Dateien gelten.

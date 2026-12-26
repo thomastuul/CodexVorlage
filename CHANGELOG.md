@@ -2,6 +2,23 @@
 
 ## Unveröffentlicht
 
+### Geplant für 2.0
+
+- Ein gemeinsamer Einstieg führt zum Kennenlernen, zu einem neuen Vorhaben,
+  zur Übernahme, zur Fortsetzung oder zur Hilfe. Der [Projektablauf](docs/PROJEKTABLAUF.md)
+  verbindet Planung, überprüfbare Etappen, Abnahme und Abschluss.
+- Ein Basisprojekt funktioniert ohne Terminal. Lokale und von GitHub geprüfte
+  Projekte behalten technische Tests und Gegenprobe.
+- **Umstieg erforderlich** – Die Einrichtung prüft nun auch eine ausgefüllte
+  Übergabe mit Startauftrag sowie lokale Dateilinks. Bestehende Projekte
+  folgen dem [Umstieg von 1.x](docs/RELEASE.md#von-1x-zu-20).
+- Das [Fotoprojekt](docs/examples/fotografie/README.md) und seine
+  [englische Fassung](docs/examples/fotografie/en/README.md) zeigen die
+  Wiederaufnahme mit und ohne vollständige Unterlagen.
+- Die Vorlagenprüfung funktioniert in entpackten Kopien und meldet fehlendes
+  Python. Der Archivtest vergleicht den ausgelieferten Bestand mit der
+  Kopierliste, prüft wichtige Rechte und erkennt fehlende Pfade.
+
 ## v1.1.0 – 25.12.2026
 
 ### Neue Funktionen und Beispiele
@@ -37,7 +54,7 @@
 
 - GitHub Actions verwendet den festgelegten Commit von
   [Checkout v7.0.1](https://github.com/actions/checkout/releases/tag/v7.0.1).
-  Die die mit Git erfassten Änderungen (Diff)-Prüfung unterscheidet Pull
+  Die Prüfung der mit Git erfassten Änderungen unterscheidet Pull
   Requests, Pushes und neue Branches.
 - Die Workflowprüfung weist unpassende Prüfmodi und fehlende Vergleichswerte
   zurück. Bestehende GitHub-Projekte müssen ihren Workflow anpassen.

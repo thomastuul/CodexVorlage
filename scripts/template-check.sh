@@ -42,12 +42,13 @@ if [[ -e prompts/feature.md || -e prompts/debugging.md \
   exit 1
 fi
 
-for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md; do
+for document in docs/ARCHITECTURE.md docs/PROJECT_PLAN.md docs/UEBERGABE.md; do
   has_content "$document" || { echo "$document ist leer." >&2; exit 1; }
+  grep -Fq '[…]' "$document" || { echo "$document muss ein unausgefülltes Muster bleiben." >&2; exit 1; }
 done
 workflow_ready --template
 ./docs/examples/minimal/test.sh
-for suite in tests/{assistants,ci-check,doctor,documentation,end-to-end,initialization,secrets,project-check,template-check}.sh; do
+for suite in tests/{assistants,ci-check,doctor,documentation,end-to-end,initialization,profiles,secrets,project-check,template-check}.sh; do
   bash "$suite"
 done
 

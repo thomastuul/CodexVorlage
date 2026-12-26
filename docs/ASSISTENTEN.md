@@ -26,7 +26,9 @@ Testdateien und ändere nichts.
 
 Bei Erfolg
 [starte das Interview](../EINSTEIGER.md#3-starte-dein-eigenes-projekt). Fehlt
-der Zugriff, beginne mit dem folgenden Auftrag.
+der Zugriff, kopiere den ersten Textblock aus dem
+[Startauftrag](../prompts/einsteiger.md) in den Chat. Ergänze bei Bedarf
+bereinigte Auszüge. Entwürfe im Chat speicherst du selbst.
 
 ## Für den Assistenten
 
@@ -42,6 +44,11 @@ Ohne Dateizugriff gibst du die Regeln und die gewählte Anleitung als Text mit.
 Prüfe vor der Weitergabe, ob sie vertrauliche Projektdaten enthalten.
 
 ## Einrichtung in der Kopie der Vorlage
+
+Für ein Basisprojekt genügt der obige Auftrag. Lass die KI vor dem
+Einrichten beschreiben, welche Dateien sie lesen und gegebenenfalls anlegen
+würde. Falls ihr auf den Katalog oder eigene Verweise zurückgreift, prüft in
+einem neuen Chat, ob die KI den nächsten Schritt und die Grenzen erklären kann.
 
 ![So erhalten die Assistenten Regeln und Arbeitsanleitungen (Skills)](assets/assistenten.svg)
 
@@ -70,8 +77,9 @@ du den zweiten erlaubst. Dieses Beispiel richtet drei Assistenten ein.
   [OpenCode](https://opencode.ai/docs/rules/).
 - `local` nutzt den obigen Auftrag ohne zusätzliche Dateien.
 
-Wiederhole den Aufruf, um weitere Assistenten hinzuzufügen. Bestehende
-Einrichtungen bleiben erhalten. Bei abweichenden Zieldateien bricht die Vorschau
+Wiederhole den Aufruf, um weitere Assistenten hinzuzufügen. Die Vorschau
+meldet passende Dateien als „Bereits eingerichtet“. Sie bleiben erhalten.
+Bei abweichenden Zieldateien bricht die Vorschau
 ab. Prüfe dann die vorhandenen Regeln und ergänze fehlende Verweise nach
 Freigabe manuell. Prüfe nach einem Wechsel in einer neuen Sitzung, ob der
 Assistent die Projektregeln und den passenden Ablauf wiedergeben kann.

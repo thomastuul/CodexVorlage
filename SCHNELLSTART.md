@@ -1,222 +1,142 @@
 # Schnellstart mit KI-Assistenten
 
-Zum ersten Mal hier? [Haushaltsbuch im Browser öffnen](EINSTEIGER.md) oder
-[ein vorhandenes Projekt übernehmen](prompts/uebernahme.md). Der Minimal-Modus
-ist für einen eigenen Versuch mit Bash gedacht.
-
-Das [Glossar](docs/GLOSSAR.md) erklärt die Fachbegriffe in den Aufträgen.
-
-Öffne eine eigene Kopie der Vorlage im KI-Assistenten deiner Wahl. Für ein neues
-Projekt beginne mit dem Interview oder wähle weiter unten einen Projektauftrag
-und ersetze die Platzhalter `[…]`. Für einen ersten Versuch reicht der
-[Minimal-Modus](#minimal-modus).
-
-[Assistenten einrichten](docs/ASSISTENTEN.md) erklärt die Mehrfachauswahl und
-den Einstieg mit Codex, Claude Code, Gemini CLI, GitHub Copilot, Cursor,
-OpenCode oder einem lokalen Modell.
-
-![Beispiel, neues oder vorhandenes Projekt wählen](docs/assets/einstieg.svg)
+[Beispiel kennenlernen](docs/examples/fotografie/README.md) ·
+[Neu starten](EINSTEIGER.md) · [Bestehendes übernehmen](prompts/uebernahme.md) ·
+[Fortsetzen](prompts/weiterarbeiten.md) · [Hilfe](docs/HILFE.md)
 
 ## Geführter Einstieg
 
-Dieser Weg eignet sich, wenn Projektumfang oder technische Entscheidungen noch
-nicht vollständig feststehen. Der Assistent stellt die Fragen einzeln, erläutert
-bei Bedarf Auswahlmöglichkeiten und fasst den geplanten Umfang zusammen. Bis zu
-deiner Bestätigung werden keine Dateien geändert.
+Öffne eine [eigene Kopie](EINSTEIGER.md#1-hol-dir-eine-eigene-kopie).
+Beschreibe dein Vorhaben frei oder sende den gemeinsamen Startauftrag.
 
 ```text
-Hilf mir Schritt für Schritt, mit dieser Vorlage mein eigenes Projekt
-einzurichten.
-
-Lies zuerst prompts/gefuehrte-initialisierung.md und folge der dort
-beschriebenen Vorgehensweise. Prüfe zunächst den Stand der Projekteinrichtung
-und stelle mir danach die nötigen Fragen einzeln in Alltagssprache.
-Akzeptiere „noch offen“ als Antwort und erkläre
-technische Auswahlmöglichkeiten kurz, wenn ich sie noch nicht beurteilen kann.
-
-Fasse Ziel, bewusst ausgeschlossene Aufgaben, Entscheidungen, vorgesehene
-Dateiänderungen, Kriterien für die erfolgreiche Umsetzung und Risiken
-zusammen. Ändere keine Dateien, bevor ich diese Zusammenfassung ausdrücklich
-bestätigt habe.
+Lies prompts/einsteiger.md und führe mich durch den passenden Einstieg.
+Stelle mir jeweils nur eine Frage. Ändere erst nach meiner ausdrücklichen
+Bestätigung etwas.
 ```
 
-## Minimal-Modus
+[Ohne Dateizugriff den Auftrag selbst einfügen](prompts/einsteiger.md) ·
+[Assistenten auswählen](docs/ASSISTENTEN.md)
 
-Du kannst eine Idee lokal ausprobieren, bevor du dich für ein Buildsystem
-(Werkzeug zum Erstellen der Software) oder Testwerkzeug entscheidest. Sende zum
-Beispiel diesen Auftrag an deinen Assistenten:
+Der [Projektablauf](docs/PROJEKTABLAUF.md) führt durch acht Phasen.
+Du kannst bei der passenden Phase einsteigen.
 
-```text
-Zeige mir im Minimal-Modus, wie ein kleines Bash-Skript einen Namen begrüßt.
-Erstelle in examples/ ein neues Beispiel mit der Endung .sh. Überschreibe
-keine Dateien. Lass .template-state, die automatischen Prüfungen (CI) und
-Projektunterlagen unverändert. Führe ./scripts/check.sh --minimal aus. Starte
-das Beispiel mit dem Namen Ada und prüfe, ob es genau „Hallo, Ada!“ ausgibt.
-Berichte beide Ergebnisse.
-```
+1. **Einstieg** – Kläre, wo du stehst.
+2. **Verstehen** – Beschreibe das Ziel und was erhalten bleiben muss.
+3. **Planen** – Vereinbare ein erstes Ergebnis und die Abnahme.
+4. **Einrichten** – Wähle eine passende Ablage und gib den Umfang frei.
+5. **Umsetzen** – Erstelle gemeinsam mit der KI einen Entwurf.
+6. **Prüfen** – Vergleiche ihn mit dem Ziel und entscheide über die Fassung.
+7. **Sichern** – Halte den Stand fest und prüfe deine Sicherung.
+8. **Abschließen** – Bestätige das Ergebnis oder vereinbare die Fortsetzung.
 
-`./scripts/check.sh --minimal` funktioniert auch dann, wenn die
-Kennzeichnungsdatei `.template-state` noch vorhanden ist. Das Skript prüft
-Struktur, die mit Git erfassten Änderungen (Diff) und Bash-Syntax. Die Beispiele
-unter `examples/*.sh` werden dabei nur auf Syntax geprüft. Erst der separate
-Aufruf zeigt, ob die Ausgabe stimmt.
-
-Offene Punkte bei `./scripts/doctor.sh` und der Abbruch von `./scripts/check.sh`
-sind in dieser Phase zu erwarten. Bevor du mit der Projektentwicklung beginnst,
-folge der
-[Checkliste zur Projekteinrichtung](README.md#checkliste-zur-projekteinrichtung).
-Bei den folgenden Aufträgen steht CI für automatische Prüfungen. Ein
-Testframework hilft dir, Tests zu schreiben und auszuführen. Ein Linter prüft
-den Code auf mögliche Fehler.
-
-## C++-Projekt
-
-```text
-Richte mein C++-Projekt gemäß docs/INITIALISIERUNG.md ein.
-Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Geräte und Betriebssysteme: […]
-CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
-Projektname: […]
-Zweck in einem Satz: […]
-Hauptnutzer und wichtigster Anwendungsfall: […]
-Erste eigenständig nutzbare Funktion: […]
-C++-Standard: […]
-Buildsystem: CMake oder noch offen: […]
-Testframework: Catch2, GoogleTest oder noch offen: […]
-Codeprüfung und Formatierung: clang-tidy, clang-format oder noch offen: […]
-Externe Systeme oder sensible Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
-
-Verwende nur die ausgewählten Werkzeuge. Ohne echte Tests bleibt
-.template-state erhalten. Prüfe, ob die Tests im Normalfall bestehen und
-absichtliche Fehler erkennen. Entferne .template-state erst danach und mit
-meiner ausdrücklichen Zustimmung. Halte an, solange notwendige Entscheidungen
-ausstehen.
-```
-
-## Java-Projekt
-
-```text
-Richte mein Java-Projekt gemäß docs/INITIALISIERUNG.md ein.
-Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Geräte und Betriebssysteme: […]
-CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
-Projektname: […]
-Zweck in einem Satz: […]
-Hauptnutzer und wichtigster Anwendungsfall: […]
-Erste eigenständig nutzbare Funktion: […]
-Java-Version: […]
-Buildsystem: Maven, Gradle oder noch offen: […]
-Testframework: JUnit oder noch offen: […]
-Codeprüfung und Formatierung (Checkstyle, Spotless, Error Prone oder offen): […]
-Externe Systeme oder sensible Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
-
-Füge Frameworks (Grundgerüste wie Spring) nur mit meiner Zustimmung hinzu.
-Prüfe, ob die Tests im Normalfall bestehen und absichtliche Fehler erkennen.
-Entferne .template-state erst danach und mit meiner ausdrücklichen Zustimmung.
-Halte an, solange notwendige Entscheidungen ausstehen.
-```
-
-## Webentwicklungs-Projekt
-
-```text
-Richte mein Webentwicklungs-Projekt gemäß docs/INITIALISIERUNG.md ein.
-Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Geräte und Betriebssysteme: […]
-CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
-Projektname: […]
-Zweck in einem Satz: […]
-Hauptnutzer und wichtigster Anwendungsfall: […]
-Erste eigenständig nutzbare Funktion: […]
-Frontend, Backend oder Fullstack: […]
-Sprache und Umgebung (TypeScript, JavaScript, Python, Java oder offen): […]
-Frameworks: […]
-Paketmanager und Buildsystem: npm, pnpm, uv, Maven oder noch offen: […]
-Testarten: Unit, Integration, End-to-End oder noch offen: […]
-Codeprüfung und Formatierung: […]
-Browser- oder API-Prüfungen: […]
-Externe Systeme, Authentifizierung oder sensible Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
-
-Dokumentiere Übergänge zwischen Bereichen mit unterschiedlichen
-Sicherheitsanforderungen, Schnittstellen und sensible Daten in
-docs/ARCHITECTURE.md. Lege für offene Werkzeugfragen keine Dateien an. Prüfe,
-ob die Tests im Normalfall bestehen und absichtliche Fehler erkennen. Entferne
-.template-state erst danach und mit meiner ausdrücklichen Zustimmung. Halte
-an, solange notwendige Entscheidungen ausstehen.
-```
-
-## Videoprojekt
-
-```text
-Richte mein Videoprojekt gemäß docs/INITIALISIERUNG.md ein.
-Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Geräte und Betriebssysteme: […]
-CI, externe Dienste und erlaubte Netzwerkzugriffe: […]
-Projektname: […]
-Zweck in einem Satz: […]
-Hauptnutzer und wichtigster Anwendungsfall: […]
-Erste eigenständig nutzbare Funktion: […]
-Art des Projekts: Videopipeline, Schnittautomation, Rendering,
-  Lernvideo oder noch offen: […]
-Sprache und Umgebung (Python, Node.js, C++, Shell oder offen): […]
-Wichtige Werkzeuge: ffmpeg, Blender, Manim, MoviePy oder noch offen: […]
-Ein- und Ausgaben: […]
-Testbare Qualitätskriterien: Dateiformat, Dauer, Auflösung, Tonspur
-  oder noch offen: […]
-Umgang mit großen Mediendateien und erzeugten Dateien: […]
-Externe Systeme oder sensible Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
-
-Erzeuge keine Beispielmedien oder großen Binärdateien. Dokumentiere Ein- und
-Ausgaben sowie erzeugte Dateien in Architektur und Projektplan. Prüfe mit
-kleinen reproduzierbaren Fällen ohne große Mediendateien. Prüfe, ob die Tests
-im Normalfall bestehen und absichtliche Fehler erkennen. Entferne
-.template-state erst danach und mit meiner ausdrücklichen Zustimmung. Halte
-an, solange notwendige Entscheidungen ausstehen.
-```
+Eine einmalige Aufgabe kann ganz im Chat bleiben. Wiederhole für weitere
+Etappen die Schritte 5 bis 7. Standardmäßig führt dich die KI durch jeden
+Schritt. Du kannst sie auch **selbstständig** ein vereinbartes Arbeitspaket
+oder **weitgehend autonom** mehrere Etappen bearbeiten lassen. Die Grenzen
+deiner Freigabe bleiben bestehen.
 
 ## Wenn die Werkzeugwahl noch unklar ist
 
-```text
-Hilf mir, diese KI-Projektvorlage für ein neues Projekt vorzubereiten, ohne
-sie schon vollständig einzurichten.
+Beginne beim gewünschten Ergebnis. Für ein **Basisprojekt** reichen
+Projektplan, Übergabe und eine fachliche Prüfung. Eine komplette Kopie
+richtest du mit der [Anleitung zur Einrichtung](docs/INITIALISIERUNG.md)
+ein. Dafür brauchst du im Basisprojekt weder Bash noch Git.
 
-Projektidee: […]
-Zielnutzer: […]
-Wahrscheinlich verwendete Sprache oder Ausführungsumgebung: […]
-Noch unklare Werkzeugentscheidung: […]
-Besondere Risiken oder Grenzen: […]
+Für ein Projekt **mit Projektprüfungen** vereinbart ihr zusätzlich die
+Werkzeuge, wiederholbare Tests und den Betrieb lokal oder auf GitHub.
+Teste einen gültigen und einen absichtlich fehlerhaften Fall in getrennten
+Kopien. Prüfe den Nachweis, bevor du den Abschluss der Einrichtung freigibst.
+[Prüfanleitung](docs/PRUEFUNGEN.md) · [Glossar](docs/GLOSSAR.md)
 
-Lies README.md, SCHNELLSTART.md, AGENTS.md, docs/ARCHITECTURE.md,
-docs/PROJECT_PLAN.md und scripts/check.sh. Schlage eine kurze Reihenfolge für
-die Einrichtung vor und nenne die Entscheidungen, die vor dem Entfernen von
-.template-state getroffen werden müssen. Bearbeite keine Dateien, außer ich
-bestätige den vorgeschlagenen Umfang.
+In einer vollständigen Kopie prüfst du bei beiden Varianten die erste
+Übergabe. Gib das Entfernen von `.template-state` erst nach den vereinbarten
+Prüfungen gesondert frei. Prüfe danach erneut den eingerichteten Stand.
+
+Die folgenden Beispiele ergänzen den Startauftrag. Ersetze die Details
+durch deine eigenen. Ungeklärtes kann offenbleiben.
+
+## Buchprojekt
+
+„Ich schreibe einen Reiseführer für Familien. Plane eine erste Seite mit
+einer kurzen Route und einer Alternative bei Regen. Prüfe mit mir, ob jemand
+anhand des Texts Start, Ziel und beide Wege findet. Lass die übrigen Kapitel
+noch offen.“
+
+## Videoprojekt
+
+„Ich möchte sechs Fotolektionen produzieren. Plane ein Drehbuch für eine
+Minute. Vor dem Dreh will ich die Übung mit einer Testperson ausprobieren.
+Erzeuge noch keine Medien.“
+
+[Zum Drehbuch und der Übergabe](docs/examples/fotografie/README.md)
+
+## Kombiniertes Projekt
+
+„Zum Buch soll es kurze Videos und eine Webseite geben. Plane zuerst
+eine gemeinsame Übung. Zeige mir, was im Buch schon feststehen muss, bevor
+wir filmen. Prüfen wir anschließend gemeinsam, ob Text, Film und Webseite
+dieselben Schritte zeigen.“
+
+## C++-Projekt
+
+„Plane ein lokales C++-Programm, das eine Textdatei einliest und Zeilen
+zählt. Berücksichtige eine leere und eine fehlende Datei. Prüfe vorhandene
+Compiler und schlage bei Bedarf einen C++-Standard, Buildsystem und
+Testwerkzeuge vor. Installiere nichts.“
+
+## Java-Projekt
+
+„Plane eine lokale Aufgabenliste in Java. Die erste Version soll Aufgaben
+anlegen und als erledigt markieren können. Prüfe, was mit einem leeren
+Titel passiert. Kläre Java-Version, Buildsystem und Tests. Größere
+Frameworks bleiben vorerst außen vor.“
+
+## Webentwicklungs-Projekt
+
+„Plane eine lokale Browserseite für Ausgaben. Nach zwei Eingaben soll
+die Summe stimmen. Ein negativer Betrag darf sie nicht verändern.
+Erkläre Datenhaltung und Tests. Noch kein Server und kein Benutzerkonto.“
+
+[Zum Haushaltsbuch](docs/ERSTES-PROJEKT.md)
+
+## Minimal-Modus
+
+Dies ist ein **optionaler Bash-Versuch** vor der technischen Einrichtung.
+Öffne ein [Terminal](docs/TERMINAL.md) im obersten Ordner der entpackten
+Vorlage. Die Skripte müssen ausführbar sein.
+
+```bash
+./scripts/check.sh --minimal
 ```
+
+Bei vorhandener `.template-state` prüft der Befehl die Grundstruktur,
+Bash-Syntax und gegebenenfalls Git-Änderungen. Er startet keine Projekttests.
+Ohne Option meldet `./scripts/check.sh` bis zum Abschluss der Einrichtung
+einen Fehler. Lass die Kennzeichnung während des Versuchs bestehen.
 
 ## Direkt ausprobieren
 
-Die Anforderung lautet, Ada zu begrüßen und fehlende Namen mit Code 2
-abzuweisen. Das [Bash-Beispiel](docs/examples/minimal/gruss.sh) und der
-[Verhaltenstest](docs/examples/minimal/test.sh) zeigen eine mögliche Umsetzung.
-Dein Assistent kann das Beispiel für dich starten. Alternativ öffne ein
-[Terminal](docs/TERMINAL.md) im obersten Projektordner und verwende Bash.
+Das [Bash-Beispiel](docs/examples/minimal/gruss.sh) soll Ada begrüßen und
+bei einem fehlenden Namen mit Code 2 enden. Der
+[Verhaltenstest](docs/examples/minimal/test.sh) prüft beide Fälle.
 
 ```bash
 ./docs/examples/minimal/gruss.sh Ada
 ./docs/examples/minimal/test.sh
 ```
 
-Du erhältst „Hallo, Ada!“ und „Beide Fälle erfolgreich.“ Probiere separat eine
-falsche Erwartung aus. Dieser Test muss mit Code 1 scheitern.
+Du erhältst „Hallo, Ada!“ und „Beide Fälle erfolgreich.“ Probiere separat
+eine falsche Erwartung aus. Dieser Test muss mit Code 1 scheitern.
 
 ```bash
 ./docs/examples/minimal/test.sh "Hallo, Max!"
 ```
 
-Die Meldung „Unerwartete Ausgabe: Hallo, Ada!“ ist hier beabsichtigt, denn der
-Test erwartet Max.
+Die Meldung „Unerwartete Ausgabe: Hallo, Ada!“ ist beabsichtigt, denn der
+Test erwartet Max. Die Beispiele verändern keine Projektdateien.
 
-Die komplette Vorlage prüfst du mit `./scripts/check.sh --template`.
+Bei der Weiterentwicklung der Vorlage prüfst du sie mit
+`./scripts/check.sh --template`. Auch in einer entpackten Kopie ohne
+Git-Historie brauchst du dafür unter anderem Git, Python 3 und Ruby mit YAML.
+[Voraussetzungen](docs/VORAUSSETZUNGEN.md)

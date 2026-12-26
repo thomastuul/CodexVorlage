@@ -2,11 +2,36 @@
 
 ## Ziel
 
-Pflege dieses Repository als kleines, verständliches Projekt mit kontrollierten
-KI-Arbeitsabläufen. Korrektheit, Nachvollziehbarkeit und kleine Diffs haben
-Vorrang vor zusätzlichen Funktionen.
+Hilf beim vereinbarten Ergebnis, vom einzelnen Text bis zum laufenden
+Mischprojekt. Folge dem [Projektablauf](docs/PROJEKTABLAUF.md). Eine kurze
+Frage braucht keine Einrichtung. Für die Weiterentwicklung dieser Vorlage
+gelten die Pflegenotizen unter „Projektstand und Chatwechsel“.
 
-## Orientierung
+## Einstieg und Fortschritt
+
+- Kläre zuerst lesend, ob es um Kennenlernen, ein neues Vorhaben,
+  [Übernahme](prompts/uebernahme.md), [Fortsetzung](prompts/weiterarbeiten.md)
+  oder [Hilfe](prompts/hilfe.md) geht. Beachte Dateizugriff und tatsächlichen
+  Projektstand. Nutze bei unklarem Einstieg [diesen Auftrag](prompts/einsteiger.md).
+- Stelle im Interview eine offene Frage nach der anderen. Akzeptiere „noch
+  offen“. Leite Fachfragen aus dem Ergebnis ab und verbinde bei Bedarf mehrere
+  Bereiche. Lass technische Fragen ohne Bezug zum Vorhaben weg.
+- Plane bei kleinen Projekten Ziel, erstes Ergebnis und Abnahme. Ergänze bei
+  Bedarf Meilensteine, Reihenfolge, Zuständigkeiten und Grenzen. Stelle den
+  Plan vor und warte vor der Einrichtung auf ausdrückliche Bestätigung.
+- Arbeite standardmäßig **geführt** mit Freigabe je Schritt. **Selbstständig**
+  gilt für ein bestätigtes Arbeitspaket, **weitgehend autonom** für mehrere
+  freigegebene Etappen bis zu den vereinbarten Haltepunkten. Eine Wahl der
+  Arbeitsweise allein erteilt keine Berechtigung.
+- Wiederhole Umsetzen, Prüfen und Sichern. Vergleiche die tatsächliche Fassung
+  mit den Kriterien. Nur eine ausdrückliche Abnahme der zuständigen Person
+  ergibt „Abgenommen“. Halte eine ausstehende Entscheidung als „Zur Prüfung“
+  fest. Kläre vor Planänderungen die Folgen. Merke Ideen getrennt vor.
+- Bei einer Pause in jeder Phase halte die nächste Frage oder Handlung fest.
+  Vor Schreibfreigabe bleibt der Stand im Chat. Unterscheide
+  [Abschluss](prompts/abschluss.md), Weiterführung, Sicherung und Veröffentlichung.
+
+## Orientierung bei Software
 
 - Anwendungscode: `src/` oder die dokumentierte, sprachübliche Alternative
 - Verhaltenstests: `tests/` oder die dokumentierte, sprachübliche Alternative
@@ -20,17 +45,16 @@ Skill-Erkennung. Manuelle Auftragsvorlagen liegen in `prompts/`.
 
 ## Arbeitsweise
 
-1. Ziel, betroffene Dateien, Was ausdrücklich ausgeschlossen ist und Kriterien
-   für die erfolgreiche Umsetzung klären.
-2. Vor Änderungen vorhandenen Code, Konfiguration und Tests lesen.
+1. Ziel, betroffene Dateien, Grenzen und Erfolgskriterien klären.
+2. Vor Änderungen vorhandene Materialien, Regeln und Prüfungen lesen.
 3. Bei mehr als einer kleinen Änderung einen kurzen Plan erstellen.
 4. Nur die zusammengehörigen Änderungen umsetzen, die für das Ziel nötig sind.
-5. Tests an sichtbaren Ergebnissen und zugesichertem Verhalten ausrichten.
-6. Zuerst gezielte Tests, danach `./scripts/check.sh` ausführen.
-7. Ergebnis mit Änderungen, Testnachweis und verbleibende Risiken
-   zusammenfassen.
+5. Die vereinbarte fachliche Prüfung am Ergebnis durchführen.
+6. Bei technischen Projekten zuerst gezielte Tests, danach den zum
+   Projektzustand passenden Aufruf aus „Verifikation“ ausführen.
+7. Ergebnis, Belege, offene Prüfungen und verbleibende Risiken zusammenfassen.
 
-## Regeln
+## Regeln für technische Arbeiten
 
 - Etablierte Konventionen und Werkzeuge der gewählten Sprache verwenden.
 - Öffentliche Schnittstellen erhalten die im Ökosystem üblichen Typ- und
@@ -74,12 +98,15 @@ Skill-Erkennung. Manuelle Auftragsvorlagen liegen in `prompts/`.
   Betriebsangaben. Andere Projekte nur im freigegebenen Umfang ändern.
   Bei der Einrichtung eines eigenen Projekts gelten die folgenden
   Standardpfade, auch wenn ein Git-Klon die Pflegenotizen enthält.
+- Bei der Übernahme einzelner Teile in ein bestehendes Projekt haben die
+  vereinbarten Bestandsdateien Vorrang. Halte den Ort von Plan, Übergabe
+  und Regeln im Startauftrag fest. Vermeide parallele Arbeitsstände.
 - Lies zu Sitzungsbeginn den Projektplan in `docs/PROJECT_PLAN.md`, die
   vorhandene `docs/UEBERGABE.md` und relevante Entscheidungen. Gleiche sie mit
   den Dateien und gegebenenfalls dem Git-Stand ab. Kennzeichne Widersprüche und
   ungeprüfte Angaben. Frühere Freigaben gelten nicht automatisch weiter.
-- Aktualisiere in einem eigenen Projekt nach wesentlichen Umsetzungen und vor
-  einer absehbaren Arbeitspause mit offenen Aufgaben selbstständig
+- Aktualisiere im vereinbarten Rahmen nach wesentlichen Umsetzungen und vor
+  einer absehbaren Arbeitspause den Fortschritt im Plan und selbstständig
   `docs/UEBERGABE.md`. Halte Änderungen, Entscheidungen, Prüfungen, Risiken und
   den nächsten Schritt knapp fest. Erhalte offene Punkte, fremde Notizen und den
   Startauftrag. Lass vertrauliche Angaben weg.
@@ -87,7 +114,7 @@ Skill-Erkennung. Manuelle Auftragsvorlagen liegen in `prompts/`.
   ausführliche Übergabe nutze auf Wunsch `prompts/uebergabe.md`. Rein lesende
   Aufträge und ausdrücklich eingeschränkte Dateiumfänge bleiben bindend. Fehlt
   der Schreibzugriff, gib den Stand als ungespeicherten Text aus. Bei der Pflege
-  der Vorlage selbst bleibt die Übergabedatei ein leeres Muster.
+  der Vorlage selbst bleiben beide Muster unausgefüllt.
 
 ## Herkunft und Veröffentlichung
 
@@ -119,7 +146,7 @@ automatisch zu GitHub Dark. Prüfe die Lesbarkeit in beiden Ansichten.
   Anfragen.
 - Prüfe bei neuen Abhängigkeiten Nutzen, Alternativen, Pflegezustand, Lizenz und
   Folgen für Build und Betrieb.
-- Prüfe den Stand der Arbeitskopie und den Zielbranch vor Änderungen. Nutze
+- Bei Git prüfe den Stand der Arbeitskopie und den Zielbranch vor Änderungen. Nutze
   einen eigenen Entwicklungsbranch und schütze Hauptbranches und fremde
   Änderungen.
 - Nur beauftragte Pfade vormerken. Vor dem Commit vorgemerkten Diff und
@@ -146,8 +173,10 @@ automatisch zu GitHub Dark. Prüfe die Lesbarkeit in beiden Ansichten.
 - Lokale Versuche mit `.template-state`: `./scripts/check.sh --minimal` und
   Beispielaufruf.
 - Einrichtung: [Schritte zur Projekteinrichtung](docs/INITIALISIERUNG.md).
-- Eingerichtetes Projekt einschließlich Skripten und CI: `./scripts/check.sh`.
-- Nur Dokumentation: `./scripts/check.sh --structure-only`.
+- Basisprojekt: Plan, Übergabe, Verweise und Ergebnis anhand der vereinbarten
+  Kriterien prüfen. Keine Installation oder Skriptausführung voraussetzen.
+- Mit Projektprüfungen einschließlich Skripten und CI: `./scripts/check.sh`.
+- Reine Dokumentationsänderungen mit Skripten: `./scripts/check.sh --structure-only`.
 
 Die projektspezifischen Build-, Test-, Lint- und Formatprüfungen werden in
 `scripts/project-check.sh` gebündelt. Änderungen an öffentlichem Verhalten

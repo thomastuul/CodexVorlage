@@ -2,7 +2,7 @@
 # shellcheck source=tests/helpers.sh
 source "$(dirname "$0")/helpers.sh"
 git init -q -b fixture
-if [[ $(git -C "$root" config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
+if [[ -e "$root/.git" ]] && [[ $(git -C "$root" config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
   git config --local checks.gitleaksDocker true
 elif ! command -v gitleaks >/dev/null; then
   if [[ ${REQUIRE_GITLEAKS:-0} == 1 ]]; then echo "Gitleaks fehlt." >&2; exit 1; fi

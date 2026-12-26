@@ -2,7 +2,7 @@
 set -euo pipefail
 
 scanner=(gitleaks)
-if [[ $(git config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
+if [[ -e .git ]] && [[ $(git config --local --bool checks.gitleaksDocker 2>/dev/null) == true ]]; then
   scanner=(docker run --rm --pull=never --network none --read-only
     --cap-drop=ALL --security-opt no-new-privileges
     --user "$(id -u):$(id -g)" --mount "type=bind,src=$PWD,dst=/repo,readonly"
@@ -41,7 +41,7 @@ scan() {
   esac
 }
 
-if [[ $(git rev-parse --show-toplevel 2>/dev/null || true) == "$PWD" ]] &&
+if [[ -e .git ]] && [[ $(git rev-parse --show-toplevel 2>/dev/null || true) == "$PWD" ]] &&
    [[ $(git rev-parse --is-shallow-repository) == false ]] &&
    git rev-parse --verify HEAD >/dev/null 2>&1; then
   scan Historie "${history[@]}" "--log-opts=--all --full-history -m"

@@ -1,57 +1,81 @@
 # Ich komme nicht weiter
 
-Lass den aktuellen Stand unverändert, bis du die Ursache kennst. Notiere den
-letzten Schritt und die genaue Meldung.
-[Kopiere diesen Hilfeauftrag](../prompts/hilfe.md).
-
-![Problem bei den Werkzeugen, beim Dateizugriff oder im Programm eingrenzen](assets/hilfe.svg)
+Lass den aktuellen Stand unverändert. Beschreibe dein Ziel, den letzten
+Schritt und was du stattdessen siehst. Entferne private Angaben aus
+Meldungen und Bildern. Nutze bei Bedarf den [Hilfeauftrag](../prompts/hilfe.md).
 
 ## Die KI findet keine Dateien
 
-Ist der Ordner mit `README.md` geöffnet?
-[Zugriff prüfen](ASSISTENTEN.md#zugriff-prüfen)
+Ist der entpackte Ordner mit `README.md`, `docs` und `prompts` geöffnet?
+Beim [Fotobeispiel](examples/fotografie/README.md) öffnest du die Kopie
+mit `PILOT.md`. [Prüfe den Zugriff](ASSISTENTEN.md#zugriff-prüfen).
+Ohne Dateizugriff füge die benötigten Texte selbst ein. Speichere
+gewünschte Änderungen anschließend selbst.
+
+## Die KI versteht mich falsch
+
+Nenne ein Beispiel für ein gutes Ergebnis und etwas, das unverändert
+bleiben muss. Lass die KI das Ziel wiederholen. Bitte um **eine Frage
+nach der anderen**. Sage „noch offen“, wenn du unsicher bist.
+
+## Ich weiß im neuen Chat nicht mehr weiter
+
+Öffne den bisherigen Arbeitsordner. Bitte die KI,
+[Plan, Übergabe und Dateien zu vergleichen](../prompts/weiterarbeiten.md).
+Ist die Übergabe leer oder veraltet? Lass dir zeigen, was sich am Ergebnis
+selbst belegen lässt. Klärt die Lücken vor der nächsten Änderung.
+
+## Das Ergebnis stimmt nicht
+
+Zeige, was du erwartet und was du beobachtet hast. Bei einem Buch kann
+das eine unverständliche Stelle sein, bei einem Video ein fehlender Schritt,
+bei einem Programm eine falsche Summe. Gib erst die Korrektur frei, wenn
+du den Vorschlag verstehst. Wiederhole anschließend den gleichen Versuch.
+
+## Meine Änderungen sind weg
+
+Prüfe Arbeitsordner, Dateinamen und Sicherungen. Überschreibe keine Kopien.
+Ein Entwurf im Chat kann noch ungespeichert sein. Beim Haushaltsbuch
+leert das Neuladen die Liste. Bereits verlorene Einträge lassen sich
+aus der Beispieldatei allein nicht zurückholen.
 
 ## Ich sehe Programmtext
 
-Öffne die entpackte Datei `haushalt.html` im Browser statt im Texteditor oder
-auf GitHub.
+Öffne die entpackte Datei `docs/examples/haushalt.html` über „Öffnen mit“
+im Browser. Auf GitHub oder im Texteditor siehst du den Quelltext.
+
+## Das Programm startet nicht
+
+Öffne die Anleitung `BEDIENUNG.md`, falls vorhanden. Nenne Betriebssystem,
+Startschritt und bereinigte Fehlermeldung. Für ein Basisprojekt ohne
+Programm kannst du den Text oder das Drehbuch direkt im Editor öffnen.
 
 ## „Command not found“
 
 Prüfe Schreibweise und [benötigte Werkzeuge](VORAUSSETZUNGEN.md).
+Für ein Basisprojekt kannst du den Plan und das Ergebnis ohne Skripte
+prüfen. Eine Installation erfordert deine Zustimmung.
 
 ## „Permission denied“
 
-Lass Ordner und Rechte prüfen. [Terminalhilfe](TERMINAL.md)
+Prüfe Ordner, Dateinamen und Ausführungsrechte. Nach dem Entpacken können
+Skriptrechte fehlen. Lass dir zuerst zeigen, welche Datei betroffen ist.
+[Terminalhilfe](TERMINAL.md)
 
 ## Die Diagnose meldet offene Punkte
 
-Bei „Vorlage“ starte das Interview. Bei „In Vorbereitung“ lass dir den nächsten
-offenen Schritt erklären.
+Bei der technischen Einrichtung zeigt `./scripts/doctor.sh` den Stand.
+„Vorlage“ bedeutet, dass du mit dem [Startauftrag](../prompts/einsteiger.md)
+beginnen kannst. Bei „In Vorbereitung“ oder „Unvollständig“ prüfe den
+nächsten offenen Punkt in der [Einrichtung](INITIALISIERUNG.md). Eine
+erfolgreiche Strukturprüfung sagt noch nichts über die Qualität deines
+Ergebnisses aus.
 
 ## Der Status ist „Ungültig“
 
-Lass den Konflikt zwischen lokalen und automatischen GitHub-Prüfungen erklären.
-Lösche keine Dateien auf Verdacht.
+Mehrere Einstellungen widersprechen sich. Beispielsweise passen aktive
+GitHub-Prüfungen nicht zu einem Basisprojekt. Lass die KI zuerst lesend
+ermitteln, welche Variante vorgesehen war und welche Dateien im Konflikt
+stehen. Lösche keine Dateien auf Verdacht.
 
-## Das Programm startet nicht
-
-Nenne Betriebssystem, Startschritt und bereinigte Fehlermeldung.
-
-## Das Ergebnis stimmt nicht
-
-Nenne Eingabe, erwartetes und tatsächliches Ergebnis. Nutze erfundene Daten.
-
-## Meine Änderungen sind weg
-
-Prüfe Ordner, Dateinamen und gesicherten Stand. Beim Beispiel leert Neuladen die
-Liste. Überschreibe keine Kopien.
-
-## Die KI versteht mich falsch
-
-Zeige ein konkretes Beispiel und lass die KI das Ziel vor dem nächsten Versuch
-wiederholen.
-
-Nach einem genehmigten Korrekturversuch wiederhole genau den ursprünglichen
-Schritt. Tritt das Problem noch auf, melde den Unterschied.
-[Zurück zum Einstieg](../EINSTEIGER.md)
+[Zurück zum Einstieg](../EINSTEIGER.md) · [Wegweiser](README.md)

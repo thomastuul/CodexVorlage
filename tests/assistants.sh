@@ -14,6 +14,11 @@ mv GEMINI.md original.md
 ./scripts/assistants.sh --apply cursor opencode local
 [[ ! -e CLAUDE.md && ! -e GEMINI.md && ! -e .agents ]]
 ./scripts/assistants.sh --apply "${all[@]}" claude
+preview=$(./scripts/assistants.sh codex claude gemini copilot)
+for file in .agents/skills CLAUDE.md GEMINI.md .github/copilot-instructions.md; do
+  [[ $preview == *"Bereits eingerichtet: $file"* ]]
+done
+[[ $preview != *"Anlegen:"* ]]
 ./scripts/assistants.sh --apply "${all[@]}"
 [[ $(cat CLAUDE.md) == @AGENTS.md && $(cat GEMINI.md) == @AGENTS.md ]]
 grep -Fq AGENTS.md .github/copilot-instructions.md

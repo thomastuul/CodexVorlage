@@ -1,125 +1,106 @@
-# Projekteinrichtung aus der Vorlage
+# Ein Projekt in Teilschritten einrichten
 
-Diese Auftragsvorlagen helfen dabei, ein frisch kopiertes Repository mit
-KI-Unterstützung kontrolliert an ein konkretes Projekt anzupassen. Kopiere den
-passenden Textblock in deine Anfrage und ersetze die Platzhalter `[…]` durch
-echte Angaben. Unbekannte Punkte dürfen als „noch offen“ markiert werden.
+Wähle einen Textblock für deine eigene Kopie. Ersetze die Platzhalter
+`[…]` durch deine Angaben oder „noch offen“. Lass für dein Projekt
+unpassende Zeilen weg. Bei einer offenen Idee ist das
+[geführte Gespräch](gefuehrte-initialisierung.md) einfacher. Bei vorhandenen
+Arbeitsergebnissen starte mit der [Übernahme](uebernahme.md).
 
-## 1. Eigenes Projekt einrichten
+## 1. Das eigene Projekt einrichten
 
 ```text
-Folge docs/INITIALISIERUNG.md. Richte mit dieser Vorlage folgendes Projekt
-ein:
+Prüfe zuerst nur lesend die Projektkopie und docs/INITIALISIERUNG.md.
+Hilf mir, die passende Einrichtung zu wählen.
 
-KI-Assistenten (Mehrfachauswahl oder offen): […]
-Projektname: […]
+Projektname und Ziel: […]
+Für wen es gedacht ist: […]
+Erstes Ergebnis und Kriterien für die Abnahme: […]
+Was erhalten bleibt und was ausgeschlossen ist: […]
+Arbeitsweise, Aufgaben und Grenzen: […]
+Ablage, Materialien und schutzbedürftige Datenarten ohne echte Werte: […]
 Nutzung und Weitergabe: […]
 Eigene Lizenz oder noch offen: […]
-Autor oder Herausgeber mit Rolle und gewünschtem Wortlaut oder keine Angabe: […]
-Zweck in einem Satz: […]
-Hauptnutzer und wichtigster Anwendungsfall: […]
-Erste eigenständig nutzbare Funktion: […]
-Sprache/Ausführungsumgebung: […]
-Buildsystem oder Paketmanager: […]
-Testframework: […]
-Codeprüfung und Formatierung: […]
-Arbeitsweise (lokal, GitHub, andere Plattform, offen): […]
-Geräte und Betriebssysteme, CI und erlaubte Netzwerkzugriffe: […]
-Externe Systeme oder sensible Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
+Namensnennung mit Rolle und Wortlaut oder keine Angabe: […]
+Gewünschte KI-Assistenten, auch mehrere oder noch offen: […]
 
-Passe nur die für die Projekteinrichtung nötigen Dateien an:
-- README.md, docs/UEBERGABE.md und betroffene Links etwa in docs/English.md
-- Vorlagenhinweise nach docs/HERKUNFT.md und
-  LICENSES/KI-Projektvorlage-Apache-2.0.txt gemäß docs/INITIALISIERUNG.md
-- eigene LICENSE und AUTOR.md nur nach bestätigter Wahl
-- AGENTS.md
-- docs/ARCHITECTURE.md
-- docs/PROJECT_PLAN.md
-- scripts/project-check.sh und docs/PRUEFNACHWEIS.md
-- .github/workflows/ci.yml oder .local-only und docs/ci.yml.example
-- gegebenenfalls .gitignore und .env.example
+Schlage ein Basisprojekt oder ein Projekt mit Projektprüfungen vor.
+Erkläre die Folgen für mich. Frage fehlende Entscheidungen einzeln ab.
+Zeige mir die geplanten Änderungen am Projektordner. Trenne Herkunft
+und Lizenz der Vorlage von den eigenen Angaben. Warte vor Änderungen
+auf meine ausdrückliche Bestätigung.
 
-Erfinde keine Projektarchitektur, Abhängigkeiten oder Prüfwerkzeuge, die aus
-den Angaben nicht folgen. Markiere offene Entscheidungen ausdrücklich. Solange
-notwendige Entscheidungen ausstehen, halte an und behalte .template-state.
-Entferne .template-state erst am Ende, wenn beide Testfälle das erwartete
-Ergebnis liefern und ich zugestimmt habe. Führe danach ./scripts/doctor.sh und
-./scripts/check.sh aus. Berichte geänderte Dateien, Prüfergebnisse und
-verbleibende offene Punkte.
+Arbeite danach gemäß docs/INITIALISIERUNG.md nur im gewählten Umfang.
+Passe README.md, AGENTS.md und betroffene Verweise an. Fülle
+docs/PROJECT_PLAN.md und docs/UEBERGABE.md mit dem tatsächlichen Stand.
+Prüfe das erste Ergebnis anhand der vereinbarten Kriterien, soweit es
+vorliegt. Lasse ausstehende Abnahmen offen.
+
+Verwende beim Basisprojekt .basisprojekt ohne aktive GitHub-Workflows.
+Prüfe Verweise und Wiedereinstieg ohne bisherigen Chat.
+Bei Projektprüfungen kläre lokale Ausführung oder GitHub und folge den
+dafür vorgesehenen technischen Schritten. Entferne .template-state erst
+nach Erfüllung der jeweiligen Voraussetzungen und gesonderter Freigabe.
+Berichte den Stand, tatsächliche Prüfungen und die nächsten Schritte.
 ```
 
-## 2. Projektprüfung einrichten
+## 2. Nur für Projekte mit automatisierten Projektprüfungen
 
 ```text
-Folge docs/INITIALISIERUNG.md für die Projektprüfung.
+Bereite die technische Prüfung gemäß docs/INITIALISIERUNG.md vor.
+Prüfe zuerst nur lesend, welche Werkzeuge und Tests es schon gibt.
 
-Verwendete Werkzeuge:
-- Build: […]
-- Tests: […]
-- Lint: […]
-- Formatprüfung: […]
-- Zusätzliche projektkritische Prüfung: […]
+Zu prüfendes Ergebnis: […]
+Plattform und erlaubte Zugriffe: […]
+Erstellung, Tests und weitere Prüfungen: […]
+Gezielt zu erkennender Fehler: […]
 
-Der Check darf nicht nur erfolgreich enden, sondern muss echte projektbezogene
-Prüfungen ausführen. Nutze Bash mit set -euo pipefail, halte die Befehle knapp
-und nachvollziehbar und ändere nichts an externen Systemen. Mache die Datei
-ausführbar. Prüfe sie direkt mit einem gültigen und einem absichtlich
-fehlerhaften Fall und dokumentiere beide Ergebnisse. Führe ./scripts/doctor.sh
-aus. Nutze ./scripts/check.sh erst nach abgeschlossener Einrichtung ohne
-.template-state.
+Empfiehl nur nötige Ergänzungen und warte vor Änderungen auf meine
+Bestätigung. Richte dann scripts/project-check.sh mit echten Prüfungen
+ein. Nutze Bash mit set -euo pipefail. Mache die Datei ausführbar und
+ändere nichts an externen Systemen. Prüfe das Skript direkt mit einem
+gültigen Fall und in einer isolierten Kopie mit einem gezielt eingebauten
+Fehler. Nur der zweite Aufruf darf scheitern, und zwar am erwarteten Fehler.
+Dokumentiere nach erfolgreicher Gegenprobe beide Ergebnisse und Prüfsumme
+in docs/PRUEFNACHWEIS.md. Führe ./scripts/doctor.sh aus und berichte
+offene Punkte. Lass .template-state unverändert.
 ```
 
-## 3. Architektur und Projektplan konkretisieren
+## 3. Plan und erste Übergabe entwerfen
 
 ```text
-Fülle docs/ARCHITECTURE.md und docs/PROJECT_PLAN.md anhand dieser Angaben aus:
+Entwirf im Chat docs/PROJECT_PLAN.md und docs/UEBERGABE.md anhand
+des bisherigen Gesprächs und der verfügbaren Unterlagen. Ersetze alle
+Platzhalter. Lass ungenutzte Musterteile weg. Markiere Unsicherheiten.
+Erhalte vorhandene Inhalte und Entscheidungen.
 
-Projektzweck: […]
-Nutzerrollen: […]
-Wichtigster Nutzerablauf: […]
-Eingaben und Ausgaben: […]
-Externe Systeme und Übergänge zwischen Bereichen mit unterschiedlichen
-Sicherheitsanforderungen: […]
-Dauerhaft gespeicherte Daten: […]
-Sensible oder personenbezogene Daten: […]
-Was ausdrücklich ausgeschlossen ist: […]
-Erfolgskriterien: […]
-Erster Umsetzungsschritt: […]
-Offene Entscheidungen: […]
+Nenne Ziel, erstes Ergebnis und Abnahmekriterien. Plane nur bei Bedarf
+weitere Etappen und Abhängigkeiten. Bei einem Projekt mit Projektprüfungen
+beschreibe die belegte Architektur gesondert für docs/ARCHITECTURE.md.
 
-Ersetze alle Platzhalter […]. Dokumentiere nur, was aus den Angaben ableitbar
-ist. Wenn eine wichtige Information fehlt, schreibe sie als offene Entscheidung
-statt sie zu erfinden. Führe anschließend ./scripts/doctor.sh aus und berichte,
-ob noch Schritte zur Einrichtung offen sind.
+Nenne in der Übergabe den tatsächlichen Stand und nächsten Schritt.
+Erhalte den Startauftrag in der vorhandenen Sprache. Warte vor
+Dateiänderungen auf meine ausdrückliche Bestätigung.
 ```
 
-## 4. Bestehende Projekteinrichtung prüfen und abschließen
+## 4. Eine angefangene Einrichtung abschließen
 
 ```text
-Prüfe, ob dieses Repository vollständig aus der Vorlage eingerichtet wurde.
+Ermittle nach docs/INITIALISIERUNG.md nur lesend, welches Profil gewählt
+wurde und welche Schritte noch fehlen. Vergleiche die Unterlagen mit dem
+tatsächlichen Stand. Melde widersprüchliche Angaben und schlage mir die
+kleinste passende Korrektur vor. Warte vor Änderungen auf meine Bestätigung.
 
-Folge docs/INITIALISIERUNG.md ab der Diagnose. Behebe ausschließlich
-Einrichtungsprobleme. Teste den Normalfall und einen absichtlich fehlerhaften
-Fall. Warte vor dem Entfernen von .template-state auf meine Freigabe. Berichte
-offene Punkte, geänderte Dateien, Prüfergebnisse und verbleibende Risiken.
+Behebe danach ausschließlich die bestätigten Einrichtungsprobleme.
+Wiederhole die zum Profil gehörenden Prüfungen. Warte vor dem Entfernen
+von .template-state auf meine ausdrückliche Freigabe. Prüfe den erreichten
+Stand und berichte offene Punkte, geänderte Dateien, Prüfergebnisse und
+verbleibende Risiken. Trenne die Einrichtung von der Abnahme des Ergebnisses.
 ```
 
-## 5. Minimalauftrag bei noch unklarer Werkzeugwahl
+## 5. Nur einen Versuch planen
 
 ```text
-Hilf mir, diese KI-Projektvorlage für ein neues Projekt vorzubereiten, ohne
-sie schon vollständig einzurichten.
-
-Bekannt ist:
-- Projektidee: […]
-- Zielnutzer: […]
-- wahrscheinlich verwendete Sprache oder Ausführungsumgebung: […]
-- noch unklare Werkzeugentscheidung: […]
-
-Lies README.md, AGENTS.md, docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md und
-scripts/check.sh. Schlage danach eine kurze Reihenfolge für die Einrichtung
-vor und nenne die Entscheidungen, die ich vor dem Entfernen von
-.template-state treffen muss. Bearbeite keine Dateien, außer ich bestätige den
-vorgeschlagenen Umfang.
+Meine Idee ist […]. Schlage mir einen kleinen Versuch im Chat vor.
+Erkläre, was ich selbst ausprobieren kann und wie ich den Nutzen beurteile.
+Kennzeichne offene Fragen. Richte nichts ein und ändere keine Dateien.
 ```

@@ -5,6 +5,7 @@
 | Vorlage kennenlernen      | Einen Browser                                   |
 | Haushaltsbuch öffnen      | Browser und entpackte Beispieldatei             |
 | Idee besprechen           | Einen KI-Chat                                   |
+| Basisprojekt fortsetzen   | Ordner und Editor oder KI mit Dateizugriff      |
 | Dateien ändern und testen | KI mit Zugriff oder manuelle Hilfe              |
 | Prüfskripte ausführen     | Bash und passende Systemwerkzeuge               |
 | Eigenes GitHub-Projekt    | Konto, für Prüfungen auch Git und Ruby mit YAML |
@@ -15,6 +16,16 @@
 Du kannst hier aufhören, sobald du dein Ziel erreicht hast. Die Vorlage
 installiert keine Programme. Kläre vor der Auswahl eines Assistenten, ob dein
 Konto dafür genügt, was die Nutzung kostet und welche Daten übertragen werden.
+
+## Projektordner ohne Terminal
+
+Für ein Basisprojekt kannst du die Dateien mit der Endung `.md` in einem
+Texteditor lesen und bearbeiten. Bewahre die Dateinamen und die Ordnerstruktur.
+Prüfe nach dem Speichern, ob sich die Datei wieder öffnen lässt. Wenn dein
+Assistent keine Dateien bearbeiten kann, nimm seinen Text zunächst im Chat
+entgegen. Für eine einzelne Aufgabe kannst du dort bleiben.
+
+Die folgenden Betriebssystemhinweise zu Bash betreffen nur die Prüfskripte.
 
 ## Windows
 
@@ -57,8 +68,9 @@ und wie wir die Installation prüfen. Installiere noch nichts.
 ```
 
 Die Diagnose richtet sich nach dem aktuellen Zustand. Die unveränderte Vorlage
-prüft auch Git und Ruby. Ein fertig eingerichtetes Projekt mit rein lokalen
-Prüfungen benötigt beides für die Projektprüfung nicht. Eine fehlende optionale
+prüft auch Git, Python 3 und Ruby mit YAML für die vollständige Vorlagenprüfung.
+Eine rein lokale Projektprüfung kommt ohne diese drei zusätzlichen Werkzeuge
+aus, sofern dein eigenes Prüfskript sie nicht benötigt. Eine fehlende optionale
 Komponente allein blockiert die Einrichtung nicht. Wiederhole die Prüfung nach
 genehmigten Installationen. [Terminalhilfe](TERMINAL.md)
 

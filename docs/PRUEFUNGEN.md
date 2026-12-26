@@ -1,23 +1,43 @@
 # Werkzeuge und Projektprüfungen
 
-> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
-> Schritte deinem Assistenten übertragen.
-> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+## Was passt zu meinem Projekt?
+
+- **Basisprojekt** – Prüfe mit dem [Plan](PROJECT_PLAN.md), was gelungen
+  ist und was du selbst entscheiden musst. Kannst du etwa eine beschriebene
+  Übung allein nachvollziehen? Öffne die [Übergabe](UEBERGABE.md). Vergleiche
+  den nächsten Schritt mit dem tatsächlichen Ergebnis. Nenne fehlende Belege.
+  Dafür brauchst du weder Terminal noch zusätzliche Software.
+- **Mit Projektprüfungen** – Kombiniere diese Beurteilung mit wiederholbaren
+  technischen Tests. Bei der Einrichtung gehört eine gezielte Gegenprobe dazu.
+  Teste zum Beispiel, ob ein absichtlich falscher Gruß tatsächlich auffällt.
+- **Pflege der Vorlage** – Prüfe die Anleitung, die Kopierliste, beide Demos,
+  die Einrichtung und das Verhalten bei Fehlern in separaten Kopien.
 
 [Werkzeuge für dein Betriebssystem](VORAUSSETZUNGEN.md) ·
-[Befehle ausführen](TERMINAL.md)
-
-Die Diagnose zeigt bei einer frischen Vorlage offene Aufgaben. Das ist normal.
-Mit `./scripts/doctor.sh --verbose` erhältst du technische Details.
-[Hilfe zu Meldungen](HILFE.md)
+[Befehle ausführen](TERMINAL.md) · [Hilfe](HILFE.md)
 
 ## Voraussetzungen und optionale Prüfungen
 
-Nutze `./scripts/doctor.sh --requirements` zum Prüfen der Werkzeuge. Bash,
-dirname, grep und cksum sind die Basis. Git und Ruby mit YAML sind für GitHub
-und die Weiterentwicklung der Vorlage erforderlich. Die Tests benötigen
-zusätzlich Standardwerkzeuge wie sed, cat, mktemp und sha256sum. Die lokale
-Projektprüfung benötigt weder Git noch Ruby.
+`./scripts/doctor.sh --requirements` nennt die Werkzeuge für den aktuellen
+Zustand. In einer frischen Vorlage zeigt es die Voraussetzungen **für die
+Vorlagenprüfung**. Die Idee besprechen und ein Basisprojekt einrichten kannst
+du auch dann, wenn hier etwas fehlt.
+
+| Profil                               | Benötigte Werkzeuge                 |
+| ------------------------------------ | ----------------------------------- |
+| Freiwillige Diagnose im Basisprojekt | Bash, dirname, grep, cat            |
+| Lokale Projektprüfung                | Dazu cksum und eigene Prüfwerkzeuge |
+| GitHub-Projekt                       | Zusätzlich Git und Ruby mit YAML    |
+
+Die vollständige Vorlagenprüfung benötigt auch im entpackten ZIP Git für
+die Testprojekte, Ruby mit YAML, Python 3 und Unix-Werkzeuge wie GNU sed,
+sha256sum und mktemp.
+
+Die Archivprüfung benötigt die mitgelieferten Ausführungsrechte und den
+symbolischen Link `.agents/skills`. Im entpackten Ordner können einzelne
+Programme den Link als gewöhnliche Datei ablegen. In diesem Fall hilft der
+[Katalog](../skills/README.md) beim Arbeiten. Für einen vollständigen
+Vorlagentest verwende eine Kopie mit erhaltenem Link und Ausführungsrechten.
 
 ## Lokale Prüfung auf Zugangsdaten
 
@@ -53,27 +73,32 @@ eine Option. Für technische Details zur gewählten Arbeitsweise nutze
 
 Starte die Befehle im Hauptverzeichnis deiner Kopie.
 
-Die Grafik kürzt die Befehle um den Pfad `./scripts/` ab.
-
-![Passender Befehl für jedes Prüfziel](assets/pruefungen.svg)
-
 - `./scripts/check.sh --minimal` prüft die Grundstruktur, die mit Git erfassten
-  Änderungen (Diff) in der Arbeitskopie und die Bash-Syntax der Prüfskripte und
+  Änderungen (Diff) bei eigenem Git und die Bash-Syntax der Prüfskripte und
   von `examples/*.sh`.
 - `./scripts/check.sh --template` prüft die Vorlage samt CI-Konfiguration.
   Diesen Befehl nutzt die mitgelieferte CI.
-- `./scripts/check.sh --structure-only` genügt für reine
-  Dokumentationsänderungen.
-- `./scripts/doctor.sh` zeigt offene Einrichtungsschritte an und ändert nichts.
-- `./scripts/check.sh` führt die Projektprüfung aus. Solange `.template-state`
-  vorhanden ist, bricht sie absichtlich ab.
+- `./scripts/check.sh --structure-only` prüft Grundstruktur, Skriptsyntax
+  und einfache lokale Dateilinks. Das ist bei reinen Textänderungen nützlich.
+- `./scripts/doctor.sh` meldet offene Schritte und führt keinen Projektcode
+  aus. Bei einer frischen Vorlage sind offene Aufgaben und Code 1 normal.
+- `./scripts/check.sh` bricht bei vorhandener `.template-state` mit Code 2 ab.
+  Nach der Einrichtung kontrolliert es Plan, Übergabe, Verweise und gewähltes
+  Profil. Im Basisprojekt endet die optionale Prüfung hier. In den technischen
+  Varianten folgen Architektur, Workflow, Nachweis und die eigene Projektprüfung.
+
+Die Linkprüfung erfasst einfache relative Markdown-Dateilinks in den
+Hauptdokumenten, direkt in `docs/`, in den Entscheidungen, Aufträgen und
+Arbeitsanleitungen. Sie prüft weder Internetseiten noch die Bedeutung der
+Verweise. Kontrolliere nach dem Einrichten auch Abschnittsziele, Referenzen und
+selbst ergänzte Unterordner. Die Prüfung der Übergabe erkennt Platzhalter,
+fehlende Pflichtzeilen und fehlende Dateiverweise im Startauftrag. Vergleiche
+Angaben und Prüfergebnisse weiterhin mit den Originaldateien.
 
 ## Checkliste zur Projekteinrichtung
 
-Folge dem [verbindlichen Ablauf](INITIALISIERUNG.md). Wähle lokalen Betrieb oder
-GitHub. Für GitHub und die Vorlagenprüfung benötigst du zusätzlich Git und Ruby
-mit YAML-Unterstützung. Der lokale Projektmodus benötigt keine
-GitHub-Konfiguration.
+Folge der [Einrichtung](INITIALISIERUNG.md). Die folgenden Befehle
+betreffen ausschließlich die Variante mit automatisierten Projektprüfungen.
 
 ### Projektprüfung
 
@@ -104,8 +129,27 @@ your-format-check-command
 
 ## Schutz des Vorlagen-Downloads
 
-Bei `./scripts/check.sh --template` werden Dateinamen und ausgewählte
-Signaturen im Arbeitsbaum und im Git-ZIP geprüft. Videodateien, Untertitel
+Die Vorlagenprüfung vergleicht den Arbeitsbaum mit
+`scripts/template-files.txt`. Bei eigenem Git prüft sie zusätzlich das
+ZIP von `HEAD` gegen die Liste aus **diesem Commit**. So bleiben lokale
+Änderungen und der letzte Commit getrennt. Unversionierte, von Git ignorierte
+Dateien zählen nicht zum Git-Bestand. Ohne eigenes Git wird nur die entpackte
+Kopie geprüft. Verwende für diesen Test einen frischen Ordner ohne zusätzliche
+Dateien. Ein übergeordnetes Git-Projekt gehört nicht dazu.
+
+Ein vorhandenes ZIP kannst du direkt prüfen. Ersetze den Beispielpfad.
+
+```bash
+python3 -B scripts/check-template-download.py --archive /pfad/zur/Vorlage.zip
+```
+
+Der Aufruf entpackt nichts. Er prüft Dateiliste, wichtige Ausführungsrechte,
+Skill-Link und ausgewählte Signaturen anhand des Archivs. Rückgabe 0 steht
+für einen bestandenen Vergleich, 1 für Abweichungen und 2 für technische
+Fehler. Vergleiche vor einer Freigabe zusätzlich die Inhalte mit dem
+vorgesehenen Commit. Das Archiv allein belegt seine Herkunft nicht.
+
+Videodateien, Untertitel
 und typische Statistikskripte gehören nicht zum Vorlagen-Download. Bilder
 sind weiterhin erlaubt. Die Endung `.ts` ist auch bei TypeScript üblich und
 wird wegen ihrer Verwendung für Videodateien geprüft.

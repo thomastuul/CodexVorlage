@@ -1,38 +1,54 @@
-# Checklisten
+# Checklisten für die Zusammenarbeit
 
-> Für KI-Assistenten und erfahrene Entwickler. Du kannst die technischen
-> Schritte deinem Assistenten übertragen.
-> [Deine Aufgaben beim Einstieg](../EINSTEIGER.md#4-prüfe-den-plan)
+Wähle die passenden Fragen aus dem [Projektablauf](PROJEKTABLAUF.md).
+Ein kurzer Versuch kann mit einer einzigen Prüfung auskommen.
 
-## Bei der Projekteinrichtung aus dieser Vorlage
+## Vor dem ersten Schritt
 
-Folge der [Projekteinrichtung](INITIALISIERUNG.md) und prüfe, ob die Tests auch
-einen absichtlich eingebauten Fehler erkennen.
+- [ ] Können wir das gewünschte Ergebnis an einem Beispiel erklären?
+- [ ] Wissen wir, was vorhanden ist und unverändert bleiben soll?
+- [ ] Sind Aufgaben, Aufwand, Zugriff und Grenzen der KI geklärt?
+- [ ] Ist klar, wer die Fassung nach welchen Kriterien abnimmt?
+- [ ] Ist die geplante Änderung ausdrücklich bestätigt?
 
-## Vor der Implementierung
+Bei einer vollständigen Vorlagenkopie gelten zusätzlich die Schritte für
+das gewählte Profil in der [Einrichtung](INITIALISIERUNG.md). Bei einer
+[Übernahme](../prompts/uebernahme.md) zuerst Überschneidungen klären.
 
-- beobachtbaren Nutzen und betroffene Personen beschrieben
-- ausgeschlossenen Umfang ausdrücklich notiert
-- festgelegt, woran der Erfolg zu erkennen ist
-- betroffene Schnittstellen und deren zugesichertes Verhalten, Dateien und
-  Abhängigkeiten erfasst
-- kleinsten vollständig nutzbaren Umfang festgelegt
+## Für jede Etappe
 
-## Vor der Prüfung
+- [ ] Liegen die benötigten Vorarbeiten und Freigaben vor?
+- [ ] Ist die richtige Fassung auffindbar und lässt sie sich verwenden?
+- [ ] Sind Originale, bestehende Zusagen und vertrauliche Daten geschützt?
+- [ ] Stimmen beobachtetes und erwartetes Ergebnis überein?
+- [ ] Sind Mängel, ausstehende Prüfungen und nötige Korrekturen benannt?
+- [ ] Ist die Entscheidung über die Abnahme festgehalten oder noch offen?
 
-- Änderungen auf ein begründbares Thema begrenzt
-- geprüft, dass die verbesserte Codestruktur das Verhalten unverändert lässt
-- wichtige Bedienungsschritte, Grenzübergänge und Fehlbedienungen geprüft
-- Tests ergänzt, die ein erneutes Auftreten behobener Fehler erkennen
-- Ausfälle, sensible Informationen und Datenwege untersucht
-- Dokumentation mit dem vorhandenen Verhalten abgeglichen
+## Bei Pause, Wechsel oder Abschluss
 
-## Vor der Bereitstellung (Deployment)
+- [ ] Stimmen Plan, Übergabe und tatsächlicher Stand überein?
+- [ ] Ist ersichtlich, was wo gesichert ist und was verloren gehen könnte?
+- [ ] Sind offene Entscheidungen und der nächste Schritt verständlich?
+- [ ] Sind beim Abschluss alle vereinbarten Teile gemeinsam geprüft und
+      ausdrücklich abgenommen oder begründet aus dem Umfang genommen?
+- [ ] Sind Zuständigkeiten für Aufbewahrung, Wiederaufnahme oder Betrieb klar?
+- [ ] Sind vor einer Weitergabe Herkunft, Rechte, Namen, Empfänger,
+      Datenschutz und ausdrückliche Freigabe für diese Fassung geklärt?
 
-- Softwarepaket oder Ausgabedatei reproduzierbar erstellt und Prüfergebnisse
-  archiviert
-- Zugriffsrechte, geheime Werte und ausgehende Datenwege kontrolliert
-- Betriebsparameter und Zustandsänderungen nachvollziehbar beschrieben
-- Rückkehr zum letzten stabilen Stand praktisch erprobt
-- Signale für Fehler sowie zuständige Personen festgelegt
-- Veröffentlichung ausdrücklich freigegeben
+## Zusätzlich bei Software
+
+- [ ] Schnittstellen, Abhängigkeiten, sensible Daten und Datenwege geprüft.
+- [ ] Wichtige Bedienungsschritte, Grenzfälle und Fehlbedienungen getestet.
+- [ ] Bei Strukturänderungen das bisherige Verhalten nachgewiesen.
+- [ ] Für behobene Fehler einen Test ergänzt, der sie erneut erkennen würde.
+- [ ] Dokumentation und Beispielaufrufe mit der Anwendung abgeglichen.
+- [ ] Vorgesehene Projektprüfungen ausgeführt und Ergebnisse festgehalten.
+
+## Vor der Bereitstellung im Betrieb
+
+- [ ] Ausgabedatei reproduzierbar erstellt und Prüfergebnisse archiviert.
+- [ ] Zugriffsrechte, geheime Werte und ausgehende Datenwege kontrolliert.
+- [ ] Einstellungen und Zustandsänderungen nachvollziehbar beschrieben.
+- [ ] Rückkehr zum letzten stabilen Stand praktisch erprobt.
+- [ ] Signale für Fehler und zuständige Personen festgelegt.
+- [ ] Bereitstellung ausdrücklich freigegeben.

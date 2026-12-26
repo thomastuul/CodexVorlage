@@ -1,41 +1,53 @@
-# Projektentscheidung
+# Projektplan
 
-## Gewünschte Wirkung
+Beginne mit den drei Zeilen unter „Unser Vorhaben“. Übernimm aus den
+weiteren Abschnitten nur, was hilft. Ersetze beim Einrichten alle Platzhalter,
+streiche ungenutzte Musterteile und kennzeichne Ungeklärtes als „noch offen“.
+Der [Projektablauf](PROJEKTABLAUF.md) hilft bei der Auswahl.
 
-- Was soll mit dem fertigen Projekt einfacher, schneller oder überhaupt erst
-  möglich werden? […]
-- Wem hilft das? […]
+## Unser Vorhaben
 
-## Ausgangslage und Grenzen
+- Ziel: […]
+- Erstes Ergebnis: […]
+- Abnahme: […]
 
-- Wie wird die Aufgabe heute erledigt? […]
-- Was bleibt bewusst außerhalb dieses Vorhabens? […]
-- Welche Regeln und welches Verhalten müssen erhalten bleiben? […]
+Nenne beim Ziel, wem es hilft. Beschreibe bei der Abnahme, wer anhand
+welchen Beispiels entscheidet, ob das Ergebnis passt.
 
-## Nachweis des Erfolgs
+## Rahmen nach Bedarf
 
-- [ ] Ein realer Ablauf zeigt das gewünschte Ergebnis: […]
-- [ ] Ein Grenz- oder Fehlerszenario endet kontrolliert: […]
-- [ ] Die vorgesehenen Befehle zur Überprüfung sind erfolgreich: […]
+- Ausgangslage, vorhandene Materialien und was erhalten bleiben muss: […]
+- Ausgeschlossen oder ausdrücklich erst später vorgesehen: […]
+- Arbeitsweise, Aufgaben von Mensch und KI, Grenzen und Haltepunkte: […]
+- Termine, Aufwand, Kostenrahmen und Risiken: […]
+- Ablage, Werkzeuge, Daten und erlaubte Zugriffe: […]
+- Herkunft, Nutzung und Weitergabe, eigene Lizenz und Namensnennung: […]
 
-## Erster Umsetzungsschritt
+## Meilensteine bei mehreren Etappen
 
-- Was der Benutzer tun kann: […]
-- dafür notwendige Änderung: […]
-- bewusst auf später verschoben: […]
+Wiederhole diesen Abschnitt pro Zwischenergebnis. Benenne Abhängigkeiten
+auch zwischen verschiedenen Teilen des Projekts.
 
-## Technischer Rahmen
+- Ergebnis und verantwortliche Person: […]
+- Voraussetzungen und abhängige Aufgaben: […]
+- Prüfkriterien und Vorgehen: […]
+- Status: […]
+- Abnahme mit Fassung, Datum und Beleg oder noch ausstehend: […]
 
-- vorhandene Ausführungsumgebung und Werkzeuge: […]
-- berührte Schnittstellen und Daten: […]
-- vorgesehene Prüfungen: […]
-- Wo kann das Programm ausgeführt werden? […]
+Als Status stehen Geplant, In Arbeit, Zur Prüfung, Blockiert, Zurückgestellt,
+Abgenommen und Entfallen zur Wahl. Halte bei Hindernissen den nächsten
+Klärungsschritt und bei Planänderungen den Grund fest.
 
-## Offene Entscheidungen
+## Entscheidungen und Ideen nach Bedarf
 
-- Frage, mögliche Folgen und verantwortliche Person: […]
+- Offene Frage, Auswirkung und wer sie bis wann klärt: […]
+- Entscheidung oder Änderung mit Datum, Grund und Folgen für den Plan: […]
+- Neue Idee außerhalb des vereinbarten Umfangs: […]
 
-## Voraussetzungen für den Abschluss
+## Abschluss bei längeren Vorhaben
 
-- [ ] Ergebnisse, Grenzen und verbleibende Unsicherheit sind dokumentiert.
-- [ ] `./scripts/check.sh` ist erfolgreich.
+- Gemeinsame Prüfung aller Teile und noch offene Abnahmen: […]
+- Vereinbarte Übergabe, Aufbewahrung oder laufende Pflege: […]
+
+Der aktuelle Stand und der nächste Schritt gehören in die
+[Übergabe](UEBERGABE.md).
