@@ -45,6 +45,14 @@ Ordner. Die Vorlagen für den Plan und die Übergabe bleiben unausgefüllt.
   Dateien, Inhalte und Modi mit dem freigegebenen Commit. Eine lokale Kopie
   belegt noch keine Auslieferung.
 
+## Lokale Verweise am 26. Dezember 2026
+
+Auf `codex/reichweite-2.0.0` ab `9b33daf` sind die Links in der README
+und der englischen Anleitung für `release_2_0_0` markiert. Sprachwahl und
+Filmziel bleiben erhalten. Die Zählung erfolgt ausschließlich auf der
+Webseite nach Zustimmung. Der Download bleibt frei von Messskripten.
+Die Verweise gehören zum beauftragten PR. Das Tag 2.0.0 bleibt unverändert.
+
 ## Getrennt gepflegte Projekte
 
 Die [Projektseite](https://ki-projektvorlage.boersenfundament.de/) kann den

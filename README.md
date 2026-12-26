@@ -6,7 +6,7 @@ So kannst du mit einer KI einen Brief entwerfen, ein Buch schreiben, eine
 Videoreihe planen oder eine Lernplattform mit Videos und Software entwickeln.
 
 [English](docs/English.md) ·
-[Projektwebseite](https://ki-projektvorlage.boersenfundament.de/) ·
+[Projektwebseite][site] ·
 [Video ansehen · 1:24 Min.][video]
 
 ## Was möchtest du tun?
@@ -70,7 +70,8 @@ einzeln prüfen, sichern und abschließen. [Der Projektablauf](docs/PROJEKTABLAU
 
 [![Im neuen Chat fragt die KI, welches Projekt gemeint ist.][standbild]][video]
 
-[video]: https://ki-projektvorlage.boersenfundament.de/#video
+[site]: https://ki-projektvorlage.boersenfundament.de/#utm_source=github&utm_campaign=release_2_0_0&utm_content=de_readme
+[video]: https://ki-projektvorlage.boersenfundament.de/#anchor=video&utm_source=github&utm_campaign=release_2_0_0&utm_content=de_readme
 [standbild]: docs/assets/video.jpg
 
 [Haushaltsbuch im Browser ausprobieren](EINSTEIGER.md#2-probiere-das-haushaltsbuch-aus)
