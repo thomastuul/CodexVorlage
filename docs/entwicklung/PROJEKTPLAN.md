@@ -12,9 +12,9 @@ Haushaltsbuch bleibt ein kleines ausprobierbares Beispiel.
 
 ## Umsetzungsplan für Version 2.0
 
-Wir ändern das Format für den Abschluss einer Einrichtung. Die erste Übergabe
-wird verbindlich. Deshalb planen wir einen Hauptversionswechsel. Vorhandene
-Projekte werden nur auf Wunsch umgestellt.
+Mit Version 2.0.0 gehört die erste Übergabe verbindlich zum Abschluss der
+Einrichtung. Diese Änderung am Einrichtungsformat begründet den Wechsel der
+Hauptversion. Vorhandene Projekte werden nur auf Wunsch umgestellt.
 
 1. **Einstieg** – Fünf Wege und ein kurzer Startauftrag auf Deutsch und
    Englisch. Eine neue Kopie führt zur passenden Hilfe oder zum ersten
@@ -43,7 +43,7 @@ Veröffentlichung und Versand sind eigene Aufträge.
 
 ### Stand der Umsetzung und offener Praxistest
 
-Die sieben Pakete sind für den Entwurf von Version 2.0 umgesetzt. Die
+Die sieben Pakete sind für Version 2.0.0 umgesetzt. Die
 [Übergabe](UEBERGABE.md) hält Ergebnisse und Grenzen fest. Zur Abnahme mit
 Personen ohne Vorkenntnisse die folgenden Aufgaben einzeln und ohne Hinweise
 auf die richtige Datei stellen. Notiere je Versuch den gewählten Weg, die

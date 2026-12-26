@@ -6,9 +6,10 @@
 
 ## Versionsstrategie
 
-Die Versionen 1.0.0 und 1.1.0 sind im
-[Änderungsprotokoll](../CHANGELOG.md) dokumentiert. Die Änderungen für 2.0
-sind in Vorbereitung. Maßgeblich für eine veröffentlichte Fassung ist die
+Das [Änderungsprotokoll](../CHANGELOG.md) beschreibt die Änderungen je
+Version. Für bestehende Projekte gibt es eine
+[Anleitung zum Umstieg von 1.x auf 2.0](#von-1x-zu-20).
+Maßgeblich für eine veröffentlichte Fassung ist die
 [Liste der Releases](https://github.com/thomastuul/KI-Projektvorlage/releases).
 Abgeleitete Projekte wählen ihre eigene Version.
 
