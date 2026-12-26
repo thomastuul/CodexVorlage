@@ -5,7 +5,7 @@ you can open with another assistant. Use it for a single letter, a book, an
 ongoing software project or a course combining videos, exercises and an app.
 
 [Deutsch](../README.md) ·
-[Website](https://ki-projektvorlage.boersenfundament.de/?lang=en) ·
+[Website][site] ·
 [Watch the English video · 1:24][video]
 
 ## What would you like to do?
@@ -213,7 +213,8 @@ Python 3 and Ruby with YAML, even in a ZIP copy without Git history.
 
 [![In a new chat, the AI asks which project you mean.][preview]][video]
 
-[video]: https://ki-projektvorlage.boersenfundament.de/?lang=en#video
+[site]: https://ki-projektvorlage.boersenfundament.de/?lang=en#utm_source=github&utm_campaign=release_2_0_0&utm_content=en_readme
+[video]: https://ki-projektvorlage.boersenfundament.de/?lang=en#anchor=video&utm_source=github&utm_campaign=release_2_0_0&utm_content=en_readme
 [preview]: assets/video-en.jpg
 
 The website, videos and analytics are maintained separately. The GitHub ZIP
