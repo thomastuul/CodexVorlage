@@ -1,121 +1,156 @@
-# Dein erstes Programm ohne Programmiererfahrung
+# Dein erstes Projekt mit KI
 
-Du brauchst eine Idee und eine Möglichkeit, das Ergebnis auszuprobieren. Welche
-Sprache und Werkzeuge passen, kann dein Assistent vorschlagen.
+Du kannst sofort im Chat anfangen. Schreibe zum Beispiel „Hilf mir, eine
+Übung für mein Fotobuch zu entwerfen. Frag mich zuerst, für wen ich schreibe.“
+Für einen kurzen Versuch reicht das. Für mehrere Gespräche lohnt sich ein
+eigener Ordner. Dafür brauchst du keine Installation, kein Git und kein
+Terminal.
+
+Du möchtest erst sehen, wie das funktioniert?
+[Übernimm den zweiten Chat einer Fotoreihe](docs/examples/fotografie/README.md).
+Du hast schon eigene Dateien? [Vergleiche sie zuerst](prompts/uebernahme.md).
 
 ## 1. Hol dir eine eigene Kopie
 
-Öffne die [Vorlage auf GitHub](https://github.com/thomastuul/KI-Projektvorlage)
-und wähle über der Dateiliste **Code → Download ZIP**. Entpacke die Datei in
-einen neuen Ordner, etwa unter Dokumente. Öffne den entpackten Ordner, bis du
-`README.md` und `docs` nebeneinander siehst. Das ist dein
-[Projektordner](docs/GLOSSAR.md#grundlagen). Öffne die Dateien außerhalb des
-ZIP-Archivs. Lokale Änderungen lassen das Original auf GitHub unberührt.
-[GitHub erklärt den Download](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-files-from-github).
+1. Öffne die [Vorlage auf GitHub](https://github.com/thomastuul/KI-Projektvorlage).
+   Wähle **Code → Download ZIP**. Dafür brauchst du kein GitHub-Konto.
+2. Entpacke die Datei in einen **neuen Ordner**, etwa unter Dokumente.
+   Öffne den Ordner, bis du `README.md`, `docs` und `prompts` nebeneinander
+   siehst. Das ist dein Projektordner.
+3. Arbeite in diesem Ordner. Das ZIP bleibt als unveränderte Vorlage erhalten.
+   Entpacke es nie über ein vorhandenes Projekt.
 
-Für eine öffentliche Vorlage brauchst du für diesen Weg kein GitHub-Konto. Falls
-du die Vorlage schon als eigenen Ordner hast, kannst du direkt weitermachen. Für
-ein eigenes GitHub-Projekt gibt es einen
-[zweiten Weg](docs/VORAUSSETZUNGEN.md#eigenes-projekt-auf-github).
+Hast du schon eine Kopie? Dann kannst du gleich
+[dein Projekt starten](#3-starte-dein-eigenes-projekt).
+[Hilfe beim Entpacken](docs/VORAUSSETZUNGEN.md)
 
 ## 2. Probiere das Haushaltsbuch aus
+
+Dieser Schritt ist freiwillig. Du kannst im Browser üben, wie du ein
+Ergebnis selbst prüfst.
 
 1. Öffne im Projektordner `docs`, dann `examples` und doppelklicke auf
    `haushalt.html`. Falls du Text siehst, wähle „Öffnen mit“ und deinen Browser.
 2. Gib `12,50` ein und klicke auf **Eintragen**. Wiederhole das mit `0,10`.
-3. Siehst du zwei Einträge und **12,60 €**? Damit hast du die Addition getestet.
-4. Versuche `-1`. Die Summe muss gleich bleiben. Lade die Seite neu. Die Liste
-   ist leer und die Summe steht wieder auf null. Das Beispiel speichert nichts
-   dauerhaft.
+   Siehst du zwei Einträge und **12,60 €**?
+3. Versuche `-1`. Die Summe muss gleich bleiben. Lade die Seite neu.
+   Die Liste ist leer und die Summe steht wieder auf null. Die Einträge
+   gehen beim Neuladen verloren.
 
-Dafür reichen die Datei und ein Browser. Du brauchst weder ein Terminal noch
-eine KI. [Hilfe bei Problemen](docs/HILFE.md)
+### Dein erstes Programm ohne Programmiererfahrung
+
+Möchtest du neben jedem Betrag einen Verwendungszweck sehen? Im
+[Haushaltsbuch zum Weiterentwickeln](docs/ERSTES-PROJEKT.md) gehst du
+von der ersten Idee bis zur eigenen Anwendung. [Hilfe bei Problemen](docs/HILFE.md)
 
 ## 3. Starte dein eigenes Projekt
 
-Öffne in deinem KI-Assistenten den **gesamten Projektordner**. Prüfe mit dem
-[Auftrag zum Dateizugriff](docs/ASSISTENTEN.md#zugriff-prüfen), was er für dich
-erledigen kann. In einem reinen Chat kannst du zunächst planen und
-[den Einstiegstext](prompts/einsteiger.md) selbst einfügen.
-
-Kopiere den folgenden Text in den Chat. Ersetze den letzten Satz durch deine
-Idee.
+Öffne den Projektordner im [KI-Assistenten](docs/ASSISTENTEN.md#zugriff-prüfen).
+Beschreibe dein Vorhaben frei oder nutze den gemeinsamen Startauftrag.
 
 ```text
-Lies prompts/einsteiger.md. Stelle mir eine Frage nach der anderen.
-Erkläre die Möglichkeiten und warte vor Änderungen auf meine Zustimmung.
-Ich möchte meine Ausgaben erfassen und sofort die Gesamtsumme sehen.
+Lies prompts/einsteiger.md und führe mich durch den passenden Einstieg.
+Stelle mir jeweils nur eine Frage. Ändere erst nach meiner ausdrücklichen
+Bestätigung etwas.
 ```
 
-Du darfst „noch offen“ sagen. Lass dir erklären, welche Entscheidungen jetzt
-nötig sind und welche warten können.
+Ohne Dateizugriff füge den [Auftrag](prompts/einsteiger.md) selbst in den
+Chat ein. Die KI kann dir dann Entwürfe liefern. Du speicherst und prüfst
+sie selbst.
 
-![Deine Schritte von der Idee bis zum Ausprobieren](docs/assets/meine-schritte.svg)
+Für eine eigene Idee im reinen Chat kannst du mit einem leeren Ordner
+beginnen. Bitte die KI um einen kurzen Plan und einen Stand zum Kopieren.
+Speichere beides mit deinem Entwurf. Dabei ist keine vollständige
+Vorlageneinrichtung nötig. Öffne beim nächsten Mal die Texte und füge
+die benötigten Auszüge wieder ein. Wenn du Dateien aus der Vorlage
+übernimmst, beachte die [Hinweise zur Herkunft](docs/INITIALISIERUNG.md).
+
+### So könnte das erste Gespräch weitergehen
+
+**Du** – Ich möchte ein kurzes Fotobuch schreiben.
+
+**KI** – Wer soll es lesen?
+
+**Du** – Menschen mit ihrer ersten Kamera.
+
+**KI** – Was sollen sie nach der ersten Seite können?
+
+**Du** – Zwei Fotos aufnehmen und erkennen, wo die Schärfe liegt.
+
+Du kannst „noch offen“ sagen oder um eine Empfehlung bitten. Der Einstieg
+ist **geführt**. Später kannst du ein ganzes Arbeitspaket **selbstständig**
+bearbeiten lassen oder mehrere vereinbarte Etappen **weitgehend autonom**
+freigeben. [Was die KI dabei entscheiden darf](docs/PROJEKTABLAUF.md)
 
 ## 4. Prüfe den Plan
 
-| Du                    | Deine KI mit deiner Erlaubnis                   |
-| --------------------- | ----------------------------------------------- |
-| Beschreibst dein Ziel | Prüft Voraussetzungen und schlägt Werkzeuge vor |
-| Legst den Umfang fest | Erklärt Dateien, Kosten und Datenwege           |
-| Genehmigst Änderungen | Richtet ein, entwickelt und testet              |
-| Probierst es aus      | Untersucht Fehler und pflegt die Anleitung      |
+Für das Fotobuch genügt ein **Basisprojekt**. So kurz kann der Plan sein.
 
-![Welche Arbeit die KI übernimmt](docs/assets/aufgaben-ki.svg)
+| Frage                  | Vereinbarung                                       |
+| ---------------------- | -------------------------------------------------- |
+| Was ist das Ziel?      | Anfänger erkennen, wo die Kamera scharfstellt.     |
+| Was entsteht zuerst?   | Eine Übung mit zwei Aufnahmen in `uebung.md`.      |
+| Wann ist sie gelungen? | Jemand benennt in beiden Fotos die scharfe Stelle. |
 
-Kannst du sagen, was danach funktioniert, wie du es öffnest und was mit deinen
-Daten passiert? Wenn etwas unklar ist, frage nach. Genehmige nur den
-beschriebenen Umfang. Vor dem Abschluss der Einrichtung zeigt dir die KI die
-Testergebnisse und bittet um eine gesonderte Freigabe.
+Die KI erklärt, was sie im Ordner einrichten, ändern und prüfen will.
+Sie schlägt vor, wie sie Originale erhält und den Stand festhält.
+Du bestimmst den Umfang. Lizenz und Namensnennung für eigene Inhalte
+kannst du später entscheiden. Die Angaben zur Vorlage bleiben getrennt.
 
-Die KI fragt dich auch, wie du dein Projekt nutzen oder weitergeben möchtest und
-wen sie nennen soll. Du kannst einen Namen, ein Pseudonym oder eine Organisation
-angeben oder die Angabe weglassen. Die KI erklärt dir passende Lizenzen. Du
-kannst darüber später entscheiden.
+Wenn der Vorschlag passt, gib genau diesen Umfang frei. Zum Beispiel
+„Richte das besprochene Basisprojekt in meiner Kopie ein. Entwirf nur die
+erste Übung. Halte den Stand fest. Installiere und veröffentliche nichts.“
+Das restliche Buch bleibt offen.
+
+**Einrichtung abschließen** – Bei einer vollständigen Kopie kennzeichnet
+die versteckte Datei `.template-state` eine noch offene Einrichtung. Lass
+dir den Plan, die erste Übergabe und die Prüfergebnisse zeigen. Kannst du
+den nächsten Schritt allein aus den Dateien erkennen? Erst wenn das klappt
+und die [Prüfungen zum gewählten Projekt](docs/INITIALISIERUNG.md#3-abschluss)
+passen, gib das Entfernen von `.template-state` gesondert frei.
+Prüfe danach den Stand erneut. Die Abnahme deiner Übung folgt getrennt.
 
 ## 5. Nutze das Ergebnis
 
-Lass dir zeigen, wo dein Programm liegt, wie du es öffnest, beendest und morgen
-wieder startest. Vergleiche es mit deinem Wunsch. Beschreibe Abweichungen anhand
-eines Beispiels. Im [vollständigen Tutorial](docs/ERSTES-PROJEKT.md) siehst du
-auch, wie du die Arbeit sicherst und später fortsetzt.
+Öffne `uebung.md` in einem Texteditor. Kann eine Testperson der Anleitung
+folgen und beide Bilder vergleichen? Wenn sie an einer Stelle stockt,
+beschreibe diese Stelle. Lass die KI nach deiner Zustimmung nur den
+betroffenen Schritt überarbeiten. Wiederhole den Versuch. Du entscheidest,
+wann du die Fassung annimmst.
+
+Prüfe, ob der Stand in `docs/UEBERGABE.md` stimmt. Speichere deine Dateien
+und schließe den Editor. Kopiere den Ordner zur Sicherung an einen zweiten
+Ort und öffne dort probeweise die Übung. Arbeite im Original weiter.
 
 ### Im nächsten Chat weitermachen
 
-Öffne denselben Ordner und frage **„Wo stehen wir und wie geht es weiter?“**
-Wenn die KI die Projektregeln befolgt und Dateien bearbeiten kann, hält sie nach
-wichtigen Arbeitsschritten den Stand selbstständig fest. Für eine
-[ausführliche Übergabe](prompts/uebergabe.md) kannst du sie extra darum bitten.
-Bei einem abrupten Abbruch können die letzten Schritte fehlen.
+Öffne denselben Arbeitsordner und frage „Wo stehen wir und wie geht es
+weiter?“ Vergleiche die Antwort mit `uebung.md` und der Übergabe. Nach
+einem Abbruch können letzte Änderungen fehlen. Ohne Dateizugriff gibst du
+die bereinigten Texte selbst weiter. [Auftrag zum Fortsetzen](prompts/weiterarbeiten.md)
+
+Wenn dein Ziel erreicht ist, kannst du [das Projekt abschließen](prompts/abschluss.md).
+Bei einem Buch wiederholst du die Arbeit für das nächste Kapitel.
 
 ## Welche Dateien sind für mich wichtig?
 
-| Datei oder Ordner                  | Was du damit machst                  |
-| ---------------------------------- | ------------------------------------ |
-| `README.md` und `EINSTEIGER.md`    | Überblick und Einstieg lesen         |
-| `SCHNELLSTART.md`                  | Weitere Aufträge auswählen           |
-| `docs/GLOSSAR.md`                  | Fachbegriffe nachschlagen            |
-| `docs/examples/`                   | Beispiele ausprobieren               |
-| `docs/PROJECT_PLAN.md`             | Gemeinsam mit der KI ausfüllen       |
-| `prompts/`                         | Aufträge kopieren                    |
-| `BEDIENUNG.md`                     | Später deine Anwendung starten       |
-| `docs/UEBERGABE.md`                | Gespeicherten Stand nachlesen        |
-| `src/` und `tests/`                | Programm und Tests der KI überlassen |
-| `scripts/` und `skills/`           | Hilfen für die KI                    |
-| `AGENTS.md` und versteckte Dateien | Nur gezielt ändern lassen            |
+| Ort                    | Inhalt                                       |
+| ---------------------- | -------------------------------------------- |
+| `README.md`            | Einstieg in das jeweilige Projekt            |
+| `docs/PROJECT_PLAN.md` | Ziel, nächstes Ergebnis und Abnahmekriterien |
+| `docs/UEBERGABE.md`    | Stand, offene Punkte und neuer Startauftrag  |
+| `docs/decisions/`      | Wichtige Entscheidungen mit Begründung       |
+| `BEDIENUNG.md`         | Start und Ende einer Anwendung               |
 
 ## Was darf ich weitergeben?
 
-Übe mit erfundenen Daten. Teile keine Passwörter, Zugangscodes, privaten
-Schlüssel, Bank- oder Kartendaten, Kundendaten, fremden Dokumente oder
-vertraulichen Arbeitsunterlagen. Prüfe auch Bildschirmbilder und
-Fehlermeldungen.
+Übe mit erfundenen Daten. Teile keine Passwörter, privaten Schlüssel,
+Bankdaten, fremden Dokumente oder vertraulichen Arbeitsunterlagen. Prüfe
+auch Bildschirmbilder und Fehlermeldungen. Selbst bei lokalen Dateien
+kann ein KI-Dienst Inhalte übertragen.
 
-Lass dir vor dem Löschen oder Überschreiben, vor Installationen,
-Administratorzugriff, Veröffentlichungen, kostenpflichtigen Diensten oder
-Datenübertragungen erklären, was betroffen ist und wie du abbrechen kannst.
-Entscheide darüber jeweils ausdrücklich. Ein lokaler Projektordner allein sagt
-nichts darüber aus, wohin ein KI-Dienst Inhalte sendet.
+Lass dir vor dem Löschen, Überschreiben, Installieren, Veröffentlichen,
+vor Kosten, Administratorzugriff oder Datenübertragungen erklären, was
+betroffen ist und wie du abbrechen kannst. Entscheide jeweils ausdrücklich.
 
-[Werkzeuge einrichten](docs/VORAUSSETZUNGEN.md) · [Glossar](docs/GLOSSAR.md) ·
-[Zur Übersicht](README.md)
+[Glossar](docs/GLOSSAR.md) · [Hilfe](docs/HILFE.md) · [Zur Übersicht](README.md)

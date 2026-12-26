@@ -10,6 +10,12 @@ Projekt zu erklären.
 
 ## Grundlagen
 
+- **Meilenstein** – Ein prüfbares Zwischenergebnis, etwa die erste druckreife
+  Fassung eines Kapitels.
+- **Abnahme** – Die zuständige Person bestätigt, dass eine bestimmte Fassung
+  die vereinbarten Kriterien erfüllt.
+- **Übergabe** – Der festgehaltene Arbeitsstand mit dem nächsten Schritt.
+  Eine Sicherung der eigentlichen Dateien kommt bei Bedarf hinzu.
 - **Lokal** – Auf deinem eigenen Computer.
 - **Benutzeroberfläche** – Was du siehst und bedienst, etwa das Eingabefeld für
   den Betrag.
@@ -51,6 +57,10 @@ Projekt zu erklären.
 - **`.local-only`** – Mit dieser Datei wählst du lokale Prüfungen. Aktive
   GitHub-Workflows widersprechen dieser Einstellung. Die Datei selbst sperrt
   keine Netzwerkverbindungen.
+- **`.basisprojekt`** – Kennzeichnet eine vollständige Kopie, in der du das
+  Ergebnis fachlich beurteilst. Dafür brauchst du keine Prüfskripte.
+  Zusammen mit `.local-only`, einer technischen Projektprüfung oder aktiven
+  GitHub-Workflows ergibt sich ein Konflikt.
 
 ## Änderungen gemeinsam bearbeiten
 

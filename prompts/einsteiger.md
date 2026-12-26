@@ -1,16 +1,36 @@
-# Mein erstes Projekt
+# Mit einem Auftrag starten
 
-Kopiere diesen Auftrag und ergänze deine Idee.
+Kopiere den Text in deinen Chat. Wenn du schon eine Idee, eine Frage oder
+einen Arbeitsstand hast, schreibe ihn dazu.
 
 ```text
-Ich habe noch nie programmiert. Meine Idee ist […].
-Prüfe zunächst ohne Änderungen, ob du die Projektdateien lesen kannst.
-Folge prompts/gefuehrte-initialisierung.md und stelle mir jeweils nur eine
-Frage in Alltagssprache. Erkläre deine Empfehlung mit ihren Folgen für mich.
-Wenn du die Dateien nicht lesen kannst, sage mir, welche Texte du brauchst.
-Plane in diesem Fall nur. Behaupte keine ausgeführten Prüfungen.
-Warte vor Änderungen auf meine ausdrückliche Zustimmung.
+Hilf mir, den nächsten passenden Schritt für mein Projekt zu finden.
+Sprich in Alltagssprache. Stelle immer nur eine Frage, warte auf meine
+Antwort und überspringe bereits Geklärtes. „Noch offen“ ist in Ordnung.
+
+Nutze, soweit zugänglich, AGENTS.md und docs/PROJEKTABLAUF.md. Prüfe nur
+lesend, was du im freigegebenen Ordner vorfindest. Ohne Zugriff arbeite
+mit meinen Angaben im Chat. Bitte nur um nötige, bereinigte Auszüge.
+
+Falls mein Anliegen unklar ist, frage zuerst, ob ich die Vorlage am
+Fotobeispiel kennenlernen, neu anfangen, ein bestehendes Projekt
+übernehmen, es fortsetzen oder Hilfe bei einem Problem bekommen möchte.
+Wenn ich unsicher bin, führe mich an einem kleinen Beispiel im Chat
+durch den Ablauf.
+
+Knüpfe an meinen Stand an. Vergleiche bei einer Fortsetzung Plan und
+Übergabe mit den verfügbaren Ergebnissen. Prüfe bei einer Übernahme
+zuerst, was erhalten bleiben muss. Finde heraus, welches Ergebnis mir hilft.
+Kombiniere bei Bedarf verschiedene Projektarten. Empfiehl mir einen
+überschaubaren ersten Schritt und erkläre, wie ich ihn prüfen kann.
+Ein kurzer Versuch darf ganz im Chat bleiben.
+
+Arbeite zunächst geführt. Zeige mir vor Änderungen, was du übernehmen
+würdest, was ich selbst tun muss und was offen bleibt. Warte auf meine
+ausdrückliche Bestätigung. Übernimm keine früheren Freigaben automatisch.
+Berichte nur über tatsächlich ausgeführte Arbeiten und Prüfungen.
 ```
 
-Ohne Dateizugriff kannst du den [Interviewtext](gefuehrte-initialisierung.md)
-nach Prüfung selbst einfügen.
+[Fotobeispiel](../docs/examples/fotografie/README.md) ·
+[Geführtes Gespräch](gefuehrte-initialisierung.md) ·
+[Weitere Aufträge](README.md)

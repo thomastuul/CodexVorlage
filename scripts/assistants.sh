@@ -36,11 +36,13 @@ for assistant in "$@"; do
     exit 1
   fi
   if [[ $path == .agents/skills && -L $path && $(readlink "$path") == "$content" ]]; then
+    echo "Bereits eingerichtet: $path"
     continue
   fi
   if [[ -L $path || -e $path ]]; then
     if [[ $path != .agents/skills && -f $path && ! -L $path ]] &&
       printf '%s\n' "$content" | cmp -s - "$path"; then
+      echo "Bereits eingerichtet: $path"
       continue
     fi
     echo "Konflikt: $path bleibt unverändert." >&2

@@ -1,5 +1,36 @@
 require "yaml"
 
+# Nur die im Projekt verwendeten Link- und Überschriftenformen auswerten.
+def prose(body)
+  fence = nil
+  body.lines.reject do |line|
+    marker = line[/^\s*(```|~~~)/, 1]
+    if marker
+      fence = fence == marker ? nil : (fence || marker)
+      true
+    else
+      fence
+    end
+  end.join
+end
+
+def check_links(file, body)
+  text = prose(body)
+  targets = text.scan(/\]\(([^)\s]+)\)/).flatten
+  targets.concat(text.scan(/^\s*\[[^\]\n]+\]:\s+(\S+)/).flatten)
+  targets.each do |target|
+    next if target.match?(/\A[a-z]+:/i)
+    name, anchor = target.split("#", 2)
+    path = name.empty? ? file : File.expand_path(name, File.dirname(file))
+    abort "Link in #{file}: #{target}" unless File.exist?(path)
+    next if anchor.to_s.empty? || !path.end_with?(".md")
+
+    titles = prose(File.read(path)).scan(/^[#]{1,6} +(.+)$/).flatten
+    ids = titles.map { |title| title.downcase.gsub(/[^[:alnum:]_ -]/, "").tr(" ", "-") }
+    abort "Abschnitt in #{file} fehlt: #{target}" unless ids.include?(anchor)
+  end
+end
+
 files = File.readlines("scripts/template-files.txt", chomp: true)
 # Maintenance files are checked in the source tree only. The copy list
 # deliberately excludes them so new projects start with blank templates.
@@ -24,8 +55,5 @@ files.each do |file|
     abort "Skill-Metadaten: #{file}" unless meta["name"] == File.basename(File.dirname(file)) &&
       !meta["description"].to_s.strip.empty?
   end
-  body.scan(/\]\(([^)#]+)(?:#[^)]*)?\)/).flatten.each do |target|
-    next if target.match?(/\A[a-z]+:/i)
-    abort "Link in #{file}: #{target}" unless File.exist?(File.expand_path(target, File.dirname(file)))
-  end
+  check_links(file, body)
 end

@@ -1,11 +1,27 @@
-# Drei kleine Projekte
+# Beispiele zum Ausprobieren
 
-Die folgenden Beispieldialoge zeigen, wie aus einer Idee ein prüfbarer erster
-Schritt wird. Das Haushaltsbuch läuft im Browser. Für die Python-Beispiele kann
-dein Assistent die Befehle im obersten Projektordner starten.
+## Eine Fotoreihe im zweiten Chat
+
+Ein Drehbuch liegt vor. Kann eine neue KI erkennen, was noch zu prüfen ist?
+Vergleiche die Antwort mit Plan, Übergabe und Entscheidung. Probiere es
+anschließend mit fehlenden Dateien. Dafür brauchst du keine Installation.
+
+[Deutsch](fotografie/README.md) · [English](fotografie/en/README.md)
+
+## Zwei Beispiele für die Planung
+
+- [Ein Kurs mit Buch, Film und App](KURSPLAN.md) zeigt Abhängigkeiten,
+  parallele Arbeit und eine Entscheidung bei widersprüchlichen Angaben.
+- [Ein Programm für CSV-Dateien](PROJECT_PLAN.example.md) zeigt die nötigen
+  Angaben vor einer technischen Umsetzung.
+
+## Drei kleine Projekte
+
+Für das Haushaltsbuch genügt ein Browser. Für die zwei Python-Beispiele
+starte die Befehle im obersten Ordner der entpackten Vorlage.
 [Terminalhilfe](../TERMINAL.md)
 
-## Haushaltsbuch
+### Haushaltsbuch
 
 „Ich möchte Ausgaben erfassen.“ – „Was willst du sofort sehen?“ – „Die Summe.
 Speichern kann warten.“
@@ -17,7 +33,7 @@ Neuladen steht dort 0,00 €.
 
 [Entwickle das Haushaltsbuch weiter](../ERSTES-PROJEKT.md).
 
-## Dateien sortieren
+### Dateien sortieren
 
 „Ordne meinen Ordner.“ – „Darf ich Dateien verschieben?“ – „Zeig mir zuerst den
 Plan.“
@@ -32,7 +48,7 @@ python3 docs/examples/sortieren.py docs/examples
 
 Eine Ausgabe ist `api.py -> Sonstige/api.py`. Alle Dateien bleiben am Ort.
 
-## Aufgaben-API
+### Aufgaben-API
 
 „Ich möchte Aufgaben abrufen.“ – „Auch bearbeiten?“ – „Erst einmal nur lesen.“
 
@@ -54,3 +70,7 @@ Teste beide Python-Beispiele mit temporärem Ordner und freiem lokalem Port.
 ```bash
 python3 -B docs/examples/test_examples.py
 ```
+
+Ein weiteres Beispiel für Bash zeigt, wie ein
+[Test des Grußes an Ada](../../SCHNELLSTART.md#direkt-ausprobieren)
+eine falsche Erwartung erkennt.

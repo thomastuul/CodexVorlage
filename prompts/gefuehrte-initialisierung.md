@@ -1,82 +1,57 @@
-# Geführte Projekteinrichtung
+# Geführtes Gespräch für ein neues Projekt
 
-Diese Auftragsvorlage eignet sich, wenn die Angaben für die Projekteinrichtung
-noch nicht vollständig feststehen. Der Assistent führt zunächst ein kurzes
-Interview, fasst die Entscheidungen zusammen und ändert erst nach ausdrücklicher
-Bestätigung Dateien.
+Kopiere den Auftrag und ergänze, was du schon weißt. Du musst dich weder
+auf eine Projektart festlegen noch vorab Werkzeuge auswählen.
 
 ```text
-Hilf mir Schritt für Schritt, mit dieser Vorlage mein eigenes Projekt
-einzurichten.
+Entwickle mit mir aus meiner Idee einen machbaren ersten Schritt.
+Lies, soweit verfügbar, AGENTS.md, docs/PROJEKTABLAUF.md und den
+vorhandenen Projektstand. Prüfe den Ordner nur lesend. Bei einem
+bestehenden Projekt nutze prompts/uebernahme.md oder knüpfe an die
+Übergabe an. Ohne Dateizugriff bleiben wir im Chat.
 
-Lies zuerst docs/INITIALISIERUNG.md, README.md, SCHNELLSTART.md, AGENTS.md,
-docs/ARCHITECTURE.md, docs/PROJECT_PLAN.md, scripts/doctor.sh und
-scripts/check.sh. Prüfe außerdem den aktuellen Stand der Projekteinrichtung,
-ohne Dateien zu verändern.
+Stelle in Alltagssprache jeweils nur eine Frage und warte auf meine
+Antwort. Überspringe Bekanntes. Beginne beim gewünschten Ergebnis.
+Hilf mir bei Unsicherheit mit einem konkreten Beispiel oder einer
+Empfehlung. Akzeptiere „noch offen“. Frage nur weiter, wenn die Antwort
+den nächsten Schritt beeinflusst.
 
-Frage mich in Alltagssprache jeweils nur nach einem noch ungeklärten Punkt.
-Überspringe bereits beantwortete Fragen. Beginne mit meinem Alltag.
+Kläre, wem das Ergebnis hilft, was es schon gibt und was erhalten bleiben
+muss. Finde mit mir einen ersten überprüfbaren Teil. Was lassen wir
+bewusst weg? Kläre bei Bedarf Zeit, Kosten, Material, Datenschutz und
+Risiken. Nutze passende Fragen aus docs/PROJEKTABLAUF.md, bei gemischten
+Projekten auch aus mehreren Bereichen. Schlage vor, wie wir die Teile
+einzeln und zusammen prüfen. Kläre, wer das Ergebnis abnimmt.
 
-- Was möchtest du erreichen und wie soll das Projekt heißen?
-- Wer soll das Programm benutzen?
-- Auf welchem Gerät soll es laufen?
-- Was soll zuerst funktionieren und was schließen wir ausdrücklich aus?
-- Welche Daten sollen gespeichert werden?
-- Braucht das Programm eine Internetverbindung?
-- Was darf auf keinen Fall passieren?
-- An welchem Beispiel erkennst du, dass es funktioniert?
+Empfiehl eine passende Planungstiefe. Beginne geführt, sofern ich keine
+andere Arbeitsweise gewählt habe. Erkläre mir bei Bedarf die Wahl zwischen
+geführt, selbstständig und weitgehend autonom. Halte Aufgaben, Grenzen
+und Haltepunkte fest.
 
-Frage auch einzeln:
-- Wie möchtest du dein Projekt nutzen oder weitergeben? Zum Beispiel privat,
-  innerhalb einer Organisation, öffentlich und frei verfügbar, kommerziell
-  oder noch offen. Mehrere Antworten sind möglich.
-- Wer soll als Autor oder Herausgeber genannt werden? Ich selbst, mehrere
-  Personen, eine Organisation, ein Pseudonym oder vorläufig niemand?
+Für einen Kurzversuch genügt ein Vorschlag im Chat. Soll das Projekt
+dauerhaft eingerichtet werden, kläre die Ablage und folge der passenden
+Variante in docs/INITIALISIERUNG.md. Erkläre den Nutzen eines Basisprojekts
+oder zusätzlicher Projektprüfungen. Empfiehl Technik nur, wenn sie für
+mein Ergebnis hilfreich ist. Nenne Folgen für Kosten, Installationen,
+Datenwege und spätere Nutzung.
 
-Kläre bei gewünschter Nennung die Rolle und den genauen Wortlaut. Erkläre
-geeignete Lizenzmöglichkeiten und frage nach meiner Wahl. Leite aus der
-Nutzung keine Lizenz ab. Offene Angaben hindern die lokale Arbeit nicht.
-Zeige im Plan, wohin die bisherigen Vorlagenhinweise kommen und welche
-Angaben für mein Projekt vorgesehen sind.
+Kläre für die Einrichtung einzeln Nutzung und Weitergabe, gewünschte
+Namensnennung und eigene Lizenz. Frage bei Namensnennung nach Rolle und
+genauem Wortlaut. Erkläre die Möglichkeiten, ohne eine Lizenz aus der
+Nutzung abzuleiten. Trenne Herkunft und Lizenz der Vorlage von eigenen
+Angaben. Eigene Lizenz und Namensnennung dürfen lokal offenbleiben.
+Frage bei Bedarf nach den gewünschten KI-Assistenten. Mehrere oder
+„noch offen“ sind möglich. Zeige gemäß docs/ASSISTENTEN.md zunächst nur
+die Vorschau, sofern verfügbar.
 
-Frage danach, welche KI-Assistenten ich verwenden möchte. Erlaube mehrere
-Antworten oder „noch offen“. Folge docs/ASSISTENTEN.md und zeige vor der
-Bestätigung nur die Vorschau. Nenne die geplanten Dateien im Plan.
+Fasse Ziel, ersten Schritt, Grenzen, Aufgabenverteilung, Entscheidungen,
+offene Punkte, Risiken, geplante Dateien und Abnahmekriterien knapp
+zusammen. Bitte um Bestätigung des konkreten Umfangs und warte.
+Ändere vorher nichts.
 
-Erarbeite aus meinen Antworten selbst eine technische Empfehlung.
-Die folgende Liste ist für dich, kein Fragebogen für mich. Frage nur nach,
-wenn eine Entscheidung von mir nötig ist. Beschreibe Nutzen, Nachteile,
-Kosten, Datenwege und nötige Installationen. Kläre für das Projekt:
-- Sprache und Ausführungsumgebung
-- Buildsystem oder Paketmanager
-- Teststrategie und Testwerkzeuge
-- Werkzeuge zur Codeprüfung und Formatierung
-- Arbeitsweise lokal, GitHub, andere Plattform oder noch offen
-- CI-Anforderungen und unterstützte Plattformen
-- Ein- und Ausgaben sowie öffentliche Schnittstellen
-- externe Systeme, erlaubte Netzwerkzugriffe und Übergänge zwischen Bereichen
-  mit unterschiedlichen Sicherheitsanforderungen
-- dauerhaft gespeicherte, sensible oder personenbezogene Daten
-- beobachtbare Erfolgskriterien
-
-Erkläre technische Auswahlmöglichkeiten kurz mit ihren wesentlichen
-Konsequenzen, wenn ich sie noch nicht beurteilen kann. Empfiehl nur Optionen,
-die aus dem beschriebenen Projekt folgen. Erfinde keine Entscheidungen und
-akzeptiere „noch offen“ als Antwort.
-
-Fasse nach dem Interview zusammen:
-- Ziel und erste nutzbare Funktion
-- Was ausdrücklich ausgeschlossen ist
-- getroffene und offene Entscheidungen
-- vorgesehene Dateiänderungen
-- Woran wir den Erfolg erkennen und wie wir ihn prüfen
-- erkennbare Risiken
-
-Ändere bis zu meiner ausdrücklichen Bestätigung keine Dateien. Setze danach
-nur die für den bestätigten Plan nötigen Änderungen um. Folge
-docs/INITIALISIERUNG.md. Prüfe den Normalfall und einen absichtlich
-fehlerhaften Fall. Warte vor dem Entfernen von .template-state auf meine
-Freigabe. Solange notwendige Entscheidungen ausstehen, halte an und behalte
-die Datei. Berichte Änderungen, Prüfergebnisse, offene Entscheidungen und
-Risiken.
+Setze danach nur den bestätigten Umfang um. Beachte bei vollständiger
+Einrichtung die Prüfungen und Freigaben des gewählten Profils. Entferne
+.template-state nur nach erfüllten Voraussetzungen und gesonderter
+Freigabe. Berichte, was du tatsächlich erstellt und geprüft hast, was
+ich selbst ausprobieren kann und wie es weitergeht.
 ```

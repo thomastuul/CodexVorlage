@@ -1,22 +1,26 @@
 # Übergabe für den nächsten Chat
 
-Dieses Muster enthält noch keinen Projektstand. Die KI führt den Stand nach
-wesentlichen Arbeiten im eigenen Projekt fort. Ersetze die Platzhalter beim
-ersten Eintrag. Bewahre fremde Notizen, offene Aufgaben und den Startauftrag.
-Nutze relative Pfade und lasse vertrauliche Angaben weg. Für mehr Details gibt
-es den [Übergabeauftrag](../prompts/uebergabe.md).
+Ersetze beim ersten Eintrag alle Platzhalter. Behalte „Stand“, „Nächster
+Schritt“ und den Startauftrag unter „Neuer Chat“. Übernimm nur passende
+Ergänzungen. Erhalte offene Aufgaben und fremde Notizen. Nutze relative Pfade
+und lasse vertrauliche Angaben weg.
 
-## Letzter bestätigter Stand
+## Aktueller Stand
 
-- Datum, Projekt und gegebenenfalls Entwicklungszweig und Commit: […]
-- Ziel und bereits nutzbare Funktionen: […]
-- Letzte Änderungen und noch ungesicherte Arbeit: […]
-- Start, Beenden und Speicherort der Daten: […]
-- Ausgeführte Prüfungen, Ergebnisse und ausstehende Prüfungen: […]
-- Bekannte Fehler und Risiken: […]
-- Getroffene Entscheidungen und ihre Gründe: […]
-- Offene Aufgaben, Entscheidungen und notwendige Freigaben: […]
-- Nächster sinnvoller Schritt: […]
+- Stand: […]
+- Nächster Schritt: […]
+
+Nenne beim Stand Datum, Phase, Ergebnis und gegebenenfalls den Status des
+Meilensteins. Als nächster Schritt genügt auch die nächste offene Frage.
+
+## Ergänzungen nach Bedarf
+
+- Letzte Änderungen, Fassung, Ablage und noch ungesicherte Arbeit: […]
+- Öffnen oder Starten, Beenden und Speicherort der Daten: […]
+- Ausgeführte Prüfungen, Belege und ungeprüfte Punkte: […]
+- Abnahmen, Entscheidungen und ihre Gründe: […]
+- Hindernisse, Risiken, offene Aufgaben und erforderliche Freigaben: […]
+- Bei Pause oder Abschluss vereinbarte Wiederaufnahme oder Pflege: […]
 
 ## Neuer Chat
 

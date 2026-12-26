@@ -2,9 +2,9 @@
 
 Für die erste Runde reicht eine
 [entpackte Kopie](../EINSTEIGER.md#1-hol-dir-eine-eigene-kopie). Wir erweitern
-das vorhandene Beispiel in einer eigenen Arbeitskopie. Die Beschreibungen in
-diesem Tutorial sind ein Entwicklungsziel. Die mitgelieferte Seite addiert
-bisher nur Beträge.
+das Beispiel als Softwareprojekt mit lokalen Projektprüfungen. Die mitgelieferte
+Seite addiert bisher nur Beträge. Die hier beschriebene Erweiterung ist
+das Ziel des Tutorials.
 
 ## 1. Beschreibe deine Idee
 
@@ -120,7 +120,7 @@ kannst du stattdessen einen lokalen
 Öffne morgen den ursprünglichen Arbeitsordner und frage „Wo stehen wir und wie
 geht es weiter?“ Prüfe, ob die KI den [gespeicherten Stand](UEBERGABE.md) mit
 den Dateien vergleicht. Bei Bedarf hilft der
-[Auftrag für den neuen Chat](UEBERGABE.md#neuer-chat). Die nächste Idee könnte
+[Auftrag für den neuen Chat](UEBERGABE.md). Die nächste Idee könnte
 sein, Ausgaben dauerhaft zu speichern. Entscheide vorher, wer diese Daten lesen
 darf.
 

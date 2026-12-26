@@ -1,35 +1,57 @@
 # Übergabe zur Vorlagenpflege
 
-## Lokale Gitleaks-Prüfung
+## Stand am 26. Dezember 2026
 
-Auf `codex/gitleaks-docker` ist die Offline-Prüfung für Arbeitsverzeichnis und
-lokale Git-Historie integriert. Der erste Scan mit Gitleaks 8.30.1 ergab keine
-Treffer. Bei neuen Klonen die lokale Docker-Einstellung erneut setzen.
-Vor einer Übernahme den Branch prüfen. Keine Veröffentlichung erfolgt.
+- Stand: Die sieben Arbeitspakete für den Entwurf 2.0 sind umgesetzt.
+  Tag und Release erfordern einen eigenen Auftrag.
+- Nächster Schritt: Eine Person ohne Vorkenntnisse die Aufgaben aus dem
+  [Umsetzungsplan](PROJEKTPLAN.md) selbst durchführen lassen. Den
+  Sprachwechsel und die Übernahme eines vorhandenen Ordners mit weiteren
+  Assistenten prüfen.
 
-## Stand am 25. Dezember 2026
+Der [Projektablauf](../PROJEKTABLAUF.md) umfasst acht Phasen. Ein Basisprojekt
+kommt ohne technische Prüfwerkzeuge aus. Die eingerichtete technische Variante
+prüft zusätzlich die erste Übergabe und einfache lokale Verweise. Beim
+[Umstieg](../RELEASE.md) die bereits vorhandenen Arbeitsstände erhalten.
 
-Ausgangspunkt ist `master` bei `50d4aa8`. [PR 34](https://github.com/thomastuul/KI-Projektvorlage/pull/34)
-regelt die automatische Pflege des Projektstands sowie die getrennte
-Behandlung von Lizenz und Autorenschaft. Die Pflegenotizen liegen
-getrennt von den Mustern und sind vom Git-Archiv ausgeschlossen.
+Die [Ersteinrichtung](../INITIALISIERUNG.md) trennt Herkunft, Lizenz und
+Namensnennung wie seit [PR 34](https://github.com/thomastuul/KI-Projektvorlage/pull/34).
+[PR 36](https://github.com/thomastuul/KI-Projektvorlage/pull/36) hat den
+lokalen Docker-Scanner integriert. Bei einem neuen Klon bleibt die
+[optionale Konfiguration](../PRUEFUNGEN.md#lokale-prüfung-auf-zugangsdaten)
+zu prüfen. Für die Pflege gelten ausschließlich die beiden Notizen in diesem
+Ordner. Die Vorlagen für den Plan und die Übergabe bleiben unausgefüllt.
 
-Die leeren Muster gehören zum Download. Verwende für die Vorlagenpflege
-nur die beiden Dateien in diesem Ordner. Die
-[Projektseite](https://ki-projektvorlage.boersenfundament.de/) und ihre Filme
-werden getrennt gepflegt. Die frühere GitHub-Pages-Weiterleitung ist abgeschaltet.
+## Prüfstand und Grenzen
 
-## Prüfen und fortsetzen
+- Die Vorlagenprüfung mit lokalem Gitleaks ist durchgelaufen. Die drei
+  Profiltests verwenden getrennte Kopien mit künstlichen Angaben. Das
+  GitHub-Profil wurde lokal mit der Workflowdatei geprüft.
+- Das lokal erzeugte Test-ZIP enthielt 133 Einträge der Kopierliste mit
+  übereinstimmenden Inhalten, Ausführungsrechten und Skill-Link. Die entpackte
+  Kopie bestand die Vorlagenprüfung ohne Git-Historie. Beide Python-Beispiele
+  bestanden ihre Tests. Das Browserbeispiel ergab mit Komma und Punkt
+  jeweils 12,60 Euro und nach dem Neuladen null.
+- Die Fotodemo liefert in beiden Sprachen ein auf dem Papier 60 Sekunden
+  langes Drehbuch. Die englische Wiederaufnahme gelang bei einem simulierten
+  Test ohne Einsicht in die Vergleichsantwort. Die praktische Erprobung mit
+  Kamera und Menschen sowie weitere Plattformen bleiben offen.
+- Das GitHub-ZIP von `d45a37a` enthielt alle 114 damaligen Dateien. Prüfe bei
+  einer Freigabe den tatsächlichen neuen Download erneut mit
+  `python3 -B scripts/check-template-download.py --archive DATEI`. Vergleiche
+  Dateien, Inhalte und Modi mit dem freigegebenen Commit. Eine lokale Kopie
+  belegt noch keine Auslieferung.
 
-- Lies den [Plan](PROJEKTPLAN.md), die [Einrichtung](../INITIALISIERUNG.md)
-  und die [Entscheidungen](../decisions/README.md).
-- `./scripts/check.sh --template` war erfolgreich. Gitleaks war lokal
-  nicht verfügbar. Im separaten Archivtest entsprach der exportierte
-  Bestand der Kopierliste. Die leeren Muster waren unverändert und die
-  beiden Pflegenotizen fehlten wie vorgesehen.
-- Prüfe nach Änderungen an der Dateiauswahl auch den tatsächlichen
-  ZIP-Download des Hauptbranches. Vergleiche Inhalt und Muster mit dem
-  Merge-Commit. Ein lokaler Archivtest allein belegt die Auslieferung nicht.
+## Getrennt gepflegte Projekte
+
+Die [Projektseite](https://ki-projektvorlage.boersenfundament.de/) kann den
+bisherigen ZIP-Pfad und die Kurzfrage zum Fortsetzen behalten. Prüfe vor
+der Freigabe die FAQ in beiden Sprachen auf die Wahl des Basisprojekts.
+Die Seite zeigt eine spätere Produktionsphase als das neue Übungsdrehbuch.
+Prüfe bei einer Überarbeitung der Filme die dargestellten Planfelder und
+den Startauftrag. Die frühere GitHub-Pages-Weiterleitung bleibt abgeschaltet.
+Das Downloadziel für die Reichweitenanalyse bleibt unverändert. Im
+Vorlagenarchiv sind weder Filme noch Messskripte vorgesehen.
 
 ## Neuer Chat
 
