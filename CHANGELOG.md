@@ -1,17 +1,22 @@
 # Änderungsprotokoll
 
-## Unveröffentlicht
+## v2.0.0 – 26.12.2026
 
-### Geplant für 2.0
+### Umstieg von 1.x
+
+Die erste Übergabe mit aktuellem Stand, nächstem Schritt und Startauftrag
+gehört jetzt zur vollständigen Einrichtung. Die Prüfskripte kontrollieren
+auch lokale Dateilinks. Wer bestehende Projekte umstellt, sollte die
+[Anleitung zum Umstieg](docs/RELEASE.md#von-1x-zu-20) in einer Kopie
+ausprobieren und eigene Pläne und Übergaben erhalten.
+
+### Einstieg und Projektablauf
 
 - Ein gemeinsamer Einstieg führt zum Kennenlernen, zu einem neuen Vorhaben,
   zur Übernahme, zur Fortsetzung oder zur Hilfe. Der [Projektablauf](docs/PROJEKTABLAUF.md)
   verbindet Planung, überprüfbare Etappen, Abnahme und Abschluss.
 - Ein Basisprojekt funktioniert ohne Terminal. Lokale und von GitHub geprüfte
   Projekte behalten technische Tests und Gegenprobe.
-- **Umstieg erforderlich** – Die Einrichtung prüft nun auch eine ausgefüllte
-  Übergabe mit Startauftrag sowie lokale Dateilinks. Bestehende Projekte
-  folgen dem [Umstieg von 1.x](docs/RELEASE.md#von-1x-zu-20).
 - Das [Fotoprojekt](docs/examples/fotografie/README.md) und seine
   [englische Fassung](docs/examples/fotografie/en/README.md) zeigen die
   Wiederaufnahme mit und ohne vollständige Unterlagen.
